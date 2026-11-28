@@ -73,3 +73,8 @@ If you are applying to MSCS programs for **Fall 2027** entry, the approximate ti
 2. The more important a life decision is, the less you need to follow someone else’s directions or overanalyze it. Listen patiently to your own intuition. Let instinct guide the broad direction, and use reason to work out the details.
 3. A higher admission bar does not necessarily make a program a better fit for you.
 4. Graduate school is a means of pursuing your aspirations, not a refuge. Life will not stand still on the day you receive an admission offer.
+
+## License
+
+- Site source code (`src/`, `plugins/`, `scripts/`, and root configuration files): [MIT](LICENSE)
+- Guide content and images (`docs/`, `i18n/`, `research/`, `static/`): [CC BY-NC-SA 4.0](LICENSE-CONTENT.md)
