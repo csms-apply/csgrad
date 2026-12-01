@@ -62,7 +62,7 @@ function Select({ value, options, onChange, label }) {
 }
 
 function ExtLink({ href }) {
-  return href
+  return /^https?:\/\//i.test(href || '')
     ? <a className={styles.link} href={href} target="_blank" rel="noopener noreferrer">打开</a>
     : <span className={styles.muted}>—</span>;
 }
@@ -144,7 +144,7 @@ function ProgramRows({ p, today, admin, open, onToggle, onPatch, onDelete, onErr
   return (
     <>
       <tr className={p.submitted ? styles.rowDone : undefined}>
-        <td className={styles.name}>{p.name}</td>
+        <td className={styles.name}>{p.name}{!p.catalogId && <span className={styles.custom}>自建</span>}</td>
         <td className={styles.date}>{p.deadline || <span className={styles.muted}>未定</span>} <Days deadline={p.deadline} today={today} done={p.submitted} /></td>
         <td><Check label="SOP 已提交" checked={p.sop} onChange={(v) => onPatch({ sop: v })} /></td>
         <td><Check label="PS 已提交" checked={p.ps} onChange={(v) => onPatch({ ps: v })} /></td>
@@ -217,9 +217,7 @@ function StudentView({ studentId, admin, catalog, onBack }) {
     setError('');
     setPrograms((list) => list.map((p) => (p.id === id ? { ...p, ...patch } : p)));
     if (localOnly) return;
-    api.updateProgram(id, patch)
-      .then(({ program }) => setPrograms((list) => list.map((p) => (p.id === id ? program : p))))
-      .catch((e) => { fail(e); load(); });
+    api.updateProgram(id, patch).catch((e) => { fail(e); load(); });
   }
   function patchStudent(patch) {
     setError('');
@@ -370,7 +368,7 @@ function Overview({ onOpen }) {
               <tr key={r.id} className={r.submitted ? styles.rowDone : undefined}>
                 <td className={styles.date}>{r.deadline || <span className={styles.muted}>未定</span>} <Days deadline={r.deadline} today={today} done={r.submitted} /></td>
                 <td><button type="button" className={styles.rowLink} onClick={() => onOpen(r.studentId)}>{r.studentName || r.studentEmail}</button></td>
-                <td className={styles.name}>{r.name}</td>
+                <td className={styles.name}>{r.name}{!r.catalogId && <span className={styles.custom}>自建</span>}</td>
                 <td>{mark(r.sop)}</td><td>{mark(r.ps)}</td><td>{mark(r.cv)}</td>
                 <td>{r.recReceived}/{r.recNeeded}</td>
                 <td>{mark(r.submitted)}</td>
@@ -392,7 +390,7 @@ function CatalogAdmin({ catalog, onChange }) {
   function save(c, deadlineOverride) {
     setError('');
     api.setCatalogDeadline(c.id, deadlineOverride === c.baseDeadline ? '' : deadlineOverride)
-      .then(({ row }) => onChange(catalog.map((x) => (x.id === row.id ? row : x))))
+      .then(({ row }) => onChange((list) => list.map((x) => (x.id === row.id ? row : x))))
       .catch((e) => setError(errText(e)));
   }
   return (

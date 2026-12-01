@@ -151,6 +151,7 @@ textarea.input { resize: vertical; display: block; }
 .date .input { width: auto; }
 .ielts { white-space: normal !important; max-width: 160px; }
 .rowDone > td { opacity: 0.55; }
+.custom { margin-left: 6px; padding: 1px 6px; border: 1px solid var(--mg-line); border-radius: 6px; font-size: 0.72rem; font-weight: 600; color: var(--mg-muted); white-space: nowrap; }
 
 .days, .daysWarm, .daysHot, .daysPast, .daysDone {
   display: inline-block;
