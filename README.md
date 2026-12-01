@@ -66,6 +66,11 @@ contributor讨论计算得出的，难免会有bias，欢迎大家提pr修正**
 3. 不是bar 越高的项目越适合你
 4. 读研只是实现人生理想的方法，读研不是避风港，人生也不会永远静止在拿到offer的那一天
 
+## 参与贡献
+
+- 提交自己的录取结果（DP）：在网站上填表即可，见 [如何提交 DP](https://csgrad.com/datapoints-submission-guide)
+- 补充项目介绍、纠正内容或修复网站问题：见 [如何提 PR](https://csgrad.com/contribute)
+
 ## 许可证
 
 - 网站代码（`src/`、`plugins/`、`scripts/` 及根目录配置文件）：[MIT](LICENSE)
