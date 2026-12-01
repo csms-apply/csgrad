@@ -1,72 +1,139 @@
 ---
 slug: /datapoints-submission-guide
-sidebar_label: "📌 Hướng dẫn gửi dữ liệu vào cơ sở dữ liệu DataPoints"
-title: "Quy trình gửi trường hợp ứng tuyển lên DataPoints"
-description: "Hướng dẫn cách gửi thông tin ứng viên và kết quả trúng tuyển qua biểu mẫu thu thập, cập nhật DataPoints và thêm các chương trình chưa có trong cơ sở dữ liệu."
+title: "Cách gửi DP: hướng dẫn gửi DataPoints"
+sidebar_label: "Cách gửi DP"
+description: "Hướng dẫn từng bước gửi DP (datapoint kết quả xét tuyển) trên CS Grad: đăng nhập, điền hồ sơ ứng viên, gửi kết quả cho từng chương trình, và cách sửa hoặc xóa về sau."
 ---
+
 import Head from '@docusaurus/Head';
 
 <Head>
   <meta name="robots" content="noindex, nofollow" />
 </Head>
 
-# 📌 Hướng dẫn gửi dữ liệu vào cơ sở dữ liệu DataPoints
+# Cách gửi DP
 
-## 1. Lưu ý quan trọng
+DP là viết tắt của DataPoint: **một DP là kết quả bạn ứng tuyển vào một chương trình**, ví dụ "CMU MSCS, 26 Fall, Admit". DP của mọi người được tổng hợp ở [trang DataPoints](/datapoints), để những người ứng tuyển sau có thể lọc theo nền tảng và xem người có hoàn cảnh gần giống mình đã đỗ vào đâu.
 
-**Cơ sở dữ liệu DataPoints© là bảng dữ liệu chỉ đọc.**
+Gửi DP không cần biết dùng GitHub, cũng không cần gửi PR. Bạn chỉ điền biểu mẫu trên trang web, cả quá trình mất khoảng 5 phút.
 
-Nếu muốn thêm hoặc sửa nội dung của 3 bảng con sau:
+## Cần biết trước khi gửi
 
-- DataPoints
-- Thông tin ứng viên
-- Danh sách chương trình
+- **Cần đăng nhập**: đăng nhập bằng tài khoản Google hoặc GitHub.
+- **Gồm hai bước**: điền "hồ sơ ứng viên" một lần trước, rồi gửi DP cho từng chương trình. Hồ sơ chỉ cần điền một lần, mọi DP sau đó sẽ tự động gắn với hồ sơ này.
+- **Nội dung nào sẽ công khai**: hồ sơ ứng viên và DP sẽ hiển thị trên trang DataPoints, kể cả các ô "ghi chú / chi tiết". **Mục "Trang cá nhân / liên hệ (không công khai)" không hiển thị công khai**, chỉ bạn và quản trị viên trang xem được. Vì vậy đừng ghi họ tên, mã sinh viên hay thông tin nào giúp nhận ra bạn vào phần ghi chú.
+- **Sửa được bất cứ lúc nào**: hồ sơ và DP đều sửa được sau khi gửi, DP còn có thể xóa.
 
-Vui lòng không sửa trực tiếp cơ sở dữ liệu mà bắt buộc gửi qua **biểu mẫu thu thập (Form)** tương ứng.
+## Bước 1: Mở trang gửi và đăng nhập
 
----
+Mở trang [Gửi DataPoints](/submit-dp) (hoặc vào từ nút "Gửi DataPoints" ở góc trên bên phải [trang DataPoints](/datapoints)), bấm "Đăng nhập bằng Google" hoặc "Đăng nhập bằng GitHub".
 
-## 2. Quy trình gửi
+## Bước 2: Điền hồ sơ ứng viên
 
-### Bước 1️⃣ Gửi thông tin ứng viên (chỉ một lần)
+Sau khi đăng nhập, bạn sẽ thấy "Bước 1 · Hồ sơ ứng viên". Các mục có dấu `*` màu đỏ là bắt buộc, tổng cộng 4 mục:
 
-Trước tiên, hãy điền thông tin cá nhân vào **"Biểu mẫu thu thập thông tin ứng viên"**.
+| Trường bắt buộc | Cách điền |
+| --- | --- |
+| Hạng trường đại học | Chọn trong danh sách thả xuống, ví dụ Đại học Dự án 985, Đại học Dự án 211, Đại học khác ở Trung Quốc đại lục, Đại học Mỹ, Đại học liên kết Trung–ngoại (ví dụ: XJTLU) |
+| Tên trường đại học | Gõ tên rồi chọn trong các gợi ý; nếu không có trong gợi ý thì chọn "Khác (trường của tôi không có trong danh sách)" và nhập tên đầy đủ của trường |
+| Năm tốt nghiệp | Năm tốt nghiệp đại học, ví dụ 2026 |
+| Ngành đại học | Chọn trong danh sách thả xuống, ví dụ CS, SE, ECE, Toán / Thống kê |
 
-- ✅ Chỉ cần gửi một lần
-- ❌ Sau khi gửi thì không thể chỉnh sửa
-- 🔗 Mọi mục DataPoints sau này đều được liên kết với tài khoản này
+Các mục còn lại không bắt buộc, nhưng điền càng đầy đủ thì càng có giá trị tham khảo cho người đi sau:
 
----
+- **GPA**: thang GPA, GPA, xếp hạng.
+- **Chứng chỉ ngoại ngữ (TOEFL / IELTS)**: điểm tổng và điểm từng kỹ năng của TOEFL hoặc IELTS.
+- **GRE**: nếu đã thi thì tích "Tôi có điểm GRE" rồi điền điểm.
+- **Nghiên cứu / Thực tập**: số lượng trong nước và nước ngoài, kèm một đoạn mô tả ngắn.
+- **Thư giới thiệu**: mỗi thư có thể gắn nhiều thẻ (Thư giới thiệu nghiên cứu, Thư giới thiệu thực tập, Thư giới thiệu công việc toàn thời gian, Thư giới thiệu môn học, Thư giới thiệu TA).
+- **Bài báo**: có bài đã đăng hoặc đang nộp ở hội nghị top hay không.
+- **Khác**: bối cảnh mềm khác, và trang cá nhân / liên hệ không công khai.
 
-### Bước 2️⃣ Gửi DataPoints trúng tuyển
+Điền xong thì bấm "Tạo hồ sơ". Khi thấy "Đã tạo hồ sơ. Giờ bạn có thể gửi DP bên dưới." nghĩa là đã lưu thành công. Lần sau quay lại trang này, nút sẽ đổi thành "Cập nhật hồ sơ" và bạn có thể sửa bất cứ lúc nào.
 
-Gửi dữ liệu trúng tuyển qua **"Biểu mẫu thu thập DataPoints"**.
+## Bước 3: Gửi DP
 
-- Khi điền biểu mẫu, dùng **trường Ứng viên** để liên kết với thông tin cá nhân đã gửi trước đó
-- Có thể **cập nhật và chỉnh sửa không giới hạn số lần**
+Sau khi lưu hồ sơ, bạn có thể điền phần "Bước 2 · Gửi DataPoints (có thể gửi nhiều)" ở phía dưới trang. Mỗi chương trình gửi một DP:
 
----
+| Trường | Bắt buộc? | Cách điền |
+| --- | --- | --- |
+| Chương trình | Bắt buộc | Gõ tên trường hoặc tên chương trình vào ô tìm kiếm (ví dụ `stanford mscs`, `CMU MIIS`), rồi bấm chọn trong kết quả thả xuống |
+| Kết quả | Bắt buộc | Chọn một trong năm: Trúng tuyển, Bị từ chối, Danh sách chờ, Từ chối không thông báo, Rút hồ sơ |
+| Năm | Không bắt buộc | Năm nhập học, mặc định là năm nay. Ứng tuyển 26 Fall thì điền 2026 |
+| Học kỳ | Không bắt buộc | Mùa thu, Mùa xuân, Mùa đông, Mùa hè; mặc định là Mùa thu |
+| Có học bổng | Không bắt buộc | Tích nếu trúng tuyển kèm học bổng |
+| Lựa chọn cuối cùng | Không bắt buộc | Tích nếu cuối cùng bạn quyết định theo học chương trình này (chỉ tích một chương trình) |
+| Ngày có kết quả | Không bắt buộc | Ngày bạn nhận được kết quả |
+| Ngày nộp hồ sơ | Không bắt buộc | Ngày bạn nộp hồ sơ trực tuyến |
+| Ghi chú / phỏng vấn / liên hệ | Không bắt buộc | Có phỏng vấn, liên hệ giáo sư, bổ sung tài liệu hay không, v.v.; nội dung này hiển thị công khai |
 
-## 3. Thêm chương trình chưa có trong danh sách
+Điền xong thì bấm "Gửi DP này". Khi thành công trang sẽ báo "Đã gửi", biểu mẫu được xóa trắng và bạn điền tiếp chương trình kế tiếp. **Kết quả bị từ chối và từ chối không thông báo cũng có giá trị, bạn nên gửi hết các chương trình đã ứng tuyển.**
 
-Nếu chương trình bạn nộp chưa có trong cơ sở dữ liệu:
+## Một ví dụ đầy đủ để làm theo
 
-1. Gửi chương trình qua biểu mẫu **"Thêm chương trình mới"**
-2. Sau khi được duyệt
-3. Khi điền các mục sau này, bạn có thể tìm và chọn chương trình đó ở "trường Chương trình"
+Giả sử bạn học đại học ở một trường thuộc Dự án 985, ngành CS, tốt nghiệp năm 2026, ứng tuyển 26 Fall, trúng tuyển CMU MSCS và quyết định nhập học, đồng thời bị Stanford MSCS từ chối.
 
----
+**Hồ sơ ứng viên điền như sau:**
 
-## ✅ Sơ đồ tóm tắt
+| Trường | Nội dung điền |
+| --- | --- |
+| Hạng trường đại học | Đại học Dự án 985 |
+| Tên trường đại học | Zhejiang University |
+| Năm tốt nghiệp | 2026 |
+| Ngành đại học | CS |
+| Thang GPA | 4.0 |
+| GPA đại học | 3.92 |
+| Xếp hạng GPA | 5% |
+| TOEFL · Tổng | 108 |
+| Nghiên cứu · Số lượng trong nước | 1 |
+| Chi tiết nghiên cứu | Làm tối ưu suy luận LLM một năm ở phòng thí nghiệm của trường, một bài đang nộp |
+| Thực tập · Số lượng trong nước | 2 |
+| Chi tiết thực tập | Hai kỳ thực tập phát triển backend ở công ty công nghệ lớn |
+| Thư giới thiệu | Thư 1: Thư giới thiệu nghiên cứu; Thư 2: Thư giới thiệu thực tập; Thư 3: Thư giới thiệu môn học |
 
-Thông tin ứng viên (một lần)
-↓
-DataPoints (cập nhật được nhiều lần)
-↓
-Progress (cập nhật được nhiều lần)
-↓
-Nếu chưa có chương trình → Thêm chương trình mới
+**DP thứ nhất (trúng tuyển):**
 
----
+| Trường | Nội dung điền |
+| --- | --- |
+| Chương trình | Tìm `cmu mscs`, bấm chọn MSCS của CMU |
+| Kết quả | Trúng tuyển |
+| Năm | 2026 |
+| Học kỳ | Mùa thu |
+| Có học bổng | Không tích |
+| Lựa chọn cuối cùng | Tích |
+| Ngày có kết quả | 2026-02-20 |
+| Ngày nộp hồ sơ | 2025-12-10 |
+| Ghi chú / phỏng vấn / liên hệ | Không phỏng vấn, báo kết quả qua email |
 
-Nếu có thắc mắc, vui lòng liên hệ quản trị viên.
+**DP thứ hai (bị từ chối):**
+
+| Trường | Nội dung điền |
+| --- | --- |
+| Chương trình | Tìm `stanford mscs`, bấm chọn MSCS của Stanford |
+| Kết quả | Bị từ chối |
+| Năm | 2026 |
+| Học kỳ | Mùa thu |
+| Ngày có kết quả | 2026-03-28 |
+| Ngày nộp hồ sơ | 2025-12-02 |
+
+## Bước 4: Xem, sửa hoặc xóa
+
+Bấm "Xem các DP tôi đã gửi →" ở phía dưới trang gửi, hoặc mở thẳng [DataPoints của tôi](/my-dp), bạn sẽ thấy toàn bộ DP mình đã gửi:
+
+- Bấm "Sửa" để đổi kết quả, học bổng, lựa chọn cuối cùng, năm và học kỳ, ngày tháng và ghi chú. Ví dụ ban đầu gửi Danh sách chờ, sau đó được nhận chính thức thì quay lại đổi thành Trúng tuyển.
+- Bấm "Xóa" sẽ xóa vĩnh viễn DP đó, không thể hoàn tác.
+- Hồ sơ ứng viên thì quay lại trang [Gửi DataPoints](/submit-dp) để sửa, sửa xong bấm "Cập nhật hồ sơ".
+
+## Câu hỏi thường gặp
+
+**Không tìm thấy chương trình tôi ứng tuyển thì làm sao?**
+Trước hết thử từ khóa khác (tên viết tắt của trường, tên viết tắt của chương trình). Nếu đúng là chưa có, hãy báo quản trị viên trong [Discord](https://discord.gg/g9x4WCX2xz) hoặc nhóm QQ (1039432843), hoặc nêu ở [GitHub Issues](https://github.com/csms-apply/csgrad/issues). Sau khi được thêm vào là bạn chọn được.
+
+**Chưa có kết quả thì gửi trước được không?**
+Nên chờ có kết quả rồi hãy gửi. Nếu kết quả thay đổi (ví dụ từ Danh sách chờ chuyển thành Trúng tuyển), bạn vào "DataPoints của tôi" để sửa.
+
+**Có thể gửi giúp người khác không?**
+Mỗi tài khoản ứng với một hồ sơ ứng viên, vui lòng chỉ gửi kết quả ứng tuyển của chính bạn.
+
+**Muốn bổ sung phần giới thiệu chương trình cho trang web chứ không phải kết quả xét tuyển?**
+Việc đó cần gửi PR, xem [Cách gửi PR](/contribute).
