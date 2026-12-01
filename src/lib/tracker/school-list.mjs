@@ -116,6 +116,14 @@ export function picksFromLegacyCards(raw, rows) {
   }
 }
 
+// ----- final deadline: the latest round of a program; '' when it lists none or is not admitting -----
+export const finalDeadline = (row) => (row.halt ? '' : row.rounds.reduce((max, x) => (x.date > max ? x.date : max), ''));
+// Sort key, most urgent first: still-open final deadlines by date, then passed ones, then programs without a date.
+export const finalDeadlineKey = (row, isPast = () => false) => {
+  const d = finalDeadline(row);
+  return !d ? '9' : isPast(d) ? `8${d}` : d;
+};
+
 export const fill = (s, vars = {}) => String(s).replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? '');
 
 // UI copy. zh-Hant is converted from zh at runtime with OpenCC, like the other pages.
@@ -138,7 +146,7 @@ export const UI = {
     shareLink: '分享链接', copyLink: '复制链接',
     shareHint: '任何人打开链接都能直接看到这 {n} 个项目，不用登录，还能一键存到自己的选校。',
     copied: '已复制', selectManual: '已选中，请手动复制', roundN: '第{n}轮', roundDdl: '第{n}轮 ddl',
-    sortTier: '梯队从高到低', sortR1: '第一轮 ddl 从早到晚', sortNext: '最近一个未截止的 ddl', sortToefl: '托福要求从高到低', sortName: '项目名称',
+    sortTier: '梯队从高到低', sortR1: '第一轮 ddl 从早到晚', sortNext: '最近一个未截止的 ddl', sortLast: '最终截止 ddl 从近到远', sortToefl: '托福要求从高到低', sortName: '项目名称',
     hideHalt: '隐藏本季停招的项目', resetFilters: '清除筛选',
     kindHard: '硬性最低分', kindSub: '只卡单项', kindRec: '官网建议分', kindRange: '录取者区间下限', kindNone: '官方不设最低分', kindNo: '不接受', kindNotStated: '官网未公布',
     status: '招生状态', fee: '申请费', site: '项目主页', programPage: 'csgrad 介绍', deadlines: '截止轮次', otherDates: '其他日期',
@@ -164,7 +172,7 @@ export const UI = {
     shareLink: 'Share link', copyLink: 'Copy link',
     shareHint: 'Anyone with the link sees these {n} programs without signing in, and can save them to their own list in one click.',
     copied: 'Copied', selectManual: 'Selected, copy it manually', roundN: 'Round {n}', roundDdl: 'Round {n}',
-    sortTier: 'Tier, high to low', sortR1: 'Round 1 deadline, earliest first', sortNext: 'Next open deadline', sortToefl: 'TOEFL requirement, high to low', sortName: 'Program name',
+    sortTier: 'Tier, high to low', sortR1: 'Round 1 deadline, earliest first', sortNext: 'Next open deadline', sortLast: 'Final deadline, soonest first', sortToefl: 'TOEFL requirement, high to low', sortName: 'Program name',
     hideHalt: 'Hide programs not admitting this cycle', resetFilters: 'Clear filters',
     kindHard: 'hard minimum', kindSub: 'section minimums only', kindRec: 'recommended', kindRange: 'low end of admitted range', kindNone: 'no official minimum', kindNo: 'not accepted', kindNotStated: 'not published',
     status: 'Admission status', fee: 'App fee', site: 'Program site', programPage: 'csgrad guide', deadlines: 'Deadlines', otherDates: 'Other dates',
@@ -192,7 +200,7 @@ export const UI = {
     shareLink: '공유 링크', copyLink: '링크 복사',
     shareHint: '링크를 받은 사람은 로그인 없이 이 프로그램 {n}개를 볼 수 있고, 한 번의 클릭으로 자신의 목록에 저장할 수 있습니다.',
     copied: '복사됨', selectManual: '선택되었습니다. 직접 복사해 주세요', roundN: '{n}차', roundDdl: '{n}차 마감',
-    sortTier: '티어 높은 순', sortR1: '1차 마감 빠른 순', sortNext: '가장 가까운 미마감 일정', sortToefl: '토플 요건 높은 순', sortName: '프로그램 이름',
+    sortTier: '티어 높은 순', sortR1: '1차 마감 빠른 순', sortNext: '가장 가까운 미마감 일정', sortLast: '최종 마감 빠른 순', sortToefl: '토플 요건 높은 순', sortName: '프로그램 이름',
     hideHalt: '이번 시즌 모집 중단 프로그램 숨기기', resetFilters: '필터 초기화',
     kindHard: '필수 최소 점수', kindSub: '영역별 점수만 요구', kindRec: '권장 점수', kindRange: '합격자 범위 하한', kindNone: '공식 최소 점수 없음', kindNo: '불인정', kindNotStated: '미공개',
     status: '모집 상태', fee: '지원비', site: '프로그램 사이트', programPage: 'csgrad 소개', deadlines: '마감 일정', otherDates: '기타 일정',
@@ -218,7 +226,7 @@ export const UI = {
     shareLink: 'Liên kết chia sẻ', copyLink: 'Sao chép liên kết',
     shareHint: 'Ai có liên kết đều xem được {n} chương trình này mà không cần đăng nhập, và có thể lưu vào danh sách của mình chỉ với một cú nhấp.',
     copied: 'Đã sao chép', selectManual: 'Đã chọn, hãy sao chép thủ công', roundN: 'Vòng {n}', roundDdl: 'Hạn vòng {n}',
-    sortTier: 'Hạng từ cao đến thấp', sortR1: 'Hạn vòng 1 sớm nhất', sortNext: 'Hạn còn mở gần nhất', sortToefl: 'Yêu cầu TOEFL từ cao đến thấp', sortName: 'Tên chương trình',
+    sortTier: 'Hạng từ cao đến thấp', sortR1: 'Hạn vòng 1 sớm nhất', sortNext: 'Hạn còn mở gần nhất', sortLast: 'Hạn cuối cùng gần nhất', sortToefl: 'Yêu cầu TOEFL từ cao đến thấp', sortName: 'Tên chương trình',
     hideHalt: 'Ẩn chương trình ngừng tuyển mùa này', resetFilters: 'Xóa bộ lọc',
     kindHard: 'tối thiểu bắt buộc', kindSub: 'chỉ yêu cầu từng kỹ năng', kindRec: 'khuyến nghị', kindRange: 'mức thấp của khoảng trúng tuyển', kindNone: 'không có mức tối thiểu chính thức', kindNo: 'không chấp nhận', kindNotStated: 'chưa công bố',
     status: 'Tình trạng tuyển sinh', fee: 'Phí nộp hồ sơ', site: 'Trang chương trình', programPage: 'Giới thiệu trên csgrad', deadlines: 'Hạn nộp', otherDates: 'Mốc khác',
@@ -244,7 +252,7 @@ export const UI = {
     shareLink: '共有リンク', copyLink: 'リンクをコピー',
     shareHint: 'リンクを受け取った人はログインなしでこの {n} 件のプログラムを閲覧でき、ワンクリックで自分のリストに保存できます。',
     copied: 'コピーしました', selectManual: '選択しました。手動でコピーしてください', roundN: '第{n}ラウンド', roundDdl: '第{n}締切',
-    sortTier: 'ティアの高い順', sortR1: '第1締切の早い順', sortNext: '直近の未締切日', sortToefl: 'TOEFL 要件の高い順', sortName: 'プログラム名',
+    sortTier: 'ティアの高い順', sortR1: '第1締切の早い順', sortNext: '直近の未締切日', sortLast: '最終締切の早い順', sortToefl: 'TOEFL 要件の高い順', sortName: 'プログラム名',
     hideHalt: '今期募集停止のプログラムを隠す', resetFilters: 'フィルターをクリア',
     kindHard: '必須の最低点', kindSub: 'セクション別最低点のみ', kindRec: '推奨スコア', kindRange: '合格者レンジの下限', kindNone: '公式の最低点なし', kindNo: '受け付けない', kindNotStated: '未公表',
     status: '募集状況', fee: '出願料', site: 'プログラムサイト', programPage: 'csgrad ガイド', deadlines: '締切', otherDates: 'その他の日程',
@@ -270,7 +278,7 @@ export const UI = {
     shareLink: 'Enlace para compartir', copyLink: 'Copiar enlace',
     shareHint: 'Cualquiera con el enlace ve estos {n} programas sin iniciar sesión y puede guardarlos en su propia lista con un clic.',
     copied: 'Copiado', selectManual: 'Seleccionado; cópialo manualmente', roundN: 'Ronda {n}', roundDdl: 'Ronda {n}',
-    sortTier: 'Tier, de mayor a menor', sortR1: 'Fecha límite de ronda 1, la más próxima primero', sortNext: 'Próxima fecha límite abierta', sortToefl: 'Requisito de TOEFL, de mayor a menor', sortName: 'Nombre del programa',
+    sortTier: 'Tier, de mayor a menor', sortR1: 'Fecha límite de ronda 1, la más próxima primero', sortNext: 'Próxima fecha límite abierta', sortLast: 'Fecha límite final, la más próxima primero', sortToefl: 'Requisito de TOEFL, de mayor a menor', sortName: 'Nombre del programa',
     hideHalt: 'Ocultar programas sin admisión este ciclo', resetFilters: 'Borrar filtros',
     kindHard: 'mínimo obligatorio', kindSub: 'solo mínimos por sección', kindRec: 'recomendado', kindRange: 'extremo bajo del rango de admitidos', kindNone: 'sin mínimo oficial', kindNo: 'no se acepta', kindNotStated: 'sin publicar',
     status: 'Estado de admisión', fee: 'Cuota de solicitud', site: 'Sitio del programa', programPage: 'Guía de csgrad', deadlines: 'Fechas límite', otherDates: 'Otras fechas',
