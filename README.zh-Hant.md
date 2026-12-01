@@ -63,8 +63,8 @@ contributor討論計算得出的，難免會有bias，歡迎大家提pr修正**
 
 ## 參與貢獻
 
-- 提交自己的錄取結果（DP）：在網站上填表即可，見 [如何提交 DP](https://csgrad.com/zh-Hant/datapoints-submission-guide)
-- 補充項目介紹、糾正內容或修復網站問題：見 [如何提 PR](https://csgrad.com/zh-Hant/contribute)
+- 提交自己的錄取結果（DP）：在網站上填表即可，見 [如何提交 DP](https://csgrad.com/datapoints-submission-guide)
+- 補充項目介紹、糾正內容或修復網站問題：見 [如何提 PR](https://csgrad.com/contribute)
 
 ## 許可證
 
