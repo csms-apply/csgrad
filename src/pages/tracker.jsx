@@ -10,7 +10,7 @@ import {toTraditional} from '../lib/i18n/traditional';
 import DATA from '../lib/tracker/school-list.json';
 import {
   TIERS, TIER_COLOR, GRE, KIND, UI, ALIAS, isQuiet, encodeShare, decodeShare, enCell, shortCell,
-  searchIndex, matches, picksFromLegacyCards, fill,
+  searchIndex, matches, picksFromLegacyCards, fill, finalDeadlineKey,
 } from '../lib/tracker/school-list.mjs';
 import styles from './tracker.module.css';
 
@@ -174,11 +174,13 @@ export default function TrackerPage() {
     return d === null ? '' : d >= 0 ? t('daysLeft', {n: d}) : t('past');
   };
   const firstUpcoming = (r) => (r.rounds.find((x) => (daysTo(x.date) ?? 0) >= 0) || {}).date || '9999';
+  const isPast = (s) => (daysTo(s) ?? 0) < 0;
   const toeflNum = (r) => parseFloat(r.lang?.toefl_old?.cell) || -1;
   const SORTS = {
     tier: ['sortTier', (a, b) => TIERS.indexOf(a.tier) - TIERS.indexOf(b.tier) || (!!a.halt - !!b.halt) || (a.rounds[0]?.date || '9').localeCompare(b.rounds[0]?.date || '9')],
     r1: ['sortR1', (a, b) => (!!a.halt - !!b.halt) || (a.rounds[0]?.date || '9').localeCompare(b.rounds[0]?.date || '9')],
     next: ['sortNext', (a, b) => (!!a.halt - !!b.halt) || firstUpcoming(a).localeCompare(firstUpcoming(b))],
+    last: ['sortLast', (a, b) => finalDeadlineKey(a, isPast).localeCompare(finalDeadlineKey(b, isPast))],
     toefl: ['sortToefl', (a, b) => toeflNum(b) - toeflNum(a)],
     name: ['sortName', (a, b) => a.name.localeCompare(b.name)],
   };

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {decodeShare, encodeShare, enCell, shortCell, searchIndex, matches, picksFromLegacyCards, UI} from './school-list.mjs';
+import {decodeShare, encodeShare, enCell, shortCell, searchIndex, matches, picksFromLegacyCards, finalDeadline, finalDeadlineKey, UI} from './school-list.mjs';
 
 const data = JSON.parse(fs.readFileSync(new URL('./school-list.json', import.meta.url)));
 const row = (name) => data.rows.find((r) => r.name === name);
@@ -64,4 +64,23 @@ test('old kanban cards from the program library become picks', () => {
 test('all UI copy has the same keys', () => {
   for (const l of ['ko', 'vi', 'ja', 'es']) assert.deepEqual(Object.keys(UI[l]).sort(), Object.keys(UI.zh).sort(), l);
   assert.deepEqual(Object.keys(UI.en).filter((k) => !k.endsWith('One')).sort(), Object.keys(UI.zh).sort());
+});
+
+test('final deadline is the latest round; sorting puts open ones first, then passed, then programs without a date', () => {
+  assert.equal(finalDeadline({rounds: [{date: '2026-12-01'}, {date: '2027-03-01'}]}), '2027-03-01');
+  assert.equal(finalDeadline({rounds: [{date: '2027-03-01'}, {date: '2026-12-01'}]}), '2027-03-01');
+  assert.equal(finalDeadline({rounds: []}), '');
+  assert.equal(finalDeadline({halt: true, rounds: [{date: '2027-03-01'}]}), '');
+  const rows = [
+    {id: 'none', rounds: []},
+    {id: 'late', rounds: [{date: '2026-12-15'}, {date: '2027-04-01'}]},
+    {id: 'passed', rounds: [{date: '2026-11-01'}]},
+    {id: 'soon', rounds: [{date: '2026-12-15'}]},
+    {id: 'halt', halt: true, rounds: []},
+  ];
+  const isPast = (d) => d < '2026-11-30';
+  const sorted = [...rows].sort((a, b) => finalDeadlineKey(a, isPast).localeCompare(finalDeadlineKey(b, isPast)));
+  assert.deepEqual(sorted.map((r) => r.id), ['soon', 'late', 'passed', 'none', 'halt']);
+  // Real data: every date is ISO, so string order is date order.
+  for (const r of data.rows) for (const x of r.rounds) assert.match(x.date, /^\d{4}-\d{2}-\d{2}$/);
 });
