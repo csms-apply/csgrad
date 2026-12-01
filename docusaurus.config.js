@@ -116,6 +116,7 @@ const config = {
             '**/datapoints-submission-guide',
             '**/f',
             '**/forms-admin',
+            '**/management',
             '**/my-dp',
             '**/school-positioning',
             '**/school-positioning-result',
