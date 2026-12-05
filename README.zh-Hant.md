@@ -61,6 +61,11 @@ contributor討論計算得出的，難免會有bias，歡迎大家提pr修正**
 3. 不是bar 越高的項目越適合你
 4. 讀研只是實現人生理想的方法，讀研不是避風港，人生也不會永遠靜止在拿到offer的那一天
 
+## 參與貢獻
+
+- 提交自己的錄取結果（DP）：在網站上填表即可，見 [如何提交 DP](https://csgrad.com/datapoints-submission-guide)
+- 補充項目介紹、糾正內容或修復網站問題：見 [如何提 PR](https://csgrad.com/contribute)
+
 ## 許可證
 
 - 網站代碼（`src/`、`plugins/`、`scripts/` 及根目錄配置文件）：[MIT](LICENSE)

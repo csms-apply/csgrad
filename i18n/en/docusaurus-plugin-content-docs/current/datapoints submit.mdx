@@ -1,72 +1,139 @@
 ---
 slug: /datapoints-submission-guide
-sidebar_label: "📌 DataPoints Database Submission Guide"
-title: "Submit CS Admissions Data: DataPoints Form Guide"
-description: "How to submit applicant information, admissions DataPoints and missing programs through the collection forms, including which entries can be updated."
+title: "How to Submit a DP: DataPoints Submission Tutorial"
+sidebar_label: "How to Submit a DP"
+description: "A step-by-step guide to submitting a DP (admission data point) on CS Grad: sign in, fill in your applicant profile, submit a result for each program, and edit or delete entries later."
 ---
+
 import Head from '@docusaurus/Head';
 
 <Head>
   <meta name="robots" content="noindex, nofollow" />
 </Head>
 
-# 📌 DataPoints Database Submission Guide
+# How to Submit a DP
 
-## 1. Important Notice
+DP is short for DataPoint: **one DP is the result of your application to one program**, for example "CMU MSCS, 26 Fall, Admit". Everyone's DPs are collected on the [DataPoints page](/datapoints), where later applicants can filter by background and see where people similar to them were admitted.
 
-**The DataPoints© database is a read-only data table.**
+You do not need to know GitHub or open a PR to submit a DP. You fill in a form on the website, and the whole thing takes about 5 minutes.
 
-To add or update content in the following 3 sub-tables:
+## Before you submit
 
-- DataPoints
-- Applicant Information
-- Program List
+- **Sign-in required**: sign in with a Google or GitHub account.
+- **Two steps**: fill in your applicant profile once, then submit a DP for each program. The profile only needs to be filled in once, and every DP you submit afterwards is linked to it automatically.
+- **What is public**: your applicant profile and DPs are shown on the DataPoints page, including the text in the various "notes" and "details" fields. **"Homepage / contact" is not public.** Only you and the site admins can see it. So do not put your name, student ID or anything else that identifies you in the notes.
+- **You can always edit**: both the profile and DPs can be changed after submission, and DPs can also be deleted.
 
-Please be sure to submit through the corresponding **collection form (Form)**, rather than modifying the database directly.
+## Step 1: Open the submission page and sign in
 
----
+Open the [Submit DataPoints](/submit-dp) page (you can also get there from the "Submit DataPoints" button in the top right of the [DataPoints page](/datapoints)), then click "Sign in with Google" or "Sign in with GitHub".
 
-## 2. Submission Process
+## Step 2: Fill in your applicant profile
 
-### Step 1️⃣ Submit Applicant Information (One-Time Only)
+After signing in you will see "Step 1 · Applicant profile". Fields marked with a red `*` are required. There are 4 of them:
 
-Please first fill in your personal information in the **"Applicant Information Collection Form"**.
+| Required field | How to fill it in |
+| --- | --- |
+| Undergrad school tier | Pick from the dropdown, for example 985, 211, Non-985/211 (CN), US undergrad, CN-foreign joint school (XJTLU etc.) |
+| Undergrad school name | Type and pick from the suggestions. If your school is not listed, choose "Other (my school is not listed)" and enter the full name |
+| Graduation year | The year you finish your undergraduate degree, for example 2026 |
+| Undergrad major | Pick from the dropdown, for example CS, SE, ECE, Math / Stat |
 
-- ✅ Only needs to be submitted once
-- ❌ Cannot be modified after submission
-- 🔗 All subsequent DataPoints entries will be linked to this account
+Everything else is optional, but the more you fill in, the more useful your DP is to later applicants:
 
----
+- **GPA**: GPA scale, Undergrad GPA, GPA rank.
+- **Language tests (TOEFL / IELTS)**: total and section scores for TOEFL or IELTS.
+- **GRE**: if you took it, tick "I have GRE scores" and enter your scores.
+- **Research / Internship**: the number of domestic and overseas experiences, plus a short description.
+- **Recommendation letters**: each letter can have several tags (Research letter, Internship letter, Full-time work letter, Course letter, TA letter).
+- **Publications**: whether you have published or in-submission top-venue papers.
+- **Other**: other soft background, and your homepage / contact, which is not shown publicly.
 
-### Step 2️⃣ Submit Admission DataPoints
+When you are done, click "Create profile". If you see "Profile created. You can now submit DPs below.", it was saved. When you come back to this page later, the button reads "Update profile" and you can edit the profile at any time.
 
-Submit your admission data in the **"DataPoints Collection Form"**.
+## Step 3: Submit a DP
 
-- During the form, link to your previously submitted personal information via the **Applicant field**
-- Supports **unlimited updates and modifications**
+Once the profile is saved, "Step 2 · Submit DataPoints (multiple entries allowed)" further down the page becomes available. Submit one entry per program:
 
----
+| Field | Required? | How to fill it in |
+| --- | --- | --- |
+| Program | Required | Type a school or program name in the search box (such as `stanford mscs` or `CMU MIIS`) and click a result in the dropdown |
+| Result | Required | One of Admit, Reject, Waitlist, Silent reject, Withdraw |
+| Year | Optional | The year you would enroll. Defaults to the current year. For 26 Fall, enter 2026 |
+| Semester | Optional | Fall, Spring, Winter or Summer. Defaults to Fall |
+| Funded | Optional | Tick it if the offer comes with a scholarship |
+| Final destination | Optional | Tick it for the program you finally decide to attend (only one) |
+| Decision date | Optional | The date you received the result |
+| Application submitted | Optional | The date you submitted the application |
+| Notes / interview / contact | Optional | Whether there was an interview, contact with faculty, extra materials requested and so on. Shown publicly |
 
-## 3. Adding Unlisted Programs
+When you are done, click "Submit this DP". On success the page shows "Submitted" and the form is cleared, so you can go straight on to the next program. **Rejections and silent rejects are just as valuable. We recommend submitting every program you applied to.**
 
-If the program you applied to is not yet in the database:
+## A complete example you can copy
 
-1. Submit the program through the **"Add New Program"** form
-2. After approval
-3. You can then search for and select that program in the "Program field" when filling out future entries
+Say you are a CS major at a 985 university graduating in 2026, applying for 26 Fall. You were admitted to CMU MSCS and decided to enroll, and you were rejected by Stanford MSCS.
 
----
+**Fill in the applicant profile like this:**
 
-## ✅ Summary Flowchart
+| Field | What to enter |
+| --- | --- |
+| Undergrad school tier | 985 |
+| Undergrad school name | Zhejiang University |
+| Graduation year | 2026 |
+| Undergrad major | CS |
+| GPA scale | 4.0 |
+| Undergrad GPA | 3.92 |
+| GPA rank | 5% |
+| TOEFL · Total | 108 |
+| Research · Domestic count | 1 |
+| Research details | One year of LLM inference optimization in a university lab, one paper in submission |
+| Internship · Domestic count | 2 |
+| Internship details | Two backend engineering internships at large tech companies |
+| Recommendation letters | Letter 1: Research letter; Letter 2: Internship letter; Letter 3: Course letter |
 
-Applicant Information (one-time)
-↓
-DataPoints (can be updated multiple times)
-↓
-Progress (can be updated multiple times)
-↓
-If program is missing → Add New Program
+**First DP (admitted):**
 
----
+| Field | What to enter |
+| --- | --- |
+| Program | Search `cmu mscs` and pick CMU's MSCS |
+| Result | Admit |
+| Year | 2026 |
+| Semester | Fall |
+| Funded | Leave unticked |
+| Final destination | Tick |
+| Decision date | 2026-02-20 |
+| Application submitted | 2025-12-10 |
+| Notes / interview / contact | No interview, notified by email |
 
-If you have any questions, please contact the administrator for assistance.
+**Second DP (rejected):**
+
+| Field | What to enter |
+| --- | --- |
+| Program | Search `stanford mscs` and pick Stanford's MSCS |
+| Result | Reject |
+| Year | 2026 |
+| Semester | Fall |
+| Decision date | 2026-03-28 |
+| Application submitted | 2025-12-02 |
+
+## Step 4: View, edit or delete
+
+Click "View my submitted DPs →" at the bottom of the submission page, or open [My DataPoints](/my-dp) directly, to see every DP you have submitted:
+
+- Click "Edit" to change the result, funded status, final destination, year and semester, dates and notes. For example, if you first submitted Waitlist and were later admitted, come back and change it to Admit.
+- Click "Delete" to permanently delete the DP. This cannot be undone.
+- To change your applicant profile, go back to the [Submit DataPoints](/submit-dp) page, make your edits and click "Update profile".
+
+## FAQ
+
+**What if I cannot find the program I applied to?**
+Try a different keyword first (the school's short name or the program abbreviation). If it really is not there, tell an admin on [Discord](https://discord.gg/g9x4WCX2xz) or in the QQ group (1039432843), or open a [GitHub Issue](https://github.com/csms-apply/csgrad/issues). Once it is added you will be able to select it.
+
+**Can I submit before I have a result?**
+We recommend waiting until you have one. If the result changes later (for example Waitlist to Admit), edit it on "My DataPoints".
+
+**Can I submit for someone else?**
+One account has one applicant profile. Please only submit your own application results.
+
+**Want to add a program guide to the site instead of an admission result?**
+That needs a PR. See [How to Open a PR](/contribute).

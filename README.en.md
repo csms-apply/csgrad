@@ -74,6 +74,11 @@ If you are applying to MSCS programs for **Fall 2027** entry, the approximate ti
 3. A higher admission bar does not necessarily make a program a better fit for you.
 4. Graduate school is a means of pursuing your aspirations, not a refuge. Life will not stand still on the day you receive an admission offer.
 
+## Contributing
+
+- Share your own admission results (DPs): fill in the form on the site. See [How to Submit a DP](https://csgrad.com/en/datapoints-submission-guide)
+- Add program write-ups, correct content, or fix the site: see [How to Open a PR](https://csgrad.com/en/contribute)
+
 ## License
 
 - Site source code (`src/`, `plugins/`, `scripts/`, and root configuration files): [MIT](LICENSE)
