@@ -49,6 +49,5 @@ Ngưỡng trúng tuyển khá dễ chịu: có hồ sơ sinh viên trường 985
 Có người được thực tập ở Meta và Amazon. Qua vòng lọc CV thì dễ, phần còn lại hoàn toàn tùy vào bản thân. Bloomberg cũng tuyển từ Columbia: trong hệ thống nội bộ của Bloomberg, Columbia được xếp là trường có ROI cao nên họ đến tận nơi tuyển dụng và phỏng vấn (năm 2022 tuyển cả một đợt lớn).
 
 1. Cử nhân EE tại SUSTech, được vị trí new grad phần cứng ở Texas
-2. Cử nhân EE tại Shanghai University, từng thực tập ở công ty nhỏ tại Trung Quốc, được vị trí product manager ở công ty nhỏ tại Mỹ
-
-3. Cử nhân Kỹ thuật điện tử và thông tin tại HUST, tốt nghiệp năm 2025, tháng 7/2026 vào XPENG làm Machine Learning Engineer toàn thời gian.
+2. Cử nhân EE tại Shanghai University, từng thực tập ở công ty nhỏ tại Trung Quốc, được vị trí MLE toàn thời gian ở một công ty công nghệ, tổng thu nhập 250K USD
+3. Cử nhân Kỹ thuật điện tử và thông tin tại HUST, tốt nghiệp năm 2025, được vị trí product manager ở công ty nhỏ tại Mỹ

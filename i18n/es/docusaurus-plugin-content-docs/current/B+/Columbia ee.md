@@ -50,6 +50,5 @@ La exigencia de admisión es amigable: hay casos de estudiantes de universidades
 Hay colocaciones como intern en Meta y Amazon. Pasar el filtro de currículum es fácil; el resto depende por completo de cada quien. Bloomberg también recluta en Columbia: en el sistema interno de Bloomberg, Columbia figura como una escuela de alto ROI, así que vienen expresamente a reclutar y entrevistar (en 2022 contrataron a un grupo grande).
 
 1. Pregrado en EE en SUSTech, consiguió puesto new grad de hardware en Texas
-2. Pregrado en EE en Shanghai University, pasantía en una empresa pequeña en China, consiguió puesto de product manager en una empresa pequeña de EE. UU.
-
-3. Pregrado en ingeniería electrónica y de la información en HUST, se graduó en 2025 y entró a XPENG como Machine Learning Engineer de tiempo completo en julio de 2026.
+2. Pregrado en EE en Shanghai University, pasantía en una empresa pequeña en China, consiguió un puesto de MLE de tiempo completo en una empresa tecnológica, con compensación total de 250K USD
+3. Pregrado en ingeniería electrónica y de la información en HUST, se graduó en 2025 y consiguió puesto de product manager en una empresa pequeña de EE. UU.
