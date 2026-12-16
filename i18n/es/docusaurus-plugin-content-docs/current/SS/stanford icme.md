@@ -11,6 +11,9 @@ title: "Guía de admisión de Stanford ICME: cursos y experiencia en el programa
 Exige una base matemática muy alta. Si tomaste muchos cursos de DS en el pregrado, o si tu carrera fue DS, deberías considerar postular al track de DS de ICME. Es muy flexible: puedes ir a quant o tener SDE como respaldo. ICME tiene cuatro tracks:
 General, Data Science, Imaging Science y MCF. Dificultad de admisión: MCF > General > Data Science > Imaging Science
 
+![Rutas en auto desde Stanford hasta las sedes de Meta, Google, NVIDIA y Apple](/img/stanford-map.svg)
+
+*Tiempos estimados sin tráfico. Los logotipos pertenecen a sus respectivos dueños; CS Grad no está afiliado a la universidad ni a las empresas que aparecen.*
 
 ## Exigencia de admisión y casos
 Casi con seguridad necesitas venir de una target school. En China, eso significa Tsinghua, Peking y C5 (la matrícula de pregrados de China continental en años anteriores ha sido en esencia de 1 sola persona; para los postulantes de China continental, la dificultad de entrar a ICME puede ser comparable a la de los programas de nivel SSS). En EE. UU., necesitas estar al menos al nivel de UCSD o por encima. Las escuelas que suelen producir más admitidos incluyen HYPSM + Caltech, además de las UC, CMU, UIUC, etc. En Europa, Oxbridge + Ecole Polytechnique. En Canadá, UWaterloo y UofT. Hay admitidos sueltos de otras escuelas, pero tienen que ser excepcionalmente fuertes en otros aspectos (cartas de recomendación muy fuertes o buenas conexiones).

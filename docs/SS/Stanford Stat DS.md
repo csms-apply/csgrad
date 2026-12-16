@@ -11,6 +11,10 @@ sidebar_label: "Stanford STATS DS"
 stf ds有最好的教授，校园很漂亮，同学很牛（很多4+ yoe的同学在华尔街觉得有点累了重新回到校园读书）科研质量非常棒，
 可以做很多交叉的research
 
+![Stanford 到 Meta、Google、NVIDIA、Apple 总部的驾车路线图](/img/stanford-map.svg)
+
+*不堵车时的估算时间。图中标志归各自所有者，CS Grad 与图中学校和公司无关联。*
+
 ## 录取bar和dp
 一届的录取人数大概50人
 基本都是美本，top 学校的top gpa(3.9+)，gre 330+这种的

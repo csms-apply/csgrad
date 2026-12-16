@@ -11,6 +11,9 @@ title: "Stanford ICME 出願ガイド：授業とプログラム体験記"
 数学のバックグラウンドに対する要求が非常に高いプログラムです。学部でDSの授業を多く履修した人やDS専攻の人は、ICMEのDSトラックへの出願を検討してみてください。とても柔軟で、クオンツに進むことも、SDEに戻ることもできます。ICMEには4つのトラックがあります。
 General、Data Science、Imaging Science、MCF。合格の難易度：MCF > General > Data Science > Imaging Science
 
+![Stanford から Meta、Google、NVIDIA、Apple 本社までの車のルート](/img/stanford-map.svg)
+
+*渋滞がない場合の推定時間です。ロゴは各所有者に帰属し、CS Grad は図中の大学および企業と提携関係にありません。*
 
 ## 合格ラインとデータポイント
 ほぼ確実にターゲット校の出身である必要があります。中国国内では清華大学・北京大学と華東五校を指します（ここ数年、中国本土の学部出身の合格者は事実上1人だけでした。中国本土の志願者にとって、ICMEの合格難易度はSSSティアのプログラムに匹敵するかもしれません）。米国では少なくともUCSDレベル以上が必要です。合格者を比較的多く出している大学は、HYPSM＋Caltech、そしてUC系の大学、CMU、UIUCなどです。ヨーロッパではOxbridge＋Ecole Polytechnique、カナダではUWaterlooとUofTです。そのほかの大学からも散発的に合格者は出ていますが、ほかの面で非常に優れている必要があります（とても強力な推薦状や良い人脈など）。

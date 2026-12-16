@@ -14,6 +14,10 @@ Về tuyển sinh, với Trung Quốc đại lục, Tsinghua mỗi năm có khô
 
 Sinh viên chương trình liên kết chỉ được miễn yêu cầu ngôn ngữ nếu toàn bộ chương trình học được giảng dạy bằng tiếng Anh. Trúng tuyển dễ tiếp cận hơn MSCS.
 
+![Lộ trình lái xe từ Stanford đến trụ sở Meta, Google, NVIDIA và Apple](/img/stanford-map.svg)
+
+*Thời gian ước tính khi không tắc đường. Logo thuộc về chủ sở hữu tương ứng; CS Grad không liên kết với trường và các công ty trong hình.*
+
 ## Xu hướng tuyển sinh
 
 Chương trình này có thể xem là mức trần với sinh viên đại học ở Trung Quốc đại lục khi nộp thạc sĩ CS ở Mỹ. Với mọi ứng viên, đây về cơ bản là trường "xổ số". Năm nào cũng nhiều người nộp, rất ít người được nhận. Đỗ Stanford là chuyện của số phận.

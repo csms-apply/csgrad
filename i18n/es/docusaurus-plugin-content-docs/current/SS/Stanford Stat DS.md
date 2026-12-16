@@ -10,6 +10,10 @@ title: "Guía de admisión de Stanford Statistics Data Science: cursos y experie
 ## Descripción del programa
 Stanford DS tiene los mejores profesores, un campus hermoso y compañeros impresionantes (muchos con 4+ YOE que se cansaron de Wall Street y volvieron a estudiar). La calidad de la investigación es sobresaliente y puedes hacer mucha investigación interdisciplinaria.
 
+![Rutas en auto desde Stanford hasta las sedes de Meta, Google, NVIDIA y Apple](/img/stanford-map.svg)
+
+*Tiempos estimados sin tráfico. Los logotipos pertenecen a sus respectivos dueños; CS Grad no está afiliado a la universidad ni a las empresas que aparecen.*
+
 ## Exigencia de admisión y casos
 Cada cohorte admite a unos 50 estudiantes.
 Casi todos hicieron el pregrado en EE. UU., con GPA top (3.9+) de escuelas top y GRE 330+; ese tipo de perfil.

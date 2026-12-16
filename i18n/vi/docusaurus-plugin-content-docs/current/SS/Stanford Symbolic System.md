@@ -15,6 +15,10 @@ Bạn phải hoàn thành luận văn (thesis) và cần có kinh nghiệm nghi�
 
 Chương trình rất coi trọng tính đa dạng, ứng viên cần thể hiện được đóng góp của mình trong mảng "Khoa học xã hội và nhân văn".
 
+![Lộ trình lái xe từ Stanford đến trụ sở Meta, Google, NVIDIA và Apple](/img/stanford-map.svg)
+
+*Thời gian ước tính khi không tắc đường. Logo thuộc về chủ sở hữu tương ứng; CS Grad không liên kết với trường và các công ty trong hình.*
+
 ## Ngưỡng trúng tuyển và data point
 Tỉ lệ trúng tuyển với ứng viên ngoài trường là 5%.
 

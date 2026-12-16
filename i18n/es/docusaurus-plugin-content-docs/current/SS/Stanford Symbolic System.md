@@ -15,6 +15,10 @@ Debes completar una tesis y tener experiencia en investigación. Lo ideal es que
 
 El programa le da mucho peso a la diversidad y espera que los postulantes demuestren sus aportes a "Humanities and Social Sciences."
 
+![Rutas en auto desde Stanford hasta las sedes de Meta, Google, NVIDIA y Apple](/img/stanford-map.svg)
+
+*Tiempos estimados sin tráfico. Los logotipos pertenecen a sus respectivos dueños; CS Grad no está afiliado a la universidad ni a las empresas que aparecen.*
+
 ## Exigencia de admisión y casos
 La tasa de admisión externa es del 5%.
 

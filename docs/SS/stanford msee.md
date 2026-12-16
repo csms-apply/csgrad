@@ -14,6 +14,10 @@ Stanford 是CS四大`✅`，并且综排top ,地处加州，近水楼台先得�
 
 中外合办只有本科全英文授课才能waive语言要求。相比mscs录取更友好。
 
+![Stanford 到 Meta、Google、NVIDIA、Apple 总部的驾车路线图](/img/stanford-map.svg)
+
+*不堵车时的估算时间。图中标志归各自所有者，CS Grad 与图中学校和公司无关联。*
+
 ## 录取偏好
 
 这个项目应该算是陆本申请美国MSCS专业的上限了，基本属于每一个申请者的抽奖校。每年申请者众多，录取者极少，录取Stanford讲缘分。
