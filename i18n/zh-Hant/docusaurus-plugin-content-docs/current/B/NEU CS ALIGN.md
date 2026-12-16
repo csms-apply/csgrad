@@ -16,6 +16,8 @@ description: "NEU CS Align 面向轉碼學生，本文分享硅谷校區的課�
 
 Align 目前不收申請費
 
+![Northeastern Silicon Valley 到 Meta、Google、NVIDIA、Apple 的驾车路线图](/img/neu-sv-map.svg)
+
 
 ## 錄取偏好和dp {#录取偏好和dp}
 同學構成超級多元：應屆、二碩、工作幾年轉行的都有，中國學生佔比很高（作業討論、組隊方便到飛起），印度學生也不少。氛圍挺友善的，大家互幫互助，還經常約飯出遊。Align每屆招生規模大概80-150人左右，項目還在擴招。

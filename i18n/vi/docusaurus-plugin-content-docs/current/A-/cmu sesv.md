@@ -19,6 +19,8 @@ Thành thật mà nói, một số môn ở đây khá tầm thường, và đ�
 3. Người có thể tự học độc lập, hoặc chỉ coi đây là bàn đạp
 Vì mức độ tự do chọn môn bị hạn chế, nhiều sinh viên tự học bổ sung bằng khóa học online hoặc tài liệu từ cơ sở chính ở Pittsburgh. Nếu bạn thật sự muốn học hệ thống/thuật toán/machine learning, thường bạn sẽ phải tự học. Nếu bạn coi SE-SV là bàn đạp một năm — nhắm đến thực tập, việc toàn thời gian, ở lại Bay Area — thì như vậy là ổn.
 
+![Lộ trình lái xe từ CMU Silicon Valley đến Meta, Google, NVIDIA và Apple](/img/cmu-sv-map.svg)
+
 
 ## Ngưỡng trúng tuyển
 Có nhiều người tốt nghiệp đại học ở Mỹ và sinh viên GPA cao từ các trường 985/211; độ khó thấp hơn ECE và MSIN.

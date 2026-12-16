@@ -19,6 +19,8 @@ Honestly, some courses here are quite mediocre, and the faculty is limited in si
 3. People who can self-study independently, or who just see it as a stepping stone
 Because course selection freedom is limited, many students supplement their learning with online courses or materials from the Pittsburgh main campus. If you truly want to learn systems/algorithms/machine learning, you often have to self-study. If you treat SE-SV as a one-year stepping stone — aiming for internship, full-time, staying in the Bay Area — this works.
 
+![Driving routes from CMU Silicon Valley to Meta, Google, NVIDIA and Apple](/img/cmu-sv-map.svg)
+
 
 ## Admission Threshold
 Plenty of US undergrads and high-GPA students from 985/211 universities; difficulty is lower than ECE and MSIN.

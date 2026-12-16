@@ -11,6 +11,8 @@ description: "Columbia MSEE course reviews span databases, cloud computing, algo
 
 Cooking at home + eating out (70% / 30%), the total cost for one and a half years is around 800K RMB (not a particularly frugal lifestyle). Claims on Xiaohongshu about spending 1M RMB per year in New York are pure nonsense and clearly not based on any real research. Someone who can spend 1M RMB per year in New York could just as easily spend the same at UCSD. New York is a great place with rich cultural and entertainment options.
 
+![Subway travel times from Columbia to tech and finance offices in New York](/img/columbia-map.svg)
+
 ## Course Selection
 You can take many CS courses, making it suitable for career change to CS.
 

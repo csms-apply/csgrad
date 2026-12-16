@@ -13,6 +13,8 @@ sidebar_label: "NYU Tandon MSCS"
 
 最後一學期有coop，很爽
 
+![从 NYU Tandon 坐地铁到纽约科技和金融公司的时间图](/img/tandon-map.svg)
+
 ## 錄取bar和dp {#录取bar和dp}
 負責中國招生的director 是中國人，很看重中國學校的排名(985/211)，很喜歡錄中國名校的
 

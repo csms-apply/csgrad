@@ -14,6 +14,8 @@ Santa Clara University的Master of Science in Computer Science and Engineering�
 
 項目支持延期，第一年沒找到實習可以申請延期繼續找。選Master Thesis的同學甚至可以課程修完後每學期只修1學分thesis保住身份，同時全職實習，這個算是一個不錯的操作空間。
 
+![Santa Clara University 到 Meta、Google、NVIDIA、Apple 的驾车路线图](/img/scu-map.svg)
+
 ## 轉碼友好度 {#转码友好度}
 說實話，對轉碼同學不太友好。轉碼同學需要額外補3門不算畢業學分的先修課（彙編、邏輯設計、數據結構），費錢費時間，而且有掛科風險。身邊有轉碼的朋友認真學了彙編還是拿了C以下。這三門課如果waive不掉，建議去community college補，不要在學校上，學校那個老師講課質量堪憂。
 

@@ -16,6 +16,8 @@ description: "CS 비전공자의 전공 전환을 위한 Northeastern CS Align�
 
 Align은 현재 지원비가 없습니다.
 
+![Northeastern Silicon Valley에서 Meta, Google, NVIDIA, Apple까지의 운전 경로](/img/neu-sv-map.svg)
+
 
 ## 합격 선호도 및 대표 데이터 포인트
 학생 구성이 매우 다양합니다. 갓 졸업한 학생, 두 번째 석사를 하는 사람, 수년간 일하다 전공을 바꾼 사람이 섞여 있습니다. 중국인 학생 비중이 높아(과제 토론과 팀 프로젝트가 매우 편합니다) 인도 학생도 많습니다. 분위기가 친근하고 서로 도우며 함께 식사하거나 놀러 가는 일이 잦습니다. Align 한 기수는 대략 80-150명이고 프로그램은 계속 확장 중입니다.

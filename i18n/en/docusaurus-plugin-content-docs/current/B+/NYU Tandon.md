@@ -12,6 +12,8 @@ Important to distinguish this from NYU COURANT's MSCS -- COURANT's MSCS is very 
 
 The last semester has a co-op, which is great.
 
+![Subway travel times from NYU Tandon to tech and finance offices in New York](/img/tandon-map.svg)
+
 ## Admission Threshold & Data Points
 The director in charge of Chinese admissions is Chinese and values Chinese university rankings (985/211) highly -- they prefer admitting students from top Chinese universities.
 

@@ -8,6 +8,8 @@ description: "Columbia MSCE 的核心課可以怎樣搭配 CS 課程？本文介
 ## 項目介紹 {#项目介绍}
 一年半的項目，可以暑假實習，不支持秋季coop。有thesis選項，找到教授可以延畢。
 
+![从 Columbia 坐地铁到纽约科技和金融公司的时间图](/img/columbia-map.svg)
+
 ## 找工評價 {#找工评价}
 學校的career fair基本沒用，聽說之前bbg可以保底，但現在也沒聽說有人上岸。但是周圍基本投得早的還是能拿到面試。樓主做個dp，0實習還是能過簡歷關拿到了meta和amazon的offer。但也確實不是有些公司的target school。樓主0實習ace uber和snowflake oa被拒也就算了，有同學好幾段fanng實習oa全對也是被拒。找工肯定是uiuc和ucsd cs75這種public school的項目更好。
 

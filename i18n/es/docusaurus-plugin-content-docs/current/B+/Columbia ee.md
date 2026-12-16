@@ -11,6 +11,8 @@ description: "Reseñas de cursos de Columbia MSEE sobre bases de datos, cloud co
 
 Cocinando en casa y comiendo fuera (70% / 30%), el costo total de un año y medio ronda los 800K RMB (sin llevar una vida especialmente austera). Lo que se dice en Xiaohongshu de que en Nueva York se gasta 1M RMB al año es puro disparate y claramente no viene de ninguna investigación real. Quien logra gastar 1M RMB al año en Nueva York podría gastar lo mismo en UCSD. Nueva York es un gran lugar, con muchísima oferta cultural y de entretenimiento.
 
+![Mapa de tiempos en metro desde Columbia hasta empresas tecnológicas y financieras de Nueva York](/img/columbia-map.svg)
+
 ## Selección de cursos
 Puedes tomar muchos cursos de CS, así que sirve para un cambio de carrera a CS.
 

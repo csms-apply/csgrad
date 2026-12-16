@@ -14,6 +14,8 @@ Santa Clara University の Master of Science in Computer Science and Engineering
 
 プログラムは在籍延長が可能です。1年目にインターンが見つからなければ延長を申請できます。Master Thesis トラックを選んだ学生は、授業を終えた後も各学期に thesis を1単位登録するだけで学生ステータスを維持しながら、フルタイムでインターンができます。なかなか良い抜け道です。
 
+![Santa Clara University から Meta、Google、NVIDIA、Apple までの車のルート](/img/scu-map.svg)
+
 ## 専攻転換者へのやさしさ
 正直なところ、専攻転換者にはあまりやさしくありません。修了に必要な46単位に含まれない前提科目3つ（Assembly、Logic Design、Data Structures）を追加で履修する必要があり、費用も時間もかかるうえ、単位を落とすリスクも実際にあります。専攻転換の学生の中には、Assembly を一生懸命勉強しても C 未満だった人もいます。この3科目が免除できない場合は、学校ではなく community college で履修することをおすすめします。学校のその科目の先生は教え方の質に不安があります。
 

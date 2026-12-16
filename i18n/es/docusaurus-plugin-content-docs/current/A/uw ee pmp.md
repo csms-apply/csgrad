@@ -23,6 +23,8 @@ Aunque está clasificado como B- en Open CS, creo que por lo favorable que es pa
 
 UW también tiene una política de co-op: mientras el tiempo de CPT no supere un año, puedes hacer pasantías a tiempo completo en semestres distintos del verano. Puedes hacer 3 periodos de co-op y graduarte en el último semestre de verano. Los co-ops también pueden hacerse en China; las pasantías de co-op en China no requieren CPT. En 2024, un estudiante de años superiores hizo con éxito dos semestres consecutivos (junio-diciembre) de co-op en China y regresó a EE. UU. sin problemas.
 
+![Rutas en auto desde UW hasta Amazon, Google, Meta y Microsoft](/img/uw-map.svg)
+
 ## Recursos útiles
 https://ruit.me/blog/pmp
 

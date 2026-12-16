@@ -10,6 +10,8 @@ Este es un texto en defensa de la reputación de Columbia MSCS. Antes, mucha gen
 
 Este artículo cubre: 1. Evaluación de la búsqueda de empleo 2. Líneas 3. Reseñas de cursos 4. Información de admisión 5. Costos, para dar una descripción relativamente objetiva del programa Columbia MSCS.
 
+![Mapa de tiempos en metro desde Columbia hasta empresas tecnológicas y financieras de Nueva York](/img/columbia-map.svg)
+
 ## Evaluación de la búsqueda de empleo
 Quienes se tomaron en serio la búsqueda y postularon a diario prácticamente todos encontraron trabajo. La mayoría de las ofertas vinieron de empresas grandes (porque solo las grandes patrocinan a estudiantes internacionales).
 

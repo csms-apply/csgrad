@@ -15,6 +15,8 @@ Bastantes estudiantes pasan al PhD dentro del departamento. Si te interesa la in
 
 Los cursos son rigurosos y exigentes en matemáticas, por lo que muchos admitidos vienen de matemáticas. La mayoría de los estudiantes aquí apunta a un PhD o a trabajos de DS. Si estudias con dedicación durante dos años, lo que aprendas te preparará prácticamente para cualquier puesto de DS. (Eso sí, en la era de los LLM, los puestos de DS también piden habilidades de ML/DL.) El programa enseña muy bien lo necesario para ser Data Scientist. La career fair suele atraer más empresas del sector financiero de NYC.
 
+![Mapa de tiempos en metro desde NYU hasta empresas tecnológicas y financieras de Nueva York](/img/nyu-map.svg)
+
 
 ## Preferencias de admisión y casos representativos
 Suele admitir a egresados de pregrado en Estados Unidos de carreras de math/stat/econ en universidades del top 50. El alumnado es aproximadamente 1/3 chino, 1/3 coreano + indio y 1/3 blanco y de otros orígenes.

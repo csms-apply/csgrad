@@ -17,6 +17,8 @@ description: "CMU SE-SV 的硅谷校區與匹茲堡本部有哪些差別？本�
 3. 能獨立自學，或者只把它當跳板
 因為選課自由度受限，很多同學會自己利用匹茲堡本部的在線課程或資料補課，真正想學系統/算法/機器學習，往往得靠自學。如果你把SE-SV當成一年的跳板，爭取實習—全職—留灣區，這還OK。
 
+![CMU Silicon Valley 到 Meta、Google、NVIDIA、Apple 的驾车路线图](/img/cmu-sv-map.svg)
+
 
 ## 錄取bar {#录取bar}
 不乏海本和985/211高GPA的，難度比不上ece和msin

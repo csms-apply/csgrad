@@ -23,6 +23,8 @@ Although ranked B- on Open CS, I think its job-hunting friendliness can be rated
 
 UW also has a co-op policy: as long as CPT time doesn't exceed one year, you can do full-time internships in semesters beyond summer. You can do 3 co-op terms, then graduate in the final summer semester. Co-ops can also be done in China -- co-op internships in China don't require CPT. In 2024, a senior student successfully did two consecutive semesters (June-December) of co-op internships in China and returned to the US without issues.
 
+![Driving routes from UW to Amazon, Google, Meta and Microsoft](/img/uw-map.svg)
+
 ## Useful Resources
 https://ruit.me/blog/pmp
 
