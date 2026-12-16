@@ -16,6 +16,8 @@ Không khác biệt nhiều so với INI ngay bên cạnh. Thậm chí tên chư
 
 Môn học rất hay nhưng cuộc sống thì thật sự mệt mỏi. Trong học kỳ bạn tốn rất nhiều thời gian cho lab và project, có thể ảnh hưởng đến việc luyện LeetCode.
 
+![Kế hoạch chọn môn CMU ECE theo học kỳ](/img/cmu-ece-courses.svg)
+
 ## Ngưỡng trúng tuyển & DataPoints
 Sinh viên đại học ngành CS/EE/ECE/DS/ME đều có thể nộp. GPA 3.7+.
 Nếu may mắn thì trước đây cũng từng có DataPoints trúng tuyển với GPA 3.5. Kỳ 24 Fall chỉ tiêu giảm mạnh, và gần như toàn bộ suất rơi vào sinh viên đại học của chính trường.

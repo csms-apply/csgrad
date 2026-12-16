@@ -16,6 +16,8 @@ ECE 트랙 자체는 저수준/하드웨어 쪽으로 기울어 있지만, CMU�
 
 수업은 훌륭하지만 생활은 정말 지칩니다. 학기 중에 lab과 project를 하는 데 엄청난 시간이 들어서 LeetCode 준비에도 영향이 있을 수 있습니다.
 
+![CMU ECE 학기별 수강 계획](/img/cmu-ece-courses.svg)
+
 ## 합격 기준 & DataPoints
 CS/EE/ECE/DS/ME 학부생 모두 지원할 수 있습니다. GPA 3.7+.
 운이 좋으면 GPA 3.5로 합격한 DataPoints도 예전에 있었습니다. 24 Fall에는 정원이 크게 줄었고, 자리가 거의 전부 재학생에게 돌아갔습니다.

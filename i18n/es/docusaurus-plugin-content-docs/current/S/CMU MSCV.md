@@ -11,6 +11,7 @@ title: "Guía de admisión de CMU MSCV: cursos y experiencia en el programa"
 ## Descripción del programa
 Programa de CV de 1.5 años del Robotics Institute de SCS. La pasantía de verano es obligatoria, pero se puede sustituir por investigación de verano en el campus.
 
+![Plan de cursos de CMU MSCV por semestre](/img/cmu-mscv-courses.svg)
 
 ## Preferencias de admisión
 Pone mucho énfasis en que el perfil encaje. Prefiere candidatos con publicaciones en conferencias top de CV, experiencia de investigación en CV o pasantías/trabajo en CV. Quienes no tienen formación en CV necesitan números muy altos.

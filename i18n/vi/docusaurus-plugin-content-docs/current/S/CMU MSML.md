@@ -10,6 +10,7 @@ title: "Hướng dẫn ứng tuyển CMU MSML: môn học và trải nghiệm ch
 ## Tổng quan chương trình
 Chương trình chủ lực thuộc SCS. Chương trình học gần như toàn bộ là các môn liên quan đến ML, với 9 môn ML bắt buộc. Làm RA có thể trang trải tới 75% học phí, nhưng còn tùy giáo sư hướng dẫn có sẵn lòng chi trả hay không và chi bao nhiêu. Nếu chuyển lên PhD trong cùng khoa, bạn chỉ cần học thêm một môn, rất tuyệt. Nhiều bạn quanh tôi đã chuyển lên PhD. ML là một khoa gắn kết chặt chẽ, thường xuyên có sự kiện và hội thảo, nên mọi người đều quen biết nhau.
 
+![Kế hoạch chọn môn CMU MSML theo học kỳ](/img/cmu-msml-courses.svg)
 
 ## Ngưỡng trúng tuyển và các trường hợp tiêu biểu
 

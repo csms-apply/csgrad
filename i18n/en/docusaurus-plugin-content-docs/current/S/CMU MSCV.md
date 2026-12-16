@@ -11,6 +11,7 @@ title: "CMU MSCV Admissions Guide: Courses and Program Experience"
 ## Program Overview
 A 1.5-year CV program under SCS Robotics Institute. Summer internship is mandatory but can be substituted with on-campus summer research.
 
+![CMU MSCV course plan by semester](/img/cmu-mscv-courses.svg)
 
 ## Admission Preferences
 Strong emphasis on being a good match. Prefers candidates with top CV conference publications, CV research experience, or CV internship/work experience. Candidates without a CV background need very high metrics.

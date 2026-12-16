@@ -18,6 +18,9 @@ ECE 方向本身會偏底層，但由於 CMU 是轉碼大本營，ECE 也提供�
 
 
 課程很不錯 但確實活的很累 平時寫lab寫project要花大量時間，所以刷題也可能受影響吧
+
+![CMU ECE 选课时间表](/img/cmu-ece-courses.svg)
+
 ## 錄取bar 和dp {#录取bar-和dp}
 CS/EE/ECE/DS/ME本科都可以申請，gpa 3.7+，
 運氣好，往年也有3.5錄取的dp，24 fall大幅度縮招，名額幾乎都給本校的了

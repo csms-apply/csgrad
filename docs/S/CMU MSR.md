@@ -13,6 +13,8 @@ sidebar_label: "CMU MSR"
 
 全奖也是不准确的，主要看你和导师约的面试时候的面试表现和你对这个领域熟不熟悉，还有配套的工具链的熟悉程度，有可能只cover一些，甚至找不到导师都有可能
 
+![CMU MSR 选课时间表](/img/cmu-msr-courses.svg)
+
 ## 录取dp
 1. CMU ME本科，两篇pub
 2. 印度同学本科gpa9.12/10, toefl 115, 有微软和aws全职经历

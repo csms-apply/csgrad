@@ -12,6 +12,8 @@ Có thể coi như nộp PhD. MSR là chương trình hai năm thiên về nghi�
 
 Học bổng toàn phần cũng không được đảm bảo. Chủ yếu tùy vào phần thể hiện khi phỏng vấn với giáo sư, mức độ am hiểu lĩnh vực nghiên cứu và độ thành thạo bộ công cụ liên quan. Bạn có thể chỉ được tài trợ một phần, thậm chí có thể không tìm được giáo sư hướng dẫn nào.
 
+![Kế hoạch chọn môn CMU MSR theo học kỳ](/img/cmu-msr-courses.svg)
+
 ## Hồ sơ trúng tuyển
 1. Cử nhân ME tại CMU, hai bài báo
 2. Sinh viên Ấn Độ, GPA cử nhân 9.12/10, TOEFL 115, từng làm toàn thời gian ở Microsoft và AWS

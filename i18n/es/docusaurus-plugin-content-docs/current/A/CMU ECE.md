@@ -16,6 +16,8 @@ No hay mucha diferencia con INI, el vecino. De hecho, tener "computer" en el nom
 
 Los cursos son excelentes, pero la vida es realmente agotadora. Los labs y proyectos consumen muchísimo tiempo durante el semestre, así que la práctica de LeetCode también puede verse afectada.
 
+![Plan de cursos de CMU ECE por semestre](/img/cmu-ece-courses.svg)
+
 ## Umbral de admisión y casos
 Pueden postular egresados de pregrado en CS/EE/ECE/DS/ME. GPA 3.7+.
 Con algo de suerte, en años anteriores hubo casos de admisión con GPA 3.5. En 24 Fall hubo recortes importantes de cupos, que fueron casi por completo a estudiantes de la propia universidad.

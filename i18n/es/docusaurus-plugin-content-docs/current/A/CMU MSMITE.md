@@ -60,6 +60,9 @@ Tomar estos 3 cursos ya no cuenta para el cupo de 24 unidades de electivas, así
 6. 10714: Deep Learning Systems: construyes una implementación de PyTorch. Curso muy práctico. Tomarlo te convierte en un perfil muy afín a NVIDIA.
 
 ## Planificación de cursos
+
+![Plan de cursos de CMU MSMITE por semestre](/img/cmu-msmite-courses.svg)
+
 ### Modo relajado (versión puramente para buscar empleo)
 25 Summer: pasantía, práctica de LeetCode, edición del currículum, proyectos, diversión
 25 Fall: 14776 (Negocios/Gestión), 14740 (Network), 15513
