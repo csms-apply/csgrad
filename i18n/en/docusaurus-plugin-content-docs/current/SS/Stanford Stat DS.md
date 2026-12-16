@@ -10,10 +10,6 @@ title: "Stanford Statistics Data Science Admissions Guide: Courses and Program E
 ## Program Overview
 Stanford DS has the best professors, a beautiful campus, and impressive classmates (many with 4+ YOE who got tired of Wall Street and came back to school). Research quality is outstanding, and you can do a lot of interdisciplinary research.
 
-![Driving routes from Stanford to the Meta, Google, NVIDIA and Apple headquarters](/img/stanford-map.svg)
-
-*Estimated times without traffic. Logos belong to their respective owners; CS Grad is not affiliated with the university or companies shown.*
-
 ## Admission Threshold & Data Points
 Each cohort admits around 50 students.
 Almost all are US undergrads, top GPA (3.9+) from top schools, GRE 330+ -- that kind of profile.

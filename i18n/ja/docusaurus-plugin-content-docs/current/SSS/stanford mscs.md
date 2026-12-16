@@ -12,8 +12,6 @@ description: "Stanford MSCS の履修体験、TA/RA の機会、キャンパス�
 
 ![Stanford から Meta、Google、NVIDIA、Apple 本社までの車のルート](/img/stanford-map.svg)
 
-*渋滞がない場合の推定時間です。ロゴは各所有者に帰属し、CS Grad は図中の大学および企業と提携関係にありません。*
-
 
 
 

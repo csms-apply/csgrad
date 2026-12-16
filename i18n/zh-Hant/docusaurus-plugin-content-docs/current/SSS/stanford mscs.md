@@ -12,8 +12,6 @@ description: "Stanford MSCS 的選課體驗、TA/RA 機會與校園生活，附�
 
 ![Stanford 到 Meta、Google、NVIDIA、Apple 总部的驾车路线图](/img/stanford-map.svg)
 
-*不堵車時的估算時間。圖中標誌歸各自所有者，CS Grad 與圖中學校和公司無關聯。*
-
 
 
 

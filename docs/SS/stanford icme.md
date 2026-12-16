@@ -14,10 +14,6 @@ General 、Data Science
 、Imaging Science
 、MCF，其中录取难度： MCF > general > data science > imaging science
 
-![Stanford 到 Meta、Google、NVIDIA、Apple 总部的驾车路线图](/img/stanford-map.svg)
-
-*不堵车时的估算时间。图中标志归各自所有者，CS Grad 与图中学校和公司无关联。*
-
 ## 录取bar和dp
 几乎一定得是target school，国内是清北华5(陆本往年招生人数几乎只招1人，对于陆本申请icme的难度可能堪比申请SSS的项目)，美国得至少是ucsd 这个级别的学校以上，一般录的人比较多的都来自HYPSM+Caltech，再加上UC系学校，CMU，UIUC等。欧洲大陆是牛剑+巴黎综合理工，加拿大是UWaterloo 和UofT。零星有一些别的学校的，但是需要别的方面很出彩（推荐信强度很大或者有很好的connection）
 

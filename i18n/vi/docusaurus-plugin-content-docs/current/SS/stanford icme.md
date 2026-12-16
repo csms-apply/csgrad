@@ -11,10 +11,6 @@ title: "Hướng dẫn ứng tuyển Stanford ICME: môn học và trải nghi�
 Yêu cầu về nền tảng toán rất cao. Nếu bạn đã học nhiều môn DS ở bậc cử nhân, hoặc học chuyên ngành DS, hãy cân nhắc nộp vào nhánh ICME DS. Nhánh này rất linh hoạt -- có thể đi quant hoặc lùi về làm SDE. ICME có bốn nhánh:
 General, Data Science, Imaging Science và MCF. Độ khó trúng tuyển: MCF > General > Data Science > Imaging Science
 
-![Lộ trình lái xe từ Stanford đến trụ sở Meta, Google, NVIDIA và Apple](/img/stanford-map.svg)
-
-*Thời gian ước tính khi không tắc đường. Logo thuộc về chủ sở hữu tương ứng; CS Grad không liên kết với trường và các công ty trong hình.*
-
 ## Ngưỡng trúng tuyển và data point
 Gần như chắc chắn bạn phải đến từ trường mục tiêu. Ở trong nước (Trung Quốc), đó là Thanh Hoa, Bắc Đại và C5 (những năm trước số người trúng tuyển có bằng cử nhân từ Trung Quốc đại lục về cơ bản chỉ có 1 người -- với ứng viên Trung Quốc đại lục, độ khó vào ICME có thể ngang các chương trình hạng SSS). Ở Mỹ, bạn cần học ít nhất ở trường cỡ UCSD trở lên. Những trường thường có nhiều người trúng tuyển gồm HYPSM + Caltech, cộng thêm các trường UC, CMU, UIUC, v.v. Ở châu Âu là Oxbridge + Ecole Polytechnique. Ở Canada là UWaterloo và UofT. Các trường khác thỉnh thoảng cũng có người đậu, nhưng họ phải đặc biệt nổi bật ở các mặt khác (thư giới thiệu rất mạnh hoặc có quan hệ tốt).
 

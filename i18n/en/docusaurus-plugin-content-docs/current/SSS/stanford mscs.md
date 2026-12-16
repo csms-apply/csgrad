@@ -12,8 +12,6 @@ The best of the best -- the only program with no drawbacks. Unbeatable location 
 
 ![Driving routes from Stanford to the Meta, Google, NVIDIA and Apple headquarters](/img/stanford-map.svg)
 
-*Estimated times without traffic. Logos belong to their respective owners; CS Grad is not affiliated with the university or companies shown.*
-
 
 
 

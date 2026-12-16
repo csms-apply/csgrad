@@ -12,8 +12,6 @@ Lo mejor de lo mejor: el único programa sin puntos débiles. Ubicación insuper
 
 ![Rutas en auto desde Stanford hasta las sedes de Meta, Google, NVIDIA y Apple](/img/stanford-map.svg)
 
-*Tiempos estimados sin tráfico. Los logotipos pertenecen a sus respectivos dueños; CS Grad no está afiliado a la universidad ni a las empresas que aparecen.*
-
 
 
 
