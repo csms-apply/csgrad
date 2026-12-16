@@ -48,10 +48,6 @@ Chong Li 교수가 가르치며, 가을에는 6885 과목도 개설합니다. �
 ## 취업 결과
 Meta 인턴과 Amazon 인턴 취업 사례가 있습니다. 서류 심사 통과는 쉽고, 나머지는 전적으로 개인에게 달려 있습니다. Bloomberg도 Columbia에서 채용합니다. Columbia는 Bloomberg 내부 시스템에서 ROI가 높은 학교로 평가되어, 일부러 와서 채용과 면접을 진행합니다(2022년에 대규모로 채용했습니다).
 
-위치가 매우 좋아서, 뉴욕의 이 회사들까지 지하철로 약 40분 걸립니다. 자세한 내용은 그림을 참고하세요.
-
-![Columbia에서 뉴욕 테크·금융 기업까지의 지하철 소요 시간 지도](/img/columbia-map.svg)
-
 1. SUSTech EE 학부, 텍사스 하드웨어 신입 포지션 획득
 2. Shanghai University EE 학부, 중국 중소기업 인턴 경험, 한 테크 기업의 정규직 MLE 포지션 획득, 총보상 25만 달러
 3. HUST electronic and information engineering 학부, 2025년 졸업, 미국 중소기업 product manager 포지션 획득
