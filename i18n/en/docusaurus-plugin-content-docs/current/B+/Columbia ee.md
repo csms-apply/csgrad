@@ -11,8 +11,6 @@ description: "Columbia MSEE course reviews span databases, cloud computing, algo
 
 Cooking at home + eating out (70% / 30%), the total cost for one and a half years is around 800K RMB (not a particularly frugal lifestyle). Claims on Xiaohongshu about spending 1M RMB per year in New York are pure nonsense and clearly not based on any real research. Someone who can spend 1M RMB per year in New York could just as easily spend the same at UCSD. New York is a great place with rich cultural and entertainment options.
 
-![Subway travel times from Columbia to tech and finance offices in New York](/img/columbia-map.svg)
-
 ## Course Selection
 You can take many CS courses, making it suitable for career change to CS.
 
@@ -50,6 +48,10 @@ The admission threshold is friendly -- there are data points of 985 university s
 5. Utah EE + Math undergrad, GPA 3.95
 ## Job Outcomes
 Has Meta intern and Amazon intern placements. Getting past the resume screen is easy; the rest is entirely up to the individual. Bloomberg also recruits from Columbia -- Columbia is rated as a high-ROI school in Bloomberg's internal system, so they specifically come to recruit and interview (recruited a large batch in 2022).
+
+The location is fairly convenient: these New York offices are about 40 minutes away by subway.
+
+![Subway travel times from Columbia to tech and finance offices in New York](/img/columbia-map.svg)
 
 1. SUSTech EE undergrad, landed hardware new grad in Texas
 2. Shanghai University EE undergrad, had small company internship in China, landed a full-time MLE role at a tech company, total compensation $250K

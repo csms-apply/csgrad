@@ -8,10 +8,12 @@ description: "Columbia MSCE 的核心课可以怎样搭配 CS 课程？本文介
 ## 项目介绍
 一年半的项目，可以暑假实习，不支持秋季coop。有thesis选项，找到教授可以延毕。
 
-![从 Columbia 坐地铁到纽约科技和金融公司的时间图](/img/columbia-map.svg)
-
 ## 找工评价
 学校的career fair基本没用，听说之前bbg可以保底，但现在也没听说有人上岸。但是周围基本投得早的还是能拿到面试。楼主做个dp，0实习还是能过简历关拿到了meta和amazon的offer。但也确实不是有些公司的target school。楼主0实习ace uber和snowflake oa被拒也就算了，有同学好几段fanng实习oa全对也是被拒。找工肯定是uiuc和ucsd cs75这种public school的项目更好。
+
+地理位置还是比较方便的，坐地铁到纽约这些公司大概 40 分钟。
+
+![从 Columbia 坐地铁到纽约科技和金融公司的时间图](/img/columbia-map.svg)
 
 1. BITS Pilani 电子通信本科，本科期间有 nvidia ASIC 实习，2025年 Arm SoC intern，2026年 Arm Graduate Engineer 全职。
 

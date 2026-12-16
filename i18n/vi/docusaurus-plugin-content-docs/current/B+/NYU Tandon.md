@@ -12,8 +12,6 @@ Cần phân biệt rõ với MSCS của NYU COURANT -- MSCS của COURANT thiên
 
 Học kỳ cuối có co-op, khá tốt.
 
-![Bản đồ thời gian đi tàu điện ngầm từ NYU Tandon đến các công ty công nghệ và tài chính ở New York](/img/tandon-map.svg)
-
 ## Ngưỡng trúng tuyển & DataPoints
 Giám đốc phụ trách tuyển ứng viên Trung Quốc là người Trung Quốc và rất coi trọng xếp hạng đại học Trung Quốc (985/211), nên ưu tiên nhận sinh viên từ các trường top của Trung Quốc.
 
@@ -21,6 +19,10 @@ Nhiều sinh viên Fudan với GPA 3.3 vào NYU Tandon.
 
 ## Kết quả tìm việc & DataPoints
 Không tốt, khá bình thường.
+
+Vị trí thuận tiện: đi tàu điện ngầm đến các văn phòng này ở New York mất khoảng 20–35 phút.
+
+![Bản đồ thời gian đi tàu điện ngầm từ NYU Tandon đến các công ty công nghệ và tài chính ở New York](/img/tandon-map.svg)
 
 1. Đại học ở nước ngoài, thực tập ở Amazon, nhận offer new grad ở JP Morgan
 2. Đại học ở Ấn Độ, 2 lần thực tập 4 tháng, nhận offer Tesla

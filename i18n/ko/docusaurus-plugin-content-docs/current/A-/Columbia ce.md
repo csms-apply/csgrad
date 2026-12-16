@@ -8,10 +8,12 @@ description: "Columbia MSCE 수업 후기와 CS 수강 신청 유연성, 논문 
 ## 프로그램 개요
 1.5년 프로그램입니다. 여름 인턴십은 할 수 있지만 가을 co-op은 지원되지 않습니다. 논문 옵션이 있어서 교수님을 찾으면 졸업 시기를 늦출 수 있습니다.
 
-![Columbia에서 뉴욕 테크·금융 기업까지의 지하철 소요 시간 지도](/img/columbia-map.svg)
-
 ## 구직 후기
 학교 커리어 페어는 사실상 쓸모가 없습니다. 예전에는 Bloomberg가 안전망이었다고 들었지만, 지금은 거기에 간 사람도 들어 보지 못했습니다. 다만 주변을 보면 일찍 지원한 사람은 그래도 인터뷰를 받을 수 있었습니다. 한 가지 DataPoints로, 저는 인턴십이 하나도 없었는데도 서류 심사를 통과해 Meta와 Amazon에서 오퍼를 받았습니다. 하지만 Columbia가 일부 회사의 타깃 스쿨이 아닌 것은 사실입니다. 인턴십 0개로 Uber와 Snowflake의 OA를 만점 받았는데도 불합격했습니다. FAANG 인턴십이 여러 개인 동기도 OA에서 만점을 받고도 불합격했습니다. 구직에는 UIUC나 UCSD CS75 같은 주립대 프로그램이 확실히 더 낫습니다.
+
+위치는 꽤 편리한 편으로, 뉴욕의 이 회사들까지 지하철로 약 40분 걸립니다.
+
+![Columbia에서 뉴욕 테크·금융 기업까지의 지하철 소요 시간 지도](/img/columbia-map.svg)
 
 1. BITS Pilani Electronics & Communications 학사, 학부 재학 중 NVIDIA ASIC 인턴십, 2025년 Arm SoC 인턴, 2026년부터 Arm Graduate Engineer 정규직.
 

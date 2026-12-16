@@ -10,8 +10,6 @@ Here to give you a reality check -- this program is actually much worse than wha
 
 Truly the center of the universe. Although the school is on an island and getting off isn't the most convenient, the subway near campus can take you to any major NYC attraction or entertainment venue within 30 minutes. It may have the most expensive total cost of any CS-related program in the US -- without scholarships, the two-year total cost is estimated at $220K+. The school is small, so research competition is much less than at large public universities, though the PhD situation is unclear. Most students live in the dorms, so campus life is decent -- easy to get together for board games or Mafia. Job hunting outcomes are mediocre and it's basically not a target school for any major tech company. Students are generally normal people with interesting backgrounds.
 
-![Subway travel times from Cornell Tech to tech and finance offices in New York](/img/cornelltech-map.svg)
-
 Reasons for the B+ rating:
 1. Expensive ($220K+). Even with scholarships, they won't cover much. The only known case of a 50% scholarship was a US green card holder -- Chinese nationals basically can't get that level of aid.
 2. Job hunting outcomes are not ideal. Multiple students who enrolled in 24 Fall reported that the job market was very tough.
@@ -56,6 +54,8 @@ Job hunting info is limited to mainland Chinese students for 25 Summer Intern; I
 CT awards a Cornell degree, so it can roughly be seen as Cornell. It seems like Cornell isn't a target school for major tech companies -- among people I know, Meta, Google, Apple, Uber, and other well-known big tech companies have very few placements. Bloomberg, the big sponsor, does give interview opportunities, and the HR representative for our school is reasonably proactive. Compared to some data points where candidates get ghosted for two to three months, CT's next steps are generally completed within 7-30 days. In October they collected a batch of resumes from the school and came for on-site interviews, but as of now no Chinese student has gotten a 25 Summer intern offer from them. Compared to the degree to which Paycom recruits from Rice, it's far behind.
 
 Everyone still looking for Summer Interns is probably counting on Amazon's big hiring wave in 2025, but that has nothing to do with CT, lol. In summary, the school provides basically no help with job hunting, and the Cornell title may not be as valuable in the job market as some engineering-focused schools.
+
+![Subway travel times from Cornell Tech to tech and finance offices in New York](/img/cornelltech-map.svg)
 
 1. SCU transfer to US undergrad, four months of small company internship, landed Meta new grad
 

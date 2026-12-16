@@ -10,8 +10,6 @@ This is a post defending Columbia MSCS's reputation. Previously, many people rea
 
 This article covers: 1. Job Hunting Assessment 2. Tracks 3. Course Reviews 4. Admission Info 5. Costs -- providing a relatively objective description of the Columbia MSCS program.
 
-![Subway travel times from Columbia to tech and finance offices in New York](/img/columbia-map.svg)
-
 ## Job Hunting Assessment
 Those who took job hunting seriously and applied daily basically all found jobs. Most offers were from big companies (since only large companies sponsor international students).
 
@@ -19,7 +17,9 @@ People around me received intern offers from Adobe, TikTok, Meta, Amazon, NVIDIA
 
 However, the job hunting atmosphere in Columbia CS is indeed not very strong. The career fair only has Bloomberg, undergrad career fairs don't allow graduate students to attend, and there's a general lack of support.
 
+The location is fairly convenient: these New York offices are about 40 minutes away by subway.
 
+![Subway travel times from Columbia to tech and finance offices in New York](/img/columbia-map.svg)
 
 ## Tracks
 Columbia CS has over ten tracks. The most popular ones are Software Systems and Machine Learning. I chose the former. The Machine Learning track has fewer required courses and is more flexible. The Software Systems track has more restrictions, but the course content is basically all SDE-related. If you need to simultaneously send out resumes + grind LeetCode + prepare for interviews + handle coursework, the workload is really not small.

@@ -10,8 +10,6 @@ Vengo a darte un baño de realidad: este programa es en verdad mucho peor de lo 
 
 De verdad es el centro del universo. Aunque la escuela está en una isla y salir no es lo más cómodo, el metro cercano al campus te lleva a cualquier atracción o lugar de entretenimiento importante de NYC en menos de 30 minutos. Puede que tenga el costo total más alto de cualquier programa relacionado con CS en EE. UU.: sin becas, el costo total de dos años se estima en $220K+. La escuela es pequeña, así que la competencia por investigación es mucho menor que en las grandes universidades públicas, aunque la situación del PhD no está clara. La mayoría de los estudiantes vive en las residencias, así que la vida en el campus está bien: es fácil juntarse a jugar juegos de mesa o Mafia. Los resultados en la búsqueda de empleo son mediocres y básicamente no es una target school para ninguna gran tecnológica. Los estudiantes suelen ser gente normal con trayectorias interesantes.
 
-![Mapa de tiempos en metro desde Cornell Tech hasta empresas tecnológicas y financieras de Nueva York](/img/cornelltech-map.svg)
-
 Razones de la calificación B+:
 1. Caro ($220K+). Incluso con becas, no cubren gran cosa. El único caso conocido de una beca del 50% fue el de alguien con green card de EE. UU.; los ciudadanos chinos prácticamente no consiguen ese nivel de ayuda.
 2. Los resultados en la búsqueda de empleo no son ideales. Varios estudiantes que entraron en 24 Fall contaron que el mercado laboral estaba muy duro.
@@ -56,6 +54,8 @@ La información sobre empleo se limita a los estudiantes de China continental pa
 CT otorga un título de Cornell, así que a grandes rasgos se puede ver como Cornell. Al parecer Cornell no es una target school para las grandes tecnológicas: entre la gente que conozco, Meta, Google, Apple, Uber y otras big tech conocidas tienen muy pocas colocaciones. Bloomberg, el gran patrocinador, sí da oportunidades de entrevista, y la persona de RR. HH. asignada a nuestra escuela es razonablemente proactiva. Frente a algunos casos en que a los candidatos los dejan sin respuesta dos o tres meses, en CT los siguientes pasos suelen completarse en 7-30 días. En octubre recogieron un lote de currículums de la escuela y vinieron a hacer entrevistas presenciales, pero hasta ahora ningún estudiante chino ha recibido de ellos una oferta de pasantía de 25 Summer. Comparado con lo mucho que Paycom recluta en Rice, está muy por detrás.
 
 Todos los que siguen buscando Summer Intern probablemente cuentan con la gran ola de contrataciones de Amazon en 2025, pero eso no tiene nada que ver con CT, jaja. En resumen, la escuela no aporta prácticamente ninguna ayuda para buscar trabajo, y el nombre de Cornell puede no valer tanto en el mercado laboral como el de algunas escuelas enfocadas en ingeniería.
+
+![Mapa de tiempos en metro desde Cornell Tech hasta empresas tecnológicas y financieras de Nueva York](/img/cornelltech-map.svg)
 
 1. Transferencia desde SCU a un pregrado en EE. UU., cuatro meses de pasantía en una empresa pequeña, consiguió puesto new grad en Meta
 

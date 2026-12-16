@@ -16,8 +16,6 @@ nyucds，可以看到它們很重視research。不怎麼適合轉碼，適合找
 
 課程硬核，對數學要求比較高，因此招數學系的同學很多。來的同學基本都是為了讀博/找ds工作的，安心學兩年學到的東西基本能匹配任何一家ds崗位了。（不過在LLM橫行的年代，ds也都得會ml/dl等必備技能了），能很好的學習到當一名Data Scientist所需要的知識,career fair來的比較多的，也都是紐約金融業的公司比較多
 
-![从 NYU 坐地铁到纽约科技和金融公司的时间图](/img/nyu-map.svg)
-
 
 ## 錄取bar 和dp {#录取bar-和dp}
 傾向於錄美本top50的math/stat/econ major。大概是1/3 的中國人，1/3的韓國+印度人，1/3的白人和其他族裔
@@ -39,6 +37,10 @@ Average TOEFL (where required): 111
 
 ## 找工情況 {#找工情况}
 主要是找ds的崗位比較多，上岸率在同等級ds項目中算是很不錯了
+
+地理位置很方便，坐地鐵到紐約這些公司大概 20 分鐘。
+
+![从 NYU 坐地铁到纽约科技和金融公司的时间图](/img/nyu-map.svg)
 
 1. nyu data science 本科有多段research 經歷上岸小廠ds intern
 2. uci ds本科上岸c3 ai
