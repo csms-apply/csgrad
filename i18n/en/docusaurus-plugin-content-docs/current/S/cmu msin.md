@@ -36,7 +36,7 @@ The program values essays highly. There's no traditional SOP -- instead there ar
 
 Career changers are welcome -- there's a data point of a medical student (5-year clinical medicine undergrad) who completed CS prerequisites and was admitted to MSIN.
 
-![CMU MSIN Fall 2024 admit profile: school, GPA, rank, English test, internships and research](/img/en/cmu-msin-admits.svg)
+![CMU MSIN admitted-student GPA distribution](/img/en/msingpa.svg)
 
 
 
