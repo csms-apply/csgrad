@@ -8,8 +8,6 @@ description: "A reference list of CS and related master's programs discussed for
 
 ![When each CS master's program allows a full-time co-op](/img/coop-timeline.svg)
 
-**CPT note (December 2026)**: In August 2026, CPT rules were tightened and elective internships no longer qualified. On November 17 a court [paused the new rules nationwide](https://www.nafsa.org/legal-defense-CPT), but the case is ongoing and schools are resuming at different speeds. Check with your international office first.
-
 Gatech MSCS
 
 Gatech MS CSE — a separate degree from MSCS, no need to transfer into the MSCS program; co-op is GT's institute-wide Graduate Co-op Program, which CSE students can also join

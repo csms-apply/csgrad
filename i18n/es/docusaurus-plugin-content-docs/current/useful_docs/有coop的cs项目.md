@@ -8,8 +8,6 @@ description: "Una lista de referencia de maestrías en CS y áreas afines con co
 
 ![Cuándo permite cada máster en CS un co-op a tiempo completo](/img/coop-timeline.svg)
 
-**Aviso sobre CPT (diciembre de 2026)**: En agosto de 2026 se endurecieron las reglas de CPT y las prácticas optativas dejaron de calificar. El 17 de noviembre un tribunal [suspendió las nuevas reglas en todo el país](https://www.nafsa.org/legal-defense-CPT), pero el caso sigue abierto y cada universidad se reactiva a su ritmo. Consulta antes con la oficina internacional.
-
 Gatech MSCS
 
 Gatech MS CSE — un título distinto del MSCS, no hace falta transferirse al programa de MSCS; el co-op es el Graduate Co-op Program de todo GT, al que también pueden entrar los estudiantes de CSE

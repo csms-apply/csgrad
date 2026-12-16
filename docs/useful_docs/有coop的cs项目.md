@@ -9,8 +9,6 @@ description: "整理文中提到的 CS 及相关硕士 Co-op 项目，涉及 Geo
 
 ![各 CS 硕士项目什么时候可以全职 co-op](/img/coop-timeline.svg)
 
-**CPT 提醒（2026 年 12 月）**：2026 年 8 月 CPT 政策收紧，选修性质的实习不再批。11 月 17 日法院在全国[暂停了新规](https://www.nafsa.org/legal-defense-CPT)，但案子还没完，各校恢复的进度也不一样，去之前一定先问学校国际办。
-
 Gatech mscs
 
 Gatech ms cse  和 mscs 是两个独立学位，不需要转入mscs项目；co-op 是 GT 全校的 Graduate Co-op Program，cse 学生也可以参加
