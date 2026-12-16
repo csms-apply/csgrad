@@ -16,8 +16,6 @@ Nếu muốn nộp vào chương trình này, lưu ý là bạn không được 
 
 Align hiện không thu phí nộp hồ sơ.
 
-![Lộ trình lái xe từ Northeastern Silicon Valley đến Meta, Google, NVIDIA và Apple](/img/neu-sv-map.svg)
-
 
 ## Xu hướng tuyển chọn và các trường hợp tiêu biểu
 Thành phần sinh viên cực kỳ đa dạng: người mới tốt nghiệp, người học thạc sĩ thứ hai, và người chuyển ngành sau nhiều năm đi làm. Sinh viên Trung Quốc chiếm tỷ lệ lớn (bàn bài tập và làm dự án nhóm rất tiện), cũng có nhiều sinh viên Ấn Độ. Không khí thân thiện, mọi người giúp đỡ nhau, thường xuyên đi ăn và đi chơi cùng nhau. Mỗi khóa Align có khoảng 80-150 sinh viên, và chương trình vẫn đang mở rộng.
@@ -30,6 +28,10 @@ Từ kỳ Fall 2025, độ hot giảm và ngưỡng trúng tuyển đã hạ xu�
 ## Kết quả tìm việc và các trường hợp tiêu biểu
 
 Giá trị cốt lõi vẫn là tìm việc / Co-op. Điểm mạnh lớn nhất của Thung lũng Silicon là: nằm ngay trung tâm ngành công nghệ, nên về lý thuyết cơ hội thực tập rất dồi dào, và hệ thống Co-op của NEU thật sự mạnh, nhiều công ty tuyển riêng sinh viên Northeastern qua hệ thống này. Amazon và một số công ty tương tự thậm chí có chương trình chuẩn bị dành riêng cho Align (giúp bạn luyện OA, nhưng không đảm bảo đậu). Tuy nhiên thực tế khá phũ phàng, nhất là sau giai đoạn suy thoái 2023-2025: cố vấn hỗ trợ có hạn, thường chỉ dừng ở câu "tập trung vào việc học trước đã". Tỷ lệ có việc vào khoảng 1/3 đến 1/2 số sinh viên tìm được thực tập/việc chính thức tương đối sớm, còn nhận được lời mời quay lại (return offer) từ công ty lớn thì khó. Rốt cuộc vẫn phụ thuộc vào năng lực bản thân: cày LeetCode + dự án + CV. Rất nên cày thật lực trước khi nhập học hoặc trong năm đầu (tối thiểu 200-400 bài làm điểm khởi đầu), để có thể đi thực tập ngay từ học kỳ thứ ba. Nhiều người hối hận vì không bắt đầu sớm hơn, để rồi trong kỳ co-op phải tan làm xong lại thức trắng đêm ở thư viện.
+
+Vị trí thuận tiện cho công việc: nếu không tắc đường, lái xe đến Meta, Google, NVIDIA và Apple mất khoảng 10–30 phút.
+
+![Lộ trình lái xe từ Northeastern Silicon Valley đến Meta, Google, NVIDIA và Apple](/img/neu-sv-map.svg)
 
 1. Cử nhân kinh doanh Nanjing University, có kinh nghiệm thực tập tại Alibaba, nhận việc SDE tại CDK Global
 2. Cử nhân tài chính UMass, nhận thực tập tại một công ty nhỏ ở Boston

@@ -17,8 +17,6 @@ description: "CMU SE-SV 的硅谷校區與匹茲堡本部有哪些差別？本�
 3. 能獨立自學，或者只把它當跳板
 因為選課自由度受限，很多同學會自己利用匹茲堡本部的在線課程或資料補課，真正想學系統/算法/機器學習，往往得靠自學。如果你把SE-SV當成一年的跳板，爭取實習—全職—留灣區，這還OK。
 
-![CMU Silicon Valley 到 Meta、Google、NVIDIA、Apple 的驾车路线图](/img/cmu-sv-map.svg)
-
 
 ## 錄取bar {#录取bar}
 不乏海本和985/211高GPA的，難度比不上ece和msin
@@ -27,6 +25,11 @@ gpa 3.7+ 過線語言即可，有多段大廠實習可以低gpa 逆襲，有同�
 往年找工不錯，如今經濟市場下行也不太行了，更多的是指望tt和亞麻撈人。詳情可見下圖
 
 ![](/img/sesvcarrer.png)
+
+工作位置比較方便，不堵車的話開車到 Meta、Google、NVIDIA、Apple 大概 10–15 分鐘。
+
+![CMU Silicon Valley 到 Meta、Google、NVIDIA、Apple 的驾车路线图](/img/cmu-sv-map.svg)
+
 一些好的dp:
 1. 交大軟工本科，alibaba實習，上岸doordash實習，ng上岸google
 2. NCHU cs本科，intel 6個月實習，上岸weride後轉正

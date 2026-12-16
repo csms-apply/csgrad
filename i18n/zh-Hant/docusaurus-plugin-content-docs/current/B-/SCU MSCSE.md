@@ -14,8 +14,6 @@ Santa Clara University的Master of Science in Computer Science and Engineering�
 
 項目支持延期，第一年沒找到實習可以申請延期繼續找。選Master Thesis的同學甚至可以課程修完後每學期只修1學分thesis保住身份，同時全職實習，這個算是一個不錯的操作空間。
 
-![Santa Clara University 到 Meta、Google、NVIDIA、Apple 的驾车路线图](/img/scu-map.svg)
-
 ## 轉碼友好度 {#转码友好度}
 說實話，對轉碼同學不太友好。轉碼同學需要額外補3門不算畢業學分的先修課（彙編、邏輯設計、數據結構），費錢費時間，而且有掛科風險。身邊有轉碼的朋友認真學了彙編還是拿了C以下。這三門課如果waive不掉，建議去community college補，不要在學校上，學校那個老師講課質量堪憂。
 
@@ -35,6 +33,10 @@ SCU MSCSE有相當數量的課workload很大，而且給分像開盲盒。有的
 
 ## 找工情況 {#找工情况}
 說白了，找工基本全靠自己。學校名氣在找工層面約等於零，別被"硅谷神校"這個調侃忽悠了。Career Fair來的公司大多隻要綠卡和Citizen，Handshake跟NEU的NUworks完全沒法比。同屆找工氛圍也比較佛，遠不如NEU那種大家一起衝的感覺。
+
+工作位置比較方便，不堵車的話開車到 Meta、Google、NVIDIA、Apple 大概 10–30 分鐘。
+
+![Santa Clara University 到 Meta、Google、NVIDIA、Apple 的驾车路线图](/img/scu-map.svg)
 
 22fall那屆，找到實習的無身份中國學生不超過10個（總共100+中國學生）。當然也有大環境不好的因素，但確實體現不出SCU在找工上有什麼特別的加持。找到實習的基本都是很早就開始投、本身就用心規劃的同學，靠亞麻和GHC上岸，跟學校沒什麼關係。
 

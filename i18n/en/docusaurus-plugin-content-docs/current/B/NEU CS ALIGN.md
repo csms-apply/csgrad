@@ -16,8 +16,6 @@ If you want to apply for this program, note that you cannot have taken more than
 
 Align currently has no application fee.
 
-![Driving routes from Northeastern Silicon Valley to Meta, Google, NVIDIA and Apple](/img/neu-sv-map.svg)
-
 
 ## Admission Preferences & Representative Data Points
 The student body is extremely diverse: fresh graduates, second master's degree holders, and career changers with years of work experience. Chinese students make up a large proportion (making homework discussions and group projects super convenient), and there are also many Indian students. The atmosphere is friendly, with everyone helping each other out, and frequent dinners and outings together. Each Align cohort is roughly 80-150 students, and the program is still expanding.
@@ -30,6 +28,10 @@ Starting from Fall 2025, popularity has decreased and the admission threshold ha
 ## Job Outcomes & Data Points
 
 The core value is still job hunting / Co-op. Silicon Valley's biggest selling point is this: being in the heart of tech, internship opportunities are theoretically abundant, and NEU's Co-op system is genuinely strong -- many companies specifically recruit Northeastern students through the system. Amazon even has an Align-specific prep program (helps you practice OA, but it's not a guaranteed pass). However, reality is harsh, especially after the 2023-2025 downturn: advisor help is limited, and often comes down to "focus on your coursework first." The employment rate is roughly 1/3 to 1/2 of students finding internships/full-time positions relatively early, and getting return offers from big companies is difficult. Ultimately, it still comes down to your own ability -- LeetCode grinding + projects + resume. Strongly recommend grinding hard before enrollment or during your first year (200-400 problems minimum as a starting point), so you can go straight for internships in the third semester. Many people regret not starting earlier, ending up pulling all-nighters in the library after work during their co-op.
+
+The location is convenient for work: Meta, Google, NVIDIA and Apple are about 10–30 minutes away by car without traffic.
+
+![Driving routes from Northeastern Silicon Valley to Meta, Google, NVIDIA and Apple](/img/neu-sv-map.svg)
 
 1. Nanjing University, business undergrad, with Alibaba internship, landed CDK Global SDE
 2. UMass finance undergrad, landed a small company internship in Boston

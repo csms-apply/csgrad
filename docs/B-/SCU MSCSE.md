@@ -14,8 +14,6 @@ Santa Clara University的Master of Science in Computer Science and Engineering�
 
 项目支持延期，第一年没找到实习可以申请延期继续找。选Master Thesis的同学甚至可以课程修完后每学期只修1学分thesis保住身份，同时全职实习，这个算是一个不错的操作空间。
 
-![Santa Clara University 到 Meta、Google、NVIDIA、Apple 的驾车路线图](/img/scu-map.svg)
-
 ## 转码友好度
 说实话，对转码同学不太友好。转码同学需要额外补3门不算毕业学分的先修课（汇编、逻辑设计、数据结构），费钱费时间，而且有挂科风险。身边有转码的朋友认真学了汇编还是拿了C以下。这三门课如果waive不掉，建议去community college补，不要在学校上，学校那个老师讲课质量堪忧。
 
@@ -35,6 +33,10 @@ SCU MSCSE有相当数量的课workload很大，而且给分像开盲盒。有的
 
 ## 找工情况
 说白了，找工基本全靠自己。学校名气在找工层面约等于零，别被"硅谷神校"这个调侃忽悠了。Career Fair来的公司大多只要绿卡和Citizen，Handshake跟NEU的NUworks完全没法比。同届找工氛围也比较佛，远不如NEU那种大家一起冲的感觉。
+
+工作位置比较方便，不堵车的话开车到 Meta、Google、NVIDIA、Apple 大概 10–30 分钟。
+
+![Santa Clara University 到 Meta、Google、NVIDIA、Apple 的驾车路线图](/img/scu-map.svg)
 
 22fall那届，找到实习的无身份中国学生不超过10个（总共100+中国学生）。当然也有大环境不好的因素，但确实体现不出SCU在找工上有什么特别的加持。找到实习的基本都是很早就开始投、本身就用心规划的同学，靠亚麻和GHC上岸，跟学校没什么关系。
 

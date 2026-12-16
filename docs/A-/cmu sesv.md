@@ -17,8 +17,6 @@ description: "CMU SE-SV 的硅谷校区与匹兹堡本部有哪些差别？本�
 3. 能独立自学，或者只把它当跳板
 因为选课自由度受限，很多同学会自己利用匹兹堡本部的在线课程或资料补课，真正想学系统/算法/机器学习，往往得靠自学。如果你把SE-SV当成一年的跳板，争取实习—全职—留湾区，这还OK。
 
-![CMU Silicon Valley 到 Meta、Google、NVIDIA、Apple 的驾车路线图](/img/cmu-sv-map.svg)
-
 
 ## 录取bar
 不乏海本和985/211高GPA的，难度比不上ece和msin
@@ -27,6 +25,11 @@ gpa 3.7+ 过线语言即可，有多段大厂实习可以低gpa 逆袭，有同�
 往年找工不错，如今经济市场下行也不太行了，更多的是指望tt和亚麻捞人。详情可见下图
 
 ![](/img/sesvcarrer.png)
+
+工作位置比较方便，不堵车的话开车到 Meta、Google、NVIDIA、Apple 大概 10–15 分钟。
+
+![CMU Silicon Valley 到 Meta、Google、NVIDIA、Apple 的驾车路线图](/img/cmu-sv-map.svg)
+
 一些好的dp:
 1. 交大软工本科，alibaba实习，上岸doordash实习，ng上岸google
 2. NCHU cs本科，intel 6个月实习，上岸weride后转正

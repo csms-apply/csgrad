@@ -19,8 +19,6 @@ description: "CMU SE-SVのシリコンバレーキャンパスとピッツバー
 3. 自力で独学できる人、または踏み台と割り切れる人
 履修の自由度が限られているため、オンライン講座やピッツバーグ本校の教材で学習を補う学生が多くいます。システム／アルゴリズム／機械学習をしっかり学びたいなら、独学が必要になることが多いです。SE-SVを1年間の踏み台（インターン、正社員、Bay Areaへの定着が目標）と考えるなら、十分に機能します。
 
-![CMU Silicon Valley から Meta、Google、NVIDIA、Apple までの車のルート](/img/cmu-sv-map.svg)
-
 
 ## 合格ライン
 米国の学部出身者や、985／211大学出身のGPAが高い学生が多く、難易度はECEやMSINより低めです。
@@ -30,6 +28,11 @@ GPA 3.7+で語学スコアの基準を満たしていれば十分でしょう。
 以前は就職実績が好調でしたが、現在の景気低迷で弱まっています。最近はTikTokやAmazonに採用してもらうケースが増えています。詳しくは下のグラフをご覧ください。
 
 [![CMU SESVの初回就職先実績ダッシュボード、クリックすると原寸で開きます](/img/en/sesvcarrer.png)](/img/en/sesvcarrer.png)
+
+職場へのアクセスは便利で、渋滞がなければ Meta、Google、NVIDIA、Apple まで車で約10〜15分です。
+
+![CMU Silicon Valley から Meta、Google、NVIDIA、Apple までの車のルート](/img/cmu-sv-map.svg)
+
 注目のデータポイント：
 1. SJTU Software Engineering学部、Alibabaでのインターン、DoorDashインターンを獲得後、Googleのnew gradに就職
 2. NCHU CS学部、Intelで6か月のインターン、WeRideに就職し正社員登用

@@ -16,8 +16,6 @@ description: "NEU CS Align 面向轉碼學生，本文分享硅谷校區的課�
 
 Align 目前不收申請費
 
-![Northeastern Silicon Valley 到 Meta、Google、NVIDIA、Apple 的驾车路线图](/img/neu-sv-map.svg)
-
 
 ## 錄取偏好和dp {#录取偏好和dp}
 同學構成超級多元：應屆、二碩、工作幾年轉行的都有，中國學生佔比很高（作業討論、組隊方便到飛起），印度學生也不少。氛圍挺友善的，大家互幫互助，還經常約飯出遊。Align每屆招生規模大概80-150人左右，項目還在擴招。
@@ -29,6 +27,10 @@ Align 目前不收申請費
 ## 找工情況和dp {#找工情况和dp}
 
 最核心的還是找工/Co-op。硅谷的最大賣點就在這：身處科技聖地，實習機會理論上多，NEU的Co-op系統確實給力，很多公司專門在系統裡招Northeastern的學生。Amazon之類的還有Align專屬準備項目（幫你練OA，但不是保過）。但現實很骨感，尤其是2023-2025大環境差之後：advisor幫助有限，很多時候就是“先好好學項目再說”。就業率大概1/3到1/2同學較早找到實習/全職，大廠return offer難度大。最終還是靠實力——刷題 + 項目 + 簡歷。強烈建議入學前或第一年就狂刷（200-400題起步），這樣第三學期就能直接衝實習。很多人後悔沒早刷，結果coop期間白天上班晚上圖書館通宵。
+
+工作位置比較方便，不堵車的話開車到 Meta、Google、NVIDIA、Apple 大概 10–30 分鐘。
+
+![Northeastern Silicon Valley 到 Meta、Google、NVIDIA、Apple 的驾车路线图](/img/neu-sv-map.svg)
 
 1. 南京大學商科本科,有阿里實習，上岸cdk global sde
 2. umass finance 本科，上岸boston 小廠實習

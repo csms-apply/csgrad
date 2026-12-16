@@ -23,13 +23,15 @@ Aunque está clasificado como B- en Open CS, creo que por lo favorable que es pa
 
 UW también tiene una política de co-op: mientras el tiempo de CPT no supere un año, puedes hacer pasantías a tiempo completo en semestres distintos del verano. Puedes hacer 3 periodos de co-op y graduarte en el último semestre de verano. Los co-ops también pueden hacerse en China; las pasantías de co-op en China no requieren CPT. En 2024, un estudiante de años superiores hizo con éxito dos semestres consecutivos (junio-diciembre) de co-op en China y regresó a EE. UU. sin problemas.
 
-![Rutas en auto desde UW hasta Amazon, Google, Meta y Microsoft](/img/uw-map.svg)
-
 ## Recursos útiles
 https://ruit.me/blog/pmp
 
 ## Resultados laborales y casos
 25 Summer: ofertas de Amazon en masa, decenas de ofertas de intern en Amazon.
+
+La ubicación es cómoda para trabajar: sin tráfico, Amazon, Google, Meta y Microsoft quedan a unos 10–20 minutos en auto.
+
+![Rutas en auto desde UW hasta Amazon, Google, Meta y Microsoft](/img/uw-map.svg)
 
 1. Licenciatura en Big Data Management en Soochow University, pasantía de Data Engineer en Tencent durante la licenciatura, intern de SWE en AWS (EC2 Nitro) mientras cursaba el PMP en 2026.
 

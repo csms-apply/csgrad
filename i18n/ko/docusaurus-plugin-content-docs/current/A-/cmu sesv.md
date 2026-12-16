@@ -19,8 +19,6 @@ description: "CMU SE-SV의 캠퍼스 공간, 수업 깊이, 실리콘밸리 채�
 3. 독립적으로 독학할 수 있거나, 디딤돌로만 생각하는 사람
 수강 선택의 자유도가 제한적이어서 온라인 강의나 피츠버그 본교의 자료로 보충해서 공부하는 학생이 많습니다. 시스템/알고리즘/머신러닝을 제대로 배우고 싶다면 독학해야 하는 경우가 많습니다. SE-SV를 1년짜리 디딤돌(인턴십, 정규직, Bay Area 정착을 목표로)로 본다면 괜찮습니다.
 
-![CMU Silicon Valley에서 Meta, Google, NVIDIA, Apple까지의 운전 경로](/img/cmu-sv-map.svg)
-
 
 ## 합격 문턱
 미국 학부 출신과 985/211 대학의 높은 GPA 학생이 많으며, 난이도는 ECE와 MSIN보다 낮습니다.
@@ -30,6 +28,11 @@ GPA 3.7+에 어학 성적 기준을 통과하면 충분할 것입니다. 대기�
 이전 몇 년 동안은 취업 성과가 좋았으나 현재의 경기 침체로 약해졌습니다. 요즘은 학생들이 TikTok과 Amazon에 더 많이 의존해 채용됩니다. 자세한 내용은 아래 차트를 참고하세요.
 
 [![CMU SESV first-destination 결과 대시보드, 클릭하면 원본 크기로 열립니다](/img/en/sesvcarrer.png)](/img/en/sesvcarrer.png)
+
+직장과의 접근성이 좋은 편으로, 막히지 않으면 Meta, Google, NVIDIA, Apple까지 차로 약 10~15분 걸립니다.
+
+![CMU Silicon Valley에서 Meta, Google, NVIDIA, Apple까지의 운전 경로](/img/cmu-sv-map.svg)
+
 눈에 띄는 데이터 포인트:
 1. SJTU Software Engineering 학부, Alibaba 인턴십, DoorDash 인턴 취업 후 Google new grad 취업
 2. NCHU CS 학부, Intel 6개월 인턴십, WeRide 취업 후 정규직 전환

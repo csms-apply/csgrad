@@ -23,13 +23,15 @@ Dù chỉ được Open CS xếp hạng B-, tôi nghĩ mức độ thuận lợi
 
 UW còn có chính sách co-op: miễn là thời gian CPT không quá một năm, bạn có thể thực tập toàn thời gian vào các học kỳ ngoài mùa hè. Bạn có thể đi co-op 3 kỳ, rồi tốt nghiệp vào học kỳ hè cuối cùng. Co-op cũng có thể làm ở Trung Quốc -- thực tập co-op ở Trung Quốc không cần CPT. Năm 2024, một anh khóa trên đã thực tập co-op ở Trung Quốc liên tục hai học kỳ (tháng 6 - tháng 12) và quay lại Mỹ suôn sẻ.
 
-![Lộ trình lái xe từ UW đến Amazon, Google, Meta và Microsoft](/img/uw-map.svg)
-
 ## Tài liệu hữu ích
 https://ruit.me/blog/pmp
 
 ## Kết quả việc làm và data point
 25 Summer: Amazon phát offer hàng loạt -- hàng chục offer thực tập Amazon.
+
+Vị trí thuận tiện cho công việc: nếu không tắc đường, lái xe đến Amazon, Google, Meta và Microsoft mất khoảng 10–20 phút.
+
+![Lộ trình lái xe từ UW đến Amazon, Google, Meta và Microsoft](/img/uw-map.svg)
 
 1. Cử nhân Big Data Management tại Soochow University, thực tập Data Engineer ở Tencent khi học đại học, thực tập SWE ở AWS (EC2 Nitro) khi đang học PMP năm 2026.
 
