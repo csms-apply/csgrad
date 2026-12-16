@@ -11,10 +11,6 @@ Chương trình kéo dài 1.5 năm. Có thể thực tập mùa hè nhưng khôn
 ## Kinh nghiệm tìm việc
 Hội chợ việc làm của trường gần như vô dụng. Nghe nói trước đây Bloomberg là "lưới an toàn", nhưng giờ mình cũng chưa nghe ai vào đó. Tuy vậy, nhìn xung quanh thì ai nộp sớm vẫn có được phỏng vấn. Một DataPoints: mình không có kỳ thực tập nào nhưng vẫn qua vòng hồ sơ và nhận offer từ Meta và Amazon. Nhưng đúng là Columbia không phải target school của một số công ty. Không có thực tập, mình làm OA của Uber và Snowflake được điểm tối đa mà vẫn trượt. Một bạn cùng khóa có nhiều kỳ thực tập FAANG cũng làm OA điểm tối đa mà vẫn trượt. Để tìm việc thì các chương trình của trường công như UIUC hay UCSD CS75 chắc chắn tốt hơn.
 
-Vị trí rất đắc địa: đi tàu điện ngầm đến các văn phòng này ở New York mất khoảng 40 phút (xem bản đồ).
-
-![Bản đồ thời gian đi tàu điện ngầm từ Columbia đến các công ty công nghệ và tài chính ở New York](/img/columbia-map.svg)
-
 1. Cử nhân Electronics & Communications BITS Pilani, khi học đại học thực tập ASIC ở NVIDIA, thực tập SoC ở Arm năm 2025, từ năm 2026 làm full-time Graduate Engineer ở Arm.
 
 ## Chia sẻ về môn học
