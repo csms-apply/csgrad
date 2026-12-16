@@ -56,6 +56,9 @@ Notable placements include OpenAI Research Engineer, top quantitative firms, Dat
 
 
 ## Course Reviews
+
+![CMU course plan by semester for infra/backend and MLE/research tracks](/img/cmu-courses.svg)
+
 * After Chain-of-Thought came out, course projects at all schools became either challenging or easy to coast through (except Cloud Computing). Therefore, the old issue of CMU's heavy workload hindering job search is a thing of the past. I actually think these courses that used to require 16+ hours/week are the ones that ensure students still learn something in the AI era. So I'll focus on course content and whether I think they're practical, without discussing workload.
 * Course selection feels completely different between 3-semester and 4-semester tracks. With 4 semesters, regardless of your track, you can take basically everything you want (you could even complete two tracks). With 3 semesters, required courses take up too much of the schedule, and with CC plus fall recruiting, it's hard to fit in everything you want.
 

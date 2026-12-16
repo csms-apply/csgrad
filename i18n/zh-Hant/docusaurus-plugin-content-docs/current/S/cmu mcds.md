@@ -58,6 +58,9 @@ snowflake等
 
 
 ## 課程評價 {#课程评价}
+
+![CMU 选课时间表：Infra / Backend 与 MLE / Research 两个方向](/img/cmu-courses.svg)
+
 * Chain-of-Thought出來之後，各校的Course Projects全都變成了可難可水（除了Cloud Computing）。因此，CMU以往因workload大而妨礙找工的事已成過往雲煙。我反而覺得這些以往動輒16h/week的課才能讓學生在AI時代仍必然能學到東西。因此著重介紹課程內容及個人認為是否實用，不討論workload。
 * 選課方面3學期和4學期完全是兩個感覺，4學期基本上不管是哪個track都能把想修的都修了（甚至能兩個Track都修了），3學期則必修課佔比過大，加之有CC且秋季得找工，很難把想上的都上了。
 ### 必修課 {#必修课}
