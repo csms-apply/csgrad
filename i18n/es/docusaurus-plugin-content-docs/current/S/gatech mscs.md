@@ -8,7 +8,7 @@ title: "Guía de admisión de Georgia Tech MSCS: cursos y experiencia en el prog
 # Gatech MSCS
 
 ## Descripción del programa
-Este programa es casi un paquete completo. Su reputación es sólida, la matrícula es barata (si eres TA/RA, te exoneran la matrícula y te pagan: TA/RA al menos $1,184/mes, el mínimo de 2026-27 para estudiantes de maestría), y está en Atlanta, sede de muchas empresas de tecnología, lo que facilita la búsqueda de empleo. Se dice que la generación de 23 Fall tuvo una tasa de colocación muy alta.
+Este programa es casi un paquete completo. Su reputación es sólida, la matrícula es barata (si eres TA/RA, te exoneran la matrícula y te pagan: TA/RA al menos $1,184/mes, el mínimo de 2026-27 para estudiantes de maestría), y está en Atlanta, donde Google, Microsoft, NCR y Cisco tienen oficinas. La tasa de empleo de los graduados de la maestría en CS de 2023–24 fue del 86%.
 
 Los estudiantes de pregrado de Georgia Tech con GPA suficiente pueden continuar directo a la maestría, así que muchos simplemente se quedan en vez de solicitar a otros lados (de todos modos, muy pocos programas son mejores que GT CS). La calidad de los cursos es de alto nivel; para más detalles, mira las muchas reseñas en 1point3acres.
 
