@@ -8,7 +8,7 @@ title: "Georgia Tech MSCS Admissions Guide: Courses and Program Experience"
 # Gatech MSCS
 
 ## Program Overview
-This program is nearly a well-rounded package. Its reputation is solid, tuition is cheap (if you become a TA/RA, tuition is waived and you get paid -- TA/RA at least $1,184/month, the 2026-27 minimum for master's students), and it's located in Atlanta, where Google, Microsoft, NCR, and Cisco all have offices. The placement rate for 2023–24 CS master's graduates was 86%.
+This program is nearly a well-rounded package. Its reputation is solid, tuition is cheap (if you become a TA/RA, tuition is waived and you get paid -- TA/RA at least $1,184/month, the 2026-27 minimum for master's students), and it's located in Atlanta, where Google, Microsoft, NCR, and Cisco all have offices. The placement rate for 2023–24 CS master's graduates was 86%. The 23 Fall cohort reportedly had a very high landing rate.
 
 Undergrads from Georgia Tech with sufficient GPA can directly continue into the master's program, so many in-school students simply stay rather than applying elsewhere (since very few programs are better than GT CS anyway). Course quality is hardcore -- see many review posts on 1point3acres for details.
 
