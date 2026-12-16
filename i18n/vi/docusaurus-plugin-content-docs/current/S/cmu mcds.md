@@ -57,7 +57,7 @@ Một số nơi đáng chú ý mà sinh viên đã vào: OpenAI Research Enginee
 
 ## Đánh giá môn học
 
-![Kế hoạch chọn môn CMU theo học kỳ: Infra / Backend và MLE / Research](/img/cmu-courses.svg)
+![Kế hoạch chọn môn CMU theo học kỳ: Infra / Backend, MLE / Research và AI Agent](/img/cmu-courses.svg)
 
 * Từ khi Chain-of-Thought ra đời, project môn học ở mọi trường đều bị phân hóa: hoặc rất thử thách, hoặc có thể dễ dàng cho qua (trừ Cloud Computing). Vì vậy chuyện khối lượng học nặng của CMU cản trở việc tìm việc giờ đã là chuyện cũ. Tôi thậm chí nghĩ chính những môn trước đây cần hơn 16 giờ/tuần mới là những môn đảm bảo sinh viên vẫn học được gì đó trong thời đại AI. Vì thế tôi sẽ tập trung vào nội dung môn học và mức độ thực dụng theo cảm nhận của mình, không bàn về khối lượng học.
 * Chọn môn ở lộ trình 3 học kỳ và 4 học kỳ cho cảm giác hoàn toàn khác nhau. Với 4 học kỳ, dù ở nhánh nào bạn cũng gần như học được mọi môn mình muốn (thậm chí có thể hoàn thành cả hai nhánh). Với 3 học kỳ, các môn bắt buộc chiếm quá nhiều thời gian, cộng thêm CC và mùa tuyển dụng mùa thu, rất khó xếp được hết các môn mình muốn.

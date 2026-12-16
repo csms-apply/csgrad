@@ -37,6 +37,8 @@ Software and Networked Systems, Data Analytics, Information Security, Technology
 15619 Cloud Computing
 17637 Web Application Development
 
+![CMU 选课时间表：Infra / Backend、MLE / Research 和 AI Agent 三个方向](/img/cmu-courses.svg)
+
 ## 录取相关
 学费较贵，大概要8.5w刀。bar相对还行，gpa 3.8+ 口语25基本很有戏，录取时候很有可能会考口语，口语不到25必考。口语到25也有可能考，会发邮件约面试。
 

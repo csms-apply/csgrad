@@ -10,6 +10,7 @@ title: "CMU MIIS Admissions Guide: Courses and Program Experience"
 ## Program Overview
 Offered by LTI, primarily career-oriented. You can graduate in 1.5 years or 2 years. MIIS is under the SCS school with high course selection priority, allowing access to various popular CS courses such as Distributed Systems, Operating System, etc. The first two semesters require mandatory research. LTI has a dedicated study room that MSAII, MIIS, and MCDS students can all use. MIIS has a great job search atmosphere, and the advisor in charge of MIIS is very responsible.
 
+![CMU course plan by semester for infra/backend, MLE/research and AI agent tracks](/img/cmu-courses.svg)
 
 ## Admission Threshold & Data Points
 Very high admission threshold with very few spots. Official 2024 data: 58 admitted out of 350 applications (about 17%). Prefers candidates with AI/NLP backgrounds.

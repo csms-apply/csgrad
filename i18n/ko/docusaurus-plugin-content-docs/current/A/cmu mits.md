@@ -37,6 +37,8 @@ SDE를 목표로 하는 학생은 Software and Networked Systems 트랙을 선�
 15619 Cloud Computing
 17637 Web Application Development
 
+![CMU 학기별 수강 계획: Infra / Backend, MLE / Research, AI Agent](/img/cmu-courses.svg)
+
 ## 합격 정보
 학비는 비교적 비싼 편으로 약 $85K입니다. 합격 기준선은 합리적이어서 GPA 3.8+에 speaking 점수 25라면 가능성이 매우 높습니다. 합격 심사 과정에서 speaking 테스트를 받을 가능성이 높습니다. speaking 점수가 25 미만이면 반드시 테스트를 받고, 25점이어도 받을 수 있습니다. 이메일로 인터뷰 일정을 잡자고 연락이 옵니다.
 

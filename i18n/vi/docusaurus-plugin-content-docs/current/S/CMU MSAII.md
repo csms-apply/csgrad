@@ -10,6 +10,7 @@ title: "Hướng dẫn ứng tuyển CMU MSAII: môn học và trải nghiệm c
 ## Tổng quan chương trình
 Đây là chương trình AI tiêu biểu thuộc SCS và hướng tới việc làm. Muốn làm nghiên cứu thì hãy xem SCS MSR hoặc MSML. Chương trình rất linh hoạt, thân thiện với người trái ngành chuyển sang CS, và có nhiều DataPoints chuyển ngành từ đủ loại xuất thân. Trưởng khoa thích ứng viên có hồ sơ mạnh -- GPA, GRE, TOEFL càng cao càng tốt (TOEFL 105+, GRE 330+, GPA thuộc nhóm cao nhất). Có nhiều môn dễ, khối lượng nhẹ, và bạn có thể lấp cả 8 suất môn tự chọn bằng các môn hệ thống SCS "hardcore" -- CC, ACC, OS, Storage đều được. Có môn luyện LeetCode tên là Coding Bootcamp nên rất thuận lợi khi tìm vị trí SDE.
 
+![Kế hoạch chọn môn CMU theo học kỳ: Infra / Backend, MLE / Research và AI Agent](/img/cmu-courses.svg)
 
 ## Ngưỡng trúng tuyển & DataPoints
 TOEFL 105+, GRE 330+, GPA thuộc nhóm cao nhất gần như là bắt buộc. Có thể sẽ chịu áp lực đồng trang lứa từ bạn cùng khóa.

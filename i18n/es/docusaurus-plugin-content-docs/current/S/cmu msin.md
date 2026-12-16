@@ -10,7 +10,7 @@ description: "Perspectivas de estudiantes de CMU MSIN sobre los cursos de sistem
 ## Descripción del programa
 Programa insignia orientado al empleo de la escuela INI. Puedes armar un plan de cursos casi idéntico al de CMU MSCS, lo que lo convierte prácticamente en el techo para los estudiantes de pregrado de China continental que solicitan maestrías de CS en EE. UU. con miras al empleo. El programa es duro, con proyectos de curso profundos, y las generaciones anteriores han tenido resultados laborales excelentes (ver detalles abajo). 14-513 (CSAPP) es obligatorio en MSIN y es prerrequisito de muchos otros cursos; el programa recomienda mucho tomarlo en el primer semestre. Si terminas CSAPP en el verano antes de ingresar, puedes tomar cursos avanzados de sistemas desde el primer semestre. Está disponible prácticamente cualquier curso de CS que un estudiante de CS pueda querer (ML, Storage, ACC...). Si piensas tomar el trío de sistemas distribuidos/OS/storage, este programa solo tiene dos cursos fáciles más que MSCS (negocios y seguridad), así que en esencia es un mini-MSCS.
 
-![Plan de cursos de CMU por semestre: Infra / Backend y MLE / Research](/img/cmu-courses.svg)
+![Plan de cursos de CMU por semestre: Infra / Backend, MLE / Research y AI Agent](/img/cmu-courses.svg)
 
 **Modalidades y matrícula**
 

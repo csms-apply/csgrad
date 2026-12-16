@@ -12,6 +12,7 @@ scs下面的ai旗艦項目，是就業導向，想做科研請左轉SCS MSR或�
 有很多wld很小的水課，然後選修課有8節，可以全選scs下面的硬核
 系統課，什麼cc、acc、os、storage都可以選，有Coding Bootcamp刷題課，對找sde非常友好
 
+![CMU 选课时间表：Infra / Backend、MLE / Research 和 AI Agent 三个方向](/img/cmu-courses.svg)
 
 ## 錄取bar和dp {#录取bar和dp}
 託福105+GRE330+Top GPA is almost required, 會有同校peer pressure

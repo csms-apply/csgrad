@@ -10,7 +10,7 @@ description: "CMU MSIN 能选哪些系统课，申请文书如何体现自己的
 ## 项目介绍
 ini学院下面旗舰就业项目，可以拼出来跟cmu mscs差不多的课表，基本是🇺🇸cs硕士找工就业项陆本申请的天花板，项目硬核，课程proj 有深度，往年就业placement出路很好(具体参考后文)。14-513(csapp)是 MSIN 的必修课，也是很多课程的先修课，官网强烈建议第一学期就上。暑假先修完 CSAPP 的话，第一学期就能上高阶系统课。基本一个cs人想选的cs课程(ml、storage、acc... )都能修到, 如果有打算想上分布式系统/os/storage三件套的话，这个项目就只比mscs多两门14水课(business和security), 堪比小mscs
 
-![CMU 选课时间表：Infra / Backend 与 MLE / Research 两个方向](/img/cmu-courses.svg)
+![CMU 选课时间表：Infra / Backend、MLE / Research 和 AI Agent 三个方向](/img/cmu-courses.svg)
 
 **学制和学费**
 

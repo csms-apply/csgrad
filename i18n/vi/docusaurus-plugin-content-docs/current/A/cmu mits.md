@@ -37,6 +37,8 @@ Chương trình còn có capstone, khá giống capstone của UW ECE PMP – l�
 15619 Cloud Computing
 17637 Web Application Development
 
+![Kế hoạch chọn môn CMU theo học kỳ: Infra / Backend, MLE / Research và AI Agent](/img/cmu-courses.svg)
+
 ## Thông tin xét tuyển
 Học phí tương đối đắt, khoảng $85K. Ngưỡng trúng tuyển hợp lý – GPA 3.8+ và điểm speaking 25 là cơ hội rất cao. Khả năng cao bạn sẽ bị kiểm tra speaking trong quá trình xét tuyển. Nếu điểm speaking dưới 25 thì chắc chắn bị kiểm tra; được 25 rồi vẫn có thể bị kiểm tra – trường sẽ gửi email hẹn lịch phỏng vấn.
 

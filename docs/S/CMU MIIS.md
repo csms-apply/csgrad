@@ -12,6 +12,7 @@ LTI开设，主要是就业导向，可以一年半毕业，也可以两年毕�
 选课优先级很高，可以选到各种CS热门课程，比如Distributed Systems、Operating System 等等，
 前两个学期需要强制做researchLTI有分配专门的自习机房，msaii、miis、mcds的同学都可以使用。MIIS找工氛围很好，负责MIIS的advisor很负责，
 
+![CMU 选课时间表：Infra / Backend、MLE / Research 和 AI Agent 三个方向](/img/cmu-courses.svg)
 
 ## 录取bar 和dp
 很高，录取hc很少，官方2024年数据350人申请录取58人（录取率约17%），喜欢ai/nlp bg的
