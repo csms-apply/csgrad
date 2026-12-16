@@ -39,6 +39,9 @@
 <path d="M820.0 441.8L741.4 394.1L734.5 392.5L729.0 396.1L705.3 433.4L696.8 435.8L667.1 436.6L660.5 438.1L653.7 442.4L641.6 456.0L626.8 463.1L621.0 463.5L617.0 461.1L610.4 452.1L609.2 438.7L604.3 432.8L527.5 387.6L459.8 349.9L450.7 350.0L429.4 338.2L425.6 337.7L399.3 383.1L389.2 404.7L382.0 435.6L371.7 516.3L361.7 573.2L310.6 653.4L309.7 657.0M309.7 657.0L310.8 659.3L315.6 663.8L309.7 657.0M309.7 657.0L308.8 656.1L275.1 709.2L272.1 710.4L266.8 708.5L264.5 709.8L246.3 744.1L246.1 747.1L249.4 753.8L253.4 777.4L256.9 783.0L266.1 788.5L324.9 815.2L366.6 830.5L374.5 839.8L404.0 841.7L407.6 843.3L415.6 862.3L428.7 871.1L430.9 888.3L405.4 940.0" fill="none" stroke="#F6BC26" stroke-width="3" stroke-linejoin="round" opacity=".45"/>
 <path d="" fill="none" stroke="#08179C" stroke-width="3" stroke-linejoin="round" opacity=".45"/>
 </g>
+<text transform="translate(345 208) rotate(-61)" text-anchor="middle" font-size="20" fill="#2f7690" font-style="italic">Hudson River</text>
+<text transform="translate(497 560) rotate(-78)" text-anchor="middle" font-size="18" fill="#2f7690" font-style="italic">East River</text>
+<text transform="translate(461 203) rotate(-61)" text-anchor="middle" font-size="16" fill="#56614a" font-weight="700" letter-spacing="3" stroke="#e9efd9" stroke-width="6" stroke-linejoin="round" paint-order="stroke">MANHATTAN</text>
 <use href="#tree" transform="translate(247 71) scale(1.07)"/>
 <use href="#oak" transform="translate(49 123) scale(1.05)"/>
 <use href="#oak" transform="translate(223 129) scale(0.86)"/>
