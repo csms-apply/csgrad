@@ -45,6 +45,9 @@ average录取gpa3.5, TOEFL 要求相对较低，最低 80，推荐 92，整体�
 ![](/img/uwt.png)
 
 ## uwt 和 uwb对比
+
+![UW Bothell 到 Amazon、Google、Meta、Microsoft 的驾车路线图](/img/uwb-map.svg)
+
 | 维度 | UW Bothell MSCSSE | UW Tacoma MSCSS | 对比结论 |
 |------|-----------------|----------------|-----------|
 | 地理位置 | 离Seattle约20-40分钟车程，靠近Microsoft总部、Amazon部分办公室、Google等 | 离Seattle约45-60分钟，离东区更远（1小时+） | Bothell更好|

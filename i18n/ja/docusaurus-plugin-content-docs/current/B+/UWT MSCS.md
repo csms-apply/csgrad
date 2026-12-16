@@ -40,6 +40,9 @@ Tacoma はシアトルから約 51km 離れています。生活費はシアト�
 ![UW Tacoma MSCSS 出願の前提科目](/img/en/uwt.png)
 
 ## UWT と UWB の比較
+
+![UW Bothell から Amazon、Google、Meta、Microsoft までの車のルート](/img/uwb-map.svg)
+
 | 項目 | UW Bothell MSCSSE | UW Tacoma MSCSS | 比較 |
 |------|-----------------|----------------|-----------|
 | 立地 | シアトルから車で約 20〜40 分、Microsoft 本社に近く、Amazon の一部オフィスや Google なども近隣 | シアトルから約 45〜60 分、Eastside からは 1 時間以上 | Bothell が有利 |
