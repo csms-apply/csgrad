@@ -8,8 +8,6 @@ description: "co-op과 관련해 논의된 CS 및 관련 석사 프로그램의 
 
 ![CS 석사 프로그램별 풀타임 co-op 가능 시기](/img/coop-timeline.svg)
 
-**CPT 안내(2026년 12월)**: 2026년 8월 CPT 규정이 강화되어 선택 과목 성격의 인턴십은 승인되지 않게 되었습니다. 11월 17일 법원이 [새 규정을 전국적으로 중단](https://www.nafsa.org/legal-defense-CPT)시켰지만 소송은 진행 중이고 학교마다 재개 속도가 다릅니다. 반드시 먼저 학교 국제처에 확인하세요.
-
 Gatech MSCS
 
 Gatech MS CSE — MSCS와는 별개의 학위이므로 MSCS 프로그램으로 transfer할 필요가 없습니다. co-op은 GT 전체의 Graduate Co-op Program이며 CSE 학생도 참여할 수 있습니다

@@ -8,8 +8,6 @@ description: "Tổng hợp các chương trình thạc sĩ CS và ngành liên q
 
 ![Thời điểm mỗi chương trình thạc sĩ CS cho phép co-op toàn thời gian](/img/coop-timeline.svg)
 
-**Lưu ý về CPT (tháng 12/2026)**: Tháng 8/2026, quy định CPT bị siết chặt và thực tập tự chọn không còn được duyệt. Ngày 17/11, tòa án đã [tạm dừng quy định mới trên toàn quốc](https://www.nafsa.org/legal-defense-CPT), nhưng vụ kiện vẫn tiếp diễn và mỗi trường khôi phục với tốc độ khác nhau. Hãy hỏi văn phòng quốc tế của trường trước.
-
 Gatech MSCS
 
 Gatech MS CSE — là bằng riêng biệt với MSCS, không cần chuyển sang chương trình MSCS; co-op là Graduate Co-op Program chung toàn trường của GT, sinh viên CSE cũng có thể tham gia

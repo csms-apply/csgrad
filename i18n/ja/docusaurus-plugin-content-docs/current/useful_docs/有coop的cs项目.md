@@ -8,8 +8,6 @@ description: "本文で取り上げているco-opのあるCSおよび関連分�
 
 ![各 CS 修士課程でフルタイム co-op ができる時期](/img/coop-timeline.svg)
 
-**CPT に関する注意（2026年12月）**：2026年8月に CPT の規則が厳しくなり、選択科目としてのインターンは認められなくなりました。11月17日に裁判所が[新規則を全国で一時停止](https://www.nafsa.org/legal-defense-CPT)しましたが、訴訟は続いており、再開の状況は大学ごとに異なります。必ず事前に大学の留学生オフィスへ確認してください。
-
 Gatech MSCS
 
 Gatech MS CSE — MSCSとは別の独立した学位で、MSCSプログラムに移る必要はありません。co-opはGT全学のGraduate Co-op Programなので、CSEの学生も参加できます
