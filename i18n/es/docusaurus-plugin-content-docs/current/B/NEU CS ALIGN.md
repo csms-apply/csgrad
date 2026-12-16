@@ -29,7 +29,7 @@ Desde Fall 2025, la popularidad bajó y el umbral de admisión cayó de forma no
 
 El valor central sigue siendo la búsqueda de empleo / Co-op. El mayor atractivo de Silicon Valley es este: al estar en el corazón de la tecnología, en teoría abundan las oportunidades de pasantía, y el sistema de Co-op de NEU es realmente fuerte; muchas empresas reclutan específicamente a estudiantes de Northeastern a través del sistema. Amazon incluso tiene un programa de preparación específico para Align (te ayuda a practicar el OA, pero no garantiza aprobar). Sin embargo, la realidad es dura, sobre todo tras la caída de 2023-2025: la ayuda de los asesores es limitada y a menudo se reduce a "primero concéntrate en tus cursos". En cuanto a empleo, aproximadamente entre 1/3 y 1/2 de los estudiantes consigue pasantías o puestos a tiempo completo relativamente pronto, y obtener ofertas de retorno de empresas grandes es difícil. Al final todo depende de tu propia capacidad: práctica de LeetCode + proyectos + currículum. Recomiendo mucho practicar a fondo antes de ingresar o durante el primer año (200-400 problemas como mínimo para empezar), para ir directo por las pasantías en el tercer semestre. Mucha gente se arrepiente de no haber empezado antes y termina trasnochando en la biblioteca después del trabajo durante su co-op.
 
-La ubicación es cómoda para trabajar: sin tráfico, Meta, Google, NVIDIA y Apple quedan a unos 10–30 minutos en auto.
+La ubicación es excelente: sin tráfico, Meta, Google, NVIDIA y Apple quedan a unos 10–30 minutos en auto (ver el mapa).
 
 ![Rutas en auto desde Northeastern Silicon Valley hasta Meta, Google, NVIDIA y Apple](/img/neu-sv-map.svg)
 

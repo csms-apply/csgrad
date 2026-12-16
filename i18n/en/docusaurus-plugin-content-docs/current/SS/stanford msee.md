@@ -14,6 +14,8 @@ Admission-wise, Tsinghua admits 5 or fewer per year for mainland China, and Peki
 
 Joint-program students can waive language requirements only if their degree was taught entirely in English. Admission is more accessible than MSCS.
 
+The location is excellent; see the map for details.
+
 ![Driving routes from Stanford to the Meta, Google, NVIDIA and Apple headquarters](/img/stanford-map.svg)
 
 ## Admission Preferences

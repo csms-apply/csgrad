@@ -34,7 +34,7 @@ MSCSE의 상당수 과목은 업무량이 많고 성적 산정은 복불복 같�
 ## 취업 결과
 직설적으로 말하면 구직은 전적으로 본인 몫입니다. 학교 브랜드는 취업에 사실상 아무 의미가 없으니 "실리콘밸리 드림 스쿨"이라는 밈에 속지 마세요. Career Fair 참가 기업은 대부분 영주권자나 시민권자를 원합니다. Handshake는 NEU의 NUworks와 비교도 안 됩니다. 동료들의 구직 분위기도 꽤 수동적이어서 NEU의 집단적인 열정에는 한참 못 미칩니다.
 
-직장과의 접근성이 좋은 편으로, 막히지 않으면 Meta, Google, NVIDIA, Apple까지 차로 약 10~30분 걸립니다.
+위치가 매우 좋아서, 막히지 않으면 Meta, Google, NVIDIA, Apple까지 차로 약 10~30분 걸립니다. 자세한 내용은 그림을 참고하세요.
 
 ![Santa Clara University에서 Meta, Google, NVIDIA, Apple까지의 운전 경로](/img/scu-map.svg)
 

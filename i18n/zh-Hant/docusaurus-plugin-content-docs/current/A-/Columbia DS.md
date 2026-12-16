@@ -29,7 +29,7 @@ sidebar_label: "Columbia DS"
 
 整體表現較為一般。學校雖然會提供一些就業資源，比如 DSI 每週會給 DS 學生髮 DSI Opportunities 郵件，總結全職和實習崗位信息，學期中也會有公司 Resume Drops 郵件，學生簡歷能直接推到 HR/Hiring Manager 手中。DSI 還會舉辦自己的 career fair，來的公司和 DSI 關係緊密。但找工作最終還是主要依靠個人自身的實力。身邊同學的就業方向多樣，有進入大廠的，也有選擇小廠
 
-地理位置還是比較方便的，坐地鐵到紐約這些公司大概 40 分鐘。
+地理位置很優越，坐地鐵到紐約這些公司大概 40 分鐘，具體看圖。
 
 ![从 Columbia 坐地铁到纽约科技和金融公司的时间图](/img/columbia-map.svg)
 

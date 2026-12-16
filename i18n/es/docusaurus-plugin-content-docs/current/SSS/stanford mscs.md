@@ -10,6 +10,8 @@ description: "Estudiantes de Stanford MSCS hablan de los cursos, la vida en el c
 ## Panorama del programa
 Lo mejor de lo mejor: el único programa sin puntos débiles. Ubicación insuperable (sol y mar de California), nombre prestigioso, ranking de CS de primer nivel, justo al lado de Meta y Google (a unos 15 minutos en auto) y a unos 25 minutos de Nvidia. Si haces una pasantía en Meta o Nvidia en verano, ni siquiera necesitas buscar otra vivienda (te quedas en tu misma residencia). Los resultados laborales también son increíbles: casi todos los compañeros que conozco consiguieron una entrevista con Nvidia. Si quieres pasarte a un PhD, tienes que volver a aplicar. La calidad de los cursos es excelente: CS229 Machine Learning, CS231N Deep Learning for Computer Vision y CS224N (NLP) son nombres conocidos por todos, cursos que prácticamente todo estudiante de CS ha tomado. También puedes tomar cursos recreativos como equitación, tiro con arco o japonés, y llevar una vida equilibrada. Las condiciones de las residencias son insuperables.
 
+La ubicación es excelente; los detalles están en el mapa.
+
 ![Rutas en auto desde Stanford hasta las sedes de Meta, Google, NVIDIA y Apple](/img/stanford-map.svg)
 
 

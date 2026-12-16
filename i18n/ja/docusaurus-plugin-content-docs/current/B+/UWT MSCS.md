@@ -41,6 +41,8 @@ Tacoma はシアトルから約 51km 離れています。生活費はシアト�
 
 ## UWT と UWB の比較
 
+UW Bothell の立地は抜群です。詳しくは図をご覧ください。
+
 ![UW Bothell から Amazon、Google、Meta、Microsoft までの車のルート](/img/uwb-map.svg)
 
 | 項目 | UW Bothell MSCSSE | UW Tacoma MSCSS | 比較 |

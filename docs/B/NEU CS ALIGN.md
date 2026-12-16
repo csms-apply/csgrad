@@ -28,7 +28,7 @@ Align 目前不收申请费
 
 最核心的还是找工/Co-op。硅谷的最大卖点就在这：身处科技圣地，实习机会理论上多，NEU的Co-op系统确实给力，很多公司专门在系统里招Northeastern的学生。Amazon之类的还有Align专属准备项目（帮你练OA，但不是保过）。但现实很骨感，尤其是2023-2025大环境差之后：advisor帮助有限，很多时候就是“先好好学项目再说”。就业率大概1/3到1/2同学较早找到实习/全职，大厂return offer难度大。最终还是靠实力——刷题 + 项目 + 简历。强烈建议入学前或第一年就狂刷（200-400题起步），这样第三学期就能直接冲实习。很多人后悔没早刷，结果coop期间白天上班晚上图书馆通宵。
 
-工作位置比较方便，不堵车的话开车到 Meta、Google、NVIDIA、Apple 大概 10–30 分钟。
+地理位置很优越，不堵车的话开车到 Meta、Google、NVIDIA、Apple 大概 10–30 分钟，具体看图。
 
 ![Northeastern Silicon Valley 到 Meta、Google、NVIDIA、Apple 的驾车路线图](/img/neu-sv-map.svg)
 

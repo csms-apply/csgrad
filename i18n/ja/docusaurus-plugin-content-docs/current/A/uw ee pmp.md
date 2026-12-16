@@ -29,7 +29,7 @@ https://ruit.me/blog/pmp
 ## 就職実績とデータポイント
 25 Summer：Amazonが大量にオファーを出し、Amazonのインターンオファーは数十件にのぼりました。
 
-職場へのアクセスは便利で、渋滞がなければ Amazon、Google、Meta、Microsoft まで車で約10〜20分です。
+立地は抜群で、渋滞がなければ Amazon、Google、Meta、Microsoft まで車で約10〜20分です。詳しくは図をご覧ください。
 
 ![UW から Amazon、Google、Meta、Microsoft までの車のルート](/img/uw-map.svg)
 

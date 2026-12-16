@@ -55,6 +55,8 @@ CT awards a Cornell degree, so it can roughly be seen as Cornell. It seems like 
 
 Everyone still looking for Summer Interns is probably counting on Amazon's big hiring wave in 2025, but that has nothing to do with CT, lol. In summary, the school provides basically no help with job hunting, and the Cornell title may not be as valuable in the job market as some engineering-focused schools.
 
+The location is excellent; see the map for details.
+
 ![Subway travel times from Cornell Tech to tech and finance offices in New York](/img/cornelltech-map.svg)
 
 1. SCU transfer to US undergrad, four months of small company internship, landed Meta new grad

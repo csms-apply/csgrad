@@ -37,7 +37,7 @@ TOEFL trung bình (nếu được yêu cầu): 111
 ## Kết quả tìm việc & DataPoints
 Chủ yếu là vị trí DS. So với các chương trình DS tương tự cùng hạng, tỷ lệ có việc làm khá tốt.
 
-Vị trí rất thuận tiện: đi tàu điện ngầm đến các văn phòng này ở New York mất khoảng 20 phút.
+Vị trí rất đắc địa: đi tàu điện ngầm đến các văn phòng này ở New York mất khoảng 20 phút (xem bản đồ).
 
 ![Bản đồ thời gian đi tàu điện ngầm từ NYU đến các công ty công nghệ và tài chính ở New York](/img/nyu-map.svg)
 

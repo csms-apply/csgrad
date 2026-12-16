@@ -29,7 +29,7 @@ Job outcomes were solid in previous years, but with the current economic downtur
 
 [![CMU SESV first-destination outcomes dashboard; open full size](/img/en/sesvcarrer.png)](/img/en/sesvcarrer.png)
 
-The location is convenient for work: Meta, Google, NVIDIA and Apple are about 10–15 minutes away by car without traffic.
+The location is excellent: Meta, Google, NVIDIA and Apple are about 10–15 minutes away by car without traffic (see the map).
 
 ![Driving routes from CMU Silicon Valley to Meta, Google, NVIDIA and Apple](/img/cmu-sv-map.svg)
 

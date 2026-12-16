@@ -14,6 +14,8 @@ Stanford 是CS四大`✅`，並且綜排top ,地處加州，近水樓臺先得�
 
 中外合辦只有本科全英文授課才能waive語言要求。相比mscs錄取更友好。
 
+地理位置很優越，具體看圖。
+
 ![Stanford 到 Meta、Google、NVIDIA、Apple 总部的驾车路线图](/img/stanford-map.svg)
 
 ## 錄取偏好 {#录取偏好}

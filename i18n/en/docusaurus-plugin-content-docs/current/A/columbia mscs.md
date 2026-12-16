@@ -17,7 +17,7 @@ People around me received intern offers from Adobe, TikTok, Meta, Amazon, NVIDIA
 
 However, the job hunting atmosphere in Columbia CS is indeed not very strong. The career fair only has Bloomberg, undergrad career fairs don't allow graduate students to attend, and there's a general lack of support.
 
-The location is fairly convenient: these New York offices are about 40 minutes away by subway.
+The location is excellent: these New York offices are about 40 minutes away by subway (see the map).
 
 ![Subway travel times from Columbia to tech and finance offices in New York](/img/columbia-map.svg)
 

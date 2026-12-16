@@ -34,7 +34,7 @@ Each cohort is about 200-300 students, roughly half Chinese and half Indian. The
 ## Job Outcomes
 To be blunt, job hunting is entirely on your own. The school's brand means essentially nothing for employment — don't be fooled by the "Silicon Valley dream school" meme. Career Fair companies mostly want green card holders or citizens. Handshake is nothing compared to NEU's NUworks. The peer job-hunting atmosphere is also quite passive, nowhere near NEU's collective hustle energy.
 
-The location is convenient for work: Meta, Google, NVIDIA and Apple are about 10–30 minutes away by car without traffic.
+The location is excellent: Meta, Google, NVIDIA and Apple are about 10–30 minutes away by car without traffic (see the map).
 
 ![Driving routes from Santa Clara University to Meta, Google, NVIDIA and Apple](/img/scu-map.svg)
 

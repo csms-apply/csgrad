@@ -29,7 +29,7 @@ Trung bình
 
 Kết quả tổng thể khá bình thường. Trường có cung cấp một số nguồn lực hỗ trợ nghề nghiệp, ví dụ DSI gửi cho sinh viên DS email hằng tuần "DSI Opportunities" tổng hợp các vị trí chính thức và thực tập. Trong học kỳ còn có email Resume Drops của các công ty, CV của sinh viên được gửi thẳng đến HR/Hiring Manager. DSI cũng tự tổ chức career fair với các công ty có quan hệ gần gũi với DSI. Tuy nhiên, tìm việc rốt cuộc vẫn phụ thuộc vào năng lực cá nhân. Hướng đi của các bạn cùng khóa rất đa dạng, có người vào công ty lớn, có người vào công ty nhỏ.
 
-Vị trí khá thuận tiện: đi tàu điện ngầm đến các văn phòng này ở New York mất khoảng 40 phút.
+Vị trí rất đắc địa: đi tàu điện ngầm đến các văn phòng này ở New York mất khoảng 40 phút (xem bản đồ).
 
 ![Bản đồ thời gian đi tàu điện ngầm từ Columbia đến các công ty công nghệ và tài chính ở New York](/img/columbia-map.svg)
 

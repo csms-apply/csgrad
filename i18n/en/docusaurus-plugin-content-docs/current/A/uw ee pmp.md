@@ -29,7 +29,7 @@ https://ruit.me/blog/pmp
 ## Job Outcomes & Data Points
 25 Summer: Amazon offers in bulk -- dozens of Amazon intern offers.
 
-The location is convenient for work: Amazon, Google, Meta and Microsoft are about 10–20 minutes away by car without traffic.
+The location is excellent: Amazon, Google, Meta and Microsoft are about 10–20 minutes away by car without traffic (see the map).
 
 ![Driving routes from UW to Amazon, Google, Meta and Microsoft](/img/uw-map.svg)
 

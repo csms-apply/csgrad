@@ -10,6 +10,8 @@ description: "Stanford MSCS 학생들의 시각으로 본 수업, 캠퍼스 생�
 ## 프로그램 개요
 최고 중의 최고이며, 단점이 없는 유일한 프로그램입니다. 위치는 비할 데 없이 좋고(캘리포니아의 햇살과 바다), 학교 이름도 대단하며, CS 랭킹도 최상위이고, Meta와 Google이 바로 옆이고(차로 약 15분), Nvidia까지는 약 25분입니다. 여름에 Meta나 Nvidia에서 인턴을 해도 따로 집을 구할 필요가 없습니다(지내던 기숙사에 그대로 있으면 됩니다). 취업 결과도 놀랍습니다. 제가 아는 동기들은 거의 모두 Nvidia 면접을 봤습니다. PhD로 전환하려면 다시 지원해야 합니다. 수업의 질이 훌륭합니다. CS229 Machine Learning, CS231N Deep Learning for Computer Vision, CS224N(NLP)은 CS 학생이라면 거의 다 들어 본 유명 과목입니다. 승마, 양궁, 일본어 같은 교양 수업도 들으면서 균형 잡힌 생활을 할 수 있습니다. 기숙사 환경은 최고입니다.
 
+위치가 매우 좋습니다. 자세한 내용은 그림을 참고하세요.
+
 ![Stanford에서 Meta, Google, NVIDIA, Apple 본사까지의 운전 경로](/img/stanford-map.svg)
 
 

@@ -41,6 +41,8 @@ Tacoma는 시애틀에서 약 51km 떨어져 있습니다. 생활비는 시애�
 
 ## UWT vs UWB 비교
 
+UW Bothell은 위치가 매우 좋습니다. 자세한 내용은 그림을 참고하세요.
+
 ![UW Bothell에서 Amazon, Google, Meta, Microsoft까지의 운전 경로](/img/uwb-map.svg)
 
 | 항목 | UW Bothell MSCSSE | UW Tacoma MSCSS | 비교 |

@@ -14,6 +14,8 @@ Về tuyển sinh, với Trung Quốc đại lục, Tsinghua mỗi năm có khô
 
 Sinh viên chương trình liên kết chỉ được miễn yêu cầu ngôn ngữ nếu toàn bộ chương trình học được giảng dạy bằng tiếng Anh. Trúng tuyển dễ tiếp cận hơn MSCS.
 
+Vị trí rất đắc địa, chi tiết xem bản đồ.
+
 ![Lộ trình lái xe từ Stanford đến trụ sở Meta, Google, NVIDIA và Apple](/img/stanford-map.svg)
 
 ## Xu hướng tuyển sinh

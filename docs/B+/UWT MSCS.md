@@ -46,6 +46,8 @@ average录取gpa3.5, TOEFL 要求相对较低，最低 80，推荐 92，整体�
 
 ## uwt 和 uwb对比
 
+UW Bothell 地理位置很优越，具体看图。
+
 ![UW Bothell 到 Amazon、Google、Meta、Microsoft 的驾车路线图](/img/uwb-map.svg)
 
 | 维度 | UW Bothell MSCSSE | UW Tacoma MSCSS | 对比结论 |

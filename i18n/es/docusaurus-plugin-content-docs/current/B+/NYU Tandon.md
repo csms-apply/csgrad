@@ -20,7 +20,7 @@ Muchos estudiantes de Fudan con GPA 3.3 terminan en NYU Tandon.
 ## Resultados laborales y casos
 Nada especial, bastante promedio.
 
-La ubicación es cómoda: estas oficinas de Nueva York quedan a unos 20–35 minutos en metro.
+La ubicación es excelente: estas oficinas de Nueva York quedan a unos 20–35 minutos en metro (ver el mapa).
 
 ![Mapa de tiempos en metro desde NYU Tandon hasta empresas tecnológicas y financieras de Nueva York](/img/tandon-map.svg)
 

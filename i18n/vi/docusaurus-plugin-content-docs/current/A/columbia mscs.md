@@ -17,7 +17,7 @@ Những người quanh tôi nhận được offer thực tập từ Adobe, TikTo
 
 Tuy nhiên, không khí tìm việc ở Columbia CS đúng là không mạnh lắm. Hội chợ việc làm chỉ có Bloomberg, hội chợ việc làm dành cho bậc đại học thì không cho học viên sau đại học tham gia, và nhìn chung thiếu sự hỗ trợ.
 
-Vị trí khá thuận tiện: đi tàu điện ngầm đến các văn phòng này ở New York mất khoảng 40 phút.
+Vị trí rất đắc địa: đi tàu điện ngầm đến các văn phòng này ở New York mất khoảng 40 phút (xem bản đồ).
 
 ![Bản đồ thời gian đi tàu điện ngầm từ Columbia đến các công ty công nghệ và tài chính ở New York](/img/columbia-map.svg)
 

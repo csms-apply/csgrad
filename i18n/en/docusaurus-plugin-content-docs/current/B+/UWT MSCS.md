@@ -41,6 +41,8 @@ Prerequisite requirements are as follows:
 
 ## UWT vs UWB Comparison
 
+UW Bothell’s location is excellent; see the map for details.
+
 ![Driving routes from UW Bothell to Amazon, Google, Meta and Microsoft](/img/uwb-map.svg)
 
 | Dimension | UW Bothell MSCSSE | UW Tacoma MSCSS | Comparison |

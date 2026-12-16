@@ -29,7 +29,7 @@ GPA 3.7+에 어학 성적 기준을 통과하면 충분할 것입니다. 대기�
 
 [![CMU SESV first-destination 결과 대시보드, 클릭하면 원본 크기로 열립니다](/img/en/sesvcarrer.png)](/img/en/sesvcarrer.png)
 
-직장과의 접근성이 좋은 편으로, 막히지 않으면 Meta, Google, NVIDIA, Apple까지 차로 약 10~15분 걸립니다.
+위치가 매우 좋아서, 막히지 않으면 Meta, Google, NVIDIA, Apple까지 차로 약 10~15분 걸립니다. 자세한 내용은 그림을 참고하세요.
 
 ![CMU Silicon Valley에서 Meta, Google, NVIDIA, Apple까지의 운전 경로](/img/cmu-sv-map.svg)
 

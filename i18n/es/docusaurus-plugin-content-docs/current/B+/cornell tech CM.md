@@ -55,6 +55,8 @@ CT otorga un título de Cornell, así que a grandes rasgos se puede ver como Cor
 
 Todos los que siguen buscando Summer Intern probablemente cuentan con la gran ola de contrataciones de Amazon en 2025, pero eso no tiene nada que ver con CT, jaja. En resumen, la escuela no aporta prácticamente ninguna ayuda para buscar trabajo, y el nombre de Cornell puede no valer tanto en el mercado laboral como el de algunas escuelas enfocadas en ingeniería.
 
+La ubicación es excelente; los detalles están en el mapa.
+
 ![Mapa de tiempos en metro desde Cornell Tech hasta empresas tecnológicas y financieras de Nueva York](/img/cornelltech-map.svg)
 
 1. Transferencia desde SCU a un pregrado en EE. UU., cuatro meses de pasantía en una empresa pequeña, consiguió puesto new grad en Meta

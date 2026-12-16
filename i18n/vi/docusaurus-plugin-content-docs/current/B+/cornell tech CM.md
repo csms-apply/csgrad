@@ -55,6 +55,8 @@ CT cấp bằng Cornell nên đại khái có thể coi là Cornell. Có vẻ Co
 
 Những ai vẫn đang tìm thực tập Summer có lẽ đều trông chờ vào đợt tuyển dụng lớn của Amazon năm 2025, nhưng chuyện đó chẳng liên quan gì đến CT, haha. Tóm lại, trường gần như không hỗ trợ gì cho việc tìm việc, và danh tiếng Cornell trên thị trường việc làm có thể không giá trị bằng một số trường thiên về kỹ thuật.
 
+Vị trí rất đắc địa, chi tiết xem bản đồ.
+
 ![Bản đồ thời gian đi tàu điện ngầm từ Cornell Tech đến các công ty công nghệ và tài chính ở New York](/img/cornelltech-map.svg)
 
 1. Chuyển từ SCU sang học đại học ở Mỹ, thực tập bốn tháng ở công ty nhỏ, nhận offer new grad của Meta

@@ -29,7 +29,7 @@ GPA 3.7+で語学スコアの基準を満たしていれば十分でしょう。
 
 [![CMU SESVの初回就職先実績ダッシュボード、クリックすると原寸で開きます](/img/en/sesvcarrer.png)](/img/en/sesvcarrer.png)
 
-職場へのアクセスは便利で、渋滞がなければ Meta、Google、NVIDIA、Apple まで車で約10〜15分です。
+立地は抜群で、渋滞がなければ Meta、Google、NVIDIA、Apple まで車で約10〜15分です。詳しくは図をご覧ください。
 
 ![CMU Silicon Valley から Meta、Google、NVIDIA、Apple までの車のルート](/img/cmu-sv-map.svg)
 

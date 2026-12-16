@@ -29,7 +29,7 @@ https://ruit.me/blog/pmp
 ## Resultados laborales y casos
 25 Summer: ofertas de Amazon en masa, decenas de ofertas de intern en Amazon.
 
-La ubicación es cómoda para trabajar: sin tráfico, Amazon, Google, Meta y Microsoft quedan a unos 10–20 minutos en auto.
+La ubicación es excelente: sin tráfico, Amazon, Google, Meta y Microsoft quedan a unos 10–20 minutos en auto (ver el mapa).
 
 ![Rutas en auto desde UW hasta Amazon, Google, Meta y Microsoft](/img/uw-map.svg)
 

@@ -29,7 +29,7 @@ https://ruit.me/blog/pmp
 ## Kết quả việc làm và data point
 25 Summer: Amazon phát offer hàng loạt -- hàng chục offer thực tập Amazon.
 
-Vị trí thuận tiện cho công việc: nếu không tắc đường, lái xe đến Amazon, Google, Meta và Microsoft mất khoảng 10–20 phút.
+Vị trí rất đắc địa: nếu không tắc đường, lái xe đến Amazon, Google, Meta và Microsoft mất khoảng 10–20 phút (xem bản đồ).
 
 ![Lộ trình lái xe từ UW đến Amazon, Google, Meta và Microsoft](/img/uw-map.svg)
 

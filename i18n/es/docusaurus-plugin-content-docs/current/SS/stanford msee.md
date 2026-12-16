@@ -14,6 +14,8 @@ En cuanto a admisión, de China continental Tsinghua tiene 5 admitidos o menos p
 
 Los estudiantes de programas conjuntos solo pueden quedar exentos de los requisitos de idioma si su carrera se dictó completamente en inglés. La admisión es más accesible que la de MSCS.
 
+La ubicación es excelente; los detalles están en el mapa.
+
 ![Rutas en auto desde Stanford hasta las sedes de Meta, Google, NVIDIA y Apple](/img/stanford-map.svg)
 
 ## Preferencias de admisión

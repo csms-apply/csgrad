@@ -34,7 +34,7 @@ SCU MSCSE有相當數量的課workload很大，而且給分像開盲盒。有的
 ## 找工情況 {#找工情况}
 說白了，找工基本全靠自己。學校名氣在找工層面約等於零，別被"硅谷神校"這個調侃忽悠了。Career Fair來的公司大多隻要綠卡和Citizen，Handshake跟NEU的NUworks完全沒法比。同屆找工氛圍也比較佛，遠不如NEU那種大家一起衝的感覺。
 
-工作位置比較方便，不堵車的話開車到 Meta、Google、NVIDIA、Apple 大概 10–30 分鐘。
+地理位置很優越，不堵車的話開車到 Meta、Google、NVIDIA、Apple 大概 10–30 分鐘，具體看圖。
 
 ![Santa Clara University 到 Meta、Google、NVIDIA、Apple 的驾车路线图](/img/scu-map.svg)
 

@@ -37,7 +37,7 @@ TOEFL promedio (cuando se exige): 111
 ## Resultados laborales y casos
 Sobre todo puestos de DS. La tasa de colocación es bastante buena frente a programas de DS del mismo nivel.
 
-La ubicación es muy cómoda: estas oficinas de Nueva York quedan a unos 20 minutos en metro.
+La ubicación es excelente: estas oficinas de Nueva York quedan a unos 20 minutos en metro (ver el mapa).
 
 ![Mapa de tiempos en metro desde NYU hasta empresas tecnológicas y financieras de Nueva York](/img/nyu-map.svg)
 

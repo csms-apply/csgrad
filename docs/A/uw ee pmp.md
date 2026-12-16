@@ -29,7 +29,7 @@ https://ruit.me/blog/pmp
 ## 找工情况
 25 summer 亚麻批发厂，几十个亚麻intern offer
 
-工作位置比较方便，不堵车的话开车到 Amazon、Google、Meta、Microsoft 大概 10–20 分钟。
+地理位置很优越，不堵车的话开车到 Amazon、Google、Meta、Microsoft 大概 10–20 分钟，具体看图。
 
 ![UW 到 Amazon、Google、Meta、Microsoft 的驾车路线图](/img/uw-map.svg)
 

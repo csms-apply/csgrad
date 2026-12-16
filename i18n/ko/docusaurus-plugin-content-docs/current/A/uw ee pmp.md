@@ -29,7 +29,7 @@ https://ruit.me/blog/pmp
 ## 취업 결과와 데이터 포인트
 25 Summer: Amazon이 대량으로 오퍼를 냈습니다. Amazon 인턴 오퍼가 수십 건이었습니다.
 
-직장과의 접근성이 좋은 편으로, 막히지 않으면 Amazon, Google, Meta, Microsoft까지 차로 약 10~20분 걸립니다.
+위치가 매우 좋아서, 막히지 않으면 Amazon, Google, Meta, Microsoft까지 차로 약 10~20분 걸립니다. 자세한 내용은 그림을 참고하세요.
 
 ![UW에서 Amazon, Google, Meta, Microsoft까지의 운전 경로](/img/uw-map.svg)
 

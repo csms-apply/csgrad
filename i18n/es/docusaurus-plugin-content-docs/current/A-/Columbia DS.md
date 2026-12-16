@@ -29,7 +29,7 @@ Regulares
 
 El desempeño general es bastante promedio. La universidad sí ofrece algunos recursos de carrera; por ejemplo, DSI envía a los estudiantes de DS un correo semanal de "DSI Opportunities" que resume vacantes full-time y pasantías. Durante el semestre también llegan correos de Resume Drops de empresas, con los que los currículums de los estudiantes van directo a HR/Hiring Managers. DSI organiza además su propia career fair, con empresas cercanas a DSI. Aun así, conseguir trabajo depende al final de la capacidad de cada quien. Los rumbos profesionales de los compañeros son variados: algunos entran a empresas grandes y otros a empresas más pequeñas.
 
-La ubicación es bastante cómoda: estas oficinas de Nueva York quedan a unos 40 minutos en metro.
+La ubicación es excelente: estas oficinas de Nueva York quedan a unos 40 minutos en metro (ver el mapa).
 
 ![Mapa de tiempos en metro desde Columbia hasta empresas tecnológicas y financieras de Nueva York](/img/columbia-map.svg)
 
