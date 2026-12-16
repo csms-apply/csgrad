@@ -40,6 +40,9 @@ Tacoma는 시애틀에서 약 51km 떨어져 있습니다. 생활비는 시애�
 ![UW Tacoma MSCSS 지원 선수 과목](/img/en/uwt.png)
 
 ## UWT vs UWB 비교
+
+![UW Bothell에서 Amazon, Google, Meta, Microsoft까지의 운전 경로](/img/uwb-map.svg)
+
 | 항목 | UW Bothell MSCSSE | UW Tacoma MSCSS | 비교 |
 |------|-----------------|----------------|-----------|
 | 위치 | 시애틀에서 차로 약 20-40분, Microsoft 본사와 가깝고 일부 Amazon 오피스, Google 등이 근처 | 시애틀에서 약 45-60분, Eastside에서는 1시간 이상 | Bothell이 우세 |

@@ -40,6 +40,9 @@ Yêu cầu môn tiên quyết như sau:
 ![Môn tiên quyết khi ứng tuyển UW Tacoma MSCSS](/img/en/uwt.png)
 
 ## So sánh UWT và UWB
+
+![Lộ trình lái xe từ UW Bothell đến Amazon, Google, Meta và Microsoft](/img/uwb-map.svg)
+
 | Tiêu chí | UW Bothell MSCSSE | UW Tacoma MSCSS | So sánh |
 |------|-----------------|----------------|-----------|
 | Vị trí | Cách Seattle khoảng 20-40 phút lái xe, gần trụ sở Microsoft, một số văn phòng Amazon, Google, v.v. | Cách Seattle khoảng 45-60 phút, cách Eastside hơn 1 giờ | Bothell tốt hơn |

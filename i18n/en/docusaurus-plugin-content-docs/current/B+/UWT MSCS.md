@@ -40,6 +40,9 @@ Prerequisite requirements are as follows:
 ![UW Tacoma MSCSS admission prerequisites](/img/en/uwt.png)
 
 ## UWT vs UWB Comparison
+
+![Driving routes from UW Bothell to Amazon, Google, Meta and Microsoft](/img/uwb-map.svg)
+
 | Dimension | UW Bothell MSCSSE | UW Tacoma MSCSS | Comparison |
 |------|-----------------|----------------|-----------|
 | Location | ~20-40 min drive from Seattle, near Microsoft HQ, some Amazon offices, Google, etc. | ~45-60 min from Seattle, 1+ hour from the Eastside | Bothell is better |
