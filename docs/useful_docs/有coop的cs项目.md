@@ -2,18 +2,18 @@
 slug: /guides/cs-programs-with-coop
 title: "有 Co-op 的 CS 及相关硕士项目清单"
 sidebar_label: "有coop的cs项目"
-description: "整理文中提到的 CS 及相关硕士 Co-op 项目，涉及 Georgia Tech、Duke ECE、JHU、UCSD 和 NYU Tandon 等学校。"
+description: "整理文中提到的 CS 及相关硕士 Co-op 项目，涉及 Georgia Tech、Duke ECE、UCSD 和 NYU Tandon 等学校。"
 ---
 
 # 有coop的cs项目
+
+![各 CS 硕士项目什么时候可以全职 co-op](/img/coop-timeline.svg)
 
 Gatech mscs
 
 Gatech ms cse  和 mscs 是两个独立学位，不需要转入mscs项目；co-op 是 GT 全校的 Graduate Co-op Program，cse 学生也可以参加
 
 Duke ece meng 从24fall开始宣布项目有coop
-
-JHU msecs(这个知道的人比较少，不过朋友邮件问了jhu官方说可以coop)
 
 ucsd ece / cs75(ece可以coop，cs75从2025年开始也提供coop)
 

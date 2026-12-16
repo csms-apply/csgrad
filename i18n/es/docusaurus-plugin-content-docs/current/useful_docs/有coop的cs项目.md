@@ -6,13 +6,13 @@ description: "Una lista de referencia de maestrías en CS y áreas afines con co
 ---
 # Programas de CS con co-op
 
+![Cuándo permite cada máster en CS un co-op a tiempo completo](/img/coop-timeline.svg)
+
 Gatech MSCS
 
 Gatech MS CSE — un título distinto del MSCS, no hace falta transferirse al programa de MSCS; el co-op es el Graduate Co-op Program de todo GT, al que también pueden entrar los estudiantes de CSE
 
 Duke ECE MEng — desde Fall 2024, el programa anunció que ofrece co-op
-
-JHU MSECS (poca gente lo conoce, pero un amigo le escribió a JHU y confirmó que hay co-op)
 
 UCSD ECE / CS75 (ECE puede hacer co-op; CS75 también ofrece co-op desde 2025)
 

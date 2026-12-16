@@ -2,17 +2,17 @@
 slug: /guides/cs-programs-with-coop
 sidebar_label: "Co-opのあるCSプログラム"
 title: "Co-opのあるCSおよび関連分野の修士課程リスト"
-description: "本文で取り上げているco-opのあるCSおよび関連分野の修士課程を、Georgia Tech、Duke ECE、JHU、UCSD、NYU Tandonなどの大学を中心にまとめました。"
+description: "本文で取り上げているco-opのあるCSおよび関連分野の修士課程を、Georgia Tech、Duke ECE、UCSD、NYU Tandonなどの大学を中心にまとめました。"
 ---
 # Co-opのあるCSプログラム
+
+![各 CS 修士課程でフルタイム co-op ができる時期](/img/coop-timeline.svg)
 
 Gatech MSCS
 
 Gatech MS CSE — MSCSとは別の独立した学位で、MSCSプログラムに移る必要はありません。co-opはGT全学のGraduate Co-op Programなので、CSEの学生も参加できます
 
 Duke ECE MEng — 2024年Fallから、プログラムとしてco-opを提供すると発表しました
-
-JHU MSECS（知っている人は少ないですが、友人がJHUにメールで問い合わせたところ、co-op可能との回答がありました）
 
 UCSD ECE／CS75（ECEはco-op可能。CS75も2025年からco-opを提供しています）
 

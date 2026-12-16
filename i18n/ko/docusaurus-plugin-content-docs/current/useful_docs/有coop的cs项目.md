@@ -6,13 +6,13 @@ description: "co-op과 관련해 논의된 CS 및 관련 석사 프로그램의 
 ---
 # Co-op이 있는 CS 프로그램
 
+![CS 석사 프로그램별 풀타임 co-op 가능 시기](/img/coop-timeline.svg)
+
 Gatech MSCS
 
 Gatech MS CSE — MSCS와는 별개의 학위이므로 MSCS 프로그램으로 transfer할 필요가 없습니다. co-op은 GT 전체의 Graduate Co-op Program이며 CSE 학생도 참여할 수 있습니다
 
 Duke ECE MEng — 2024년 Fall부터 co-op을 제공한다고 프로그램이 발표했습니다
-
-JHU MSECS (아는 사람이 많지 않지만, 한 친구가 JHU에 이메일로 문의해 co-op이 가능하다는 확인을 받았습니다)
 
 UCSD ECE / CS75 (ECE는 co-op 가능, CS75도 2025년부터 co-op을 제공합니다)
 
