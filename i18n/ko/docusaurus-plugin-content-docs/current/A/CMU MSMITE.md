@@ -14,6 +14,9 @@ MSMITE는 처음 두 학기를 Pittsburgh에서 보낸 뒤 Silicon Valley로 옮
 취업 결과는 탄탄합니다. 자세한 내용은 공식 리포트를 보세요(실제 수치는 리포트보다 좋을 겁니다. INI에는 오퍼를 한 번 보고하면 바꿀 수 없다는 번거로운 정책이 있어서, 나중에 더 좋은 오퍼를 받아도 바꿀 수 없기 때문입니다. 그래서 오퍼가 모두 확정된 뒤에 보고하는 학생도 있습니다). Top Employers: NVIDIA, Amazon, Apple, TikTok.
 
 ## 합격 데이터 포인트
+
+![CMU MSMITE 2024년 가을 합격자 프로필](/img/en/cmu-msmite-admits.png)
+
 MSIN에 지원했다가 불합격하면 MSMITE로 돌려 받는 경우가 있습니다. 합격 기준은 MSIN보다 약간 낮은 편으로 보입니다.
 1. CUHK-Shenzhen CS 학부, TikTok iOS 인턴
 2. Beijing University of Posts and Telecommunications 학부 (UCI 교환 비자를 사용한 것으로 추정), UCI 교환 6개월, GPA 92+, National Scholarship, Kuaishou 인턴

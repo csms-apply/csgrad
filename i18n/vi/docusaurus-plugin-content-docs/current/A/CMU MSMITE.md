@@ -14,6 +14,9 @@ MSMITE học hai học kỳ đầu ở Pittsburgh rồi chuyển sang Silicon Va
 Kết quả việc làm khá vững, chi tiết xem báo cáo chính thức (số liệu thực tế hẳn còn tốt hơn báo cáo, vì INI có một quy định phiền phức: đã báo cáo offer thì không được thay đổi. Nếu sau đó nhận được offer tốt hơn thì cũng không đổi được. Vì vậy có sinh viên đợi đến khi mọi offer đã chốt mới báo cáo). Top Employers: NVIDIA, Amazon, Apple, TikTok.
 
 ## Dữ liệu trúng tuyển
+
+![Hồ sơ trúng tuyển CMU MSMITE mùa thu 2024](/img/en/cmu-msmite-admits.png)
+
 Nếu nộp MSIN mà trượt, có khả năng bạn được chuyển sang MSMITE. Ngưỡng trúng tuyển có lẽ thấp hơn MSIN một chút.
 1. Cử nhân CS tại CUHK-Shenzhen, thực tập iOS tại TikTok
 2. Cử nhân tại Beijing University of Posts and Telecommunications (có lẽ dùng visa trao đổi UCI), trao đổi 6 tháng tại UCI, GPA 92+, National Scholarship, thực tập tại Kuaishou
