@@ -8,7 +8,7 @@ title: "Hướng dẫn ứng tuyển Georgia Tech MSCS: môn học và trải ng
 # Gatech MSCS
 
 ## Tổng quan chương trình
-Chương trình này gần như là một gói toàn diện. Danh tiếng vững chắc, học phí rẻ (nếu làm TA/RA thì được miễn học phí và còn có lương; TA/RA tối thiểu $1,184/tháng, là mức thấp nhất năm 2026-27 cho sinh viên thạc sĩ), lại nằm ở Atlanta, nơi đặt cơ sở của nhiều công ty công nghệ nên tìm việc dễ hơn. Nghe nói khóa 23 Fall có tỷ lệ có việc rất cao.
+Chương trình này gần như là một gói toàn diện. Danh tiếng vững chắc, học phí rẻ (nếu làm TA/RA thì được miễn học phí và còn có lương; TA/RA tối thiểu $1,184/tháng, là mức thấp nhất năm 2026-27 cho sinh viên thạc sĩ), lại nằm ở Atlanta, nơi Google, Microsoft, NCR và Cisco đều có văn phòng. Tỷ lệ có việc của thạc sĩ CS khóa 2023–24 là 86%.
 
 Sinh viên đại học của Georgia Tech có GPA đủ cao có thể học thẳng lên thạc sĩ, vì vậy nhiều sinh viên trong trường ở lại luôn thay vì nộp hồ sơ nơi khác (vì vốn dĩ có rất ít chương trình tốt hơn GT CS). Chất lượng môn học rất nặng; xem chi tiết trong nhiều bài review trên 1point3acres.
 
