@@ -10,8 +10,6 @@ description: "Columbia MSCS 在讀體驗：Software Systems 與 ML 方向怎麼�
 
 本文將分為1. 找工評價 2. track 3. 課程評價 4.錄取信息 5.費用  相對客觀的描述columbia mscs項目
 
-![从 Columbia 坐地铁到纽约科技和金融公司的时间图](/img/columbia-map.svg)
-
 ## 找工評價 {#找工评价}
 認真找的每天都投基本都找到了，主要是大廠offer比較多（因為只有大廠sponsor國際生）。
 
@@ -19,7 +17,9 @@ description: "Columbia MSCS 在讀體驗：Software Systems 與 ML 方向怎麼�
 
 不過哥大cs找工氛圍確實不濃厚，career fair只有bbg，本科生的career fair不讓研究生參加，沒有人文關懷。
 
+地理位置還是比較方便的，坐地鐵到紐約這些公司大概 40 分鐘。
 
+![从 Columbia 坐地铁到纽约科技和金融公司的时间图](/img/columbia-map.svg)
 
 ## track
 哥大cs有十多個track，選的人比較多的有software system 和machine learning track，我選的是第一個。machine learning track必修課比較少，比較自由。software system track限制比較多，不過課的內容基本都是SDE相關。如果要同時投簡歷+刷題+準備面試+handle課業的話，workload真不算小。

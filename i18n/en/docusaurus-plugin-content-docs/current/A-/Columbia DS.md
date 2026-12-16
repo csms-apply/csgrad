@@ -13,8 +13,6 @@ For students whose undergrad was not in CS and who simply want to use this progr
 
 If your undergrad is not in CS and you want to use this program to transition into CS, please look at CS, CE, or even EE instead.
 
-![Subway travel times from Columbia to tech and finance offices in New York](/img/columbia-map.svg)
-
 ## Admission Preferences & Representative Data Points
 Admits a fairly large class, but many come from prestigious schools. Typically around 200 students per cohort.
 
@@ -30,6 +28,10 @@ Roughly a 40/60 split between mainland Chinese undergrads and US undergrads. Mai
 Average
 
 Overall performance is fairly average. The school does provide some career resources — for example, DSI sends DS students a weekly "DSI Opportunities" email summarizing full-time and internship positions. During the semester, there are also company Resume Drops emails where student resumes get pushed directly to HR/Hiring Managers. DSI also hosts its own career fair, with companies that have close ties to DSI. However, job hunting ultimately depends on individual ability. Classmates' career directions are diverse — some join large companies, while others go to smaller ones.
+
+The location is fairly convenient: these New York offices are about 40 minutes away by subway.
+
+![Subway travel times from Columbia to tech and finance offices in New York](/img/columbia-map.svg)
 
 1. UCSB Statistics + DS undergrad, landed Microsoft DS intern
 2. Boston University Math + CS undergrad, multiple internships during undergrad, landed CVS DS full-time position

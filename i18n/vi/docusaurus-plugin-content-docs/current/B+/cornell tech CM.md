@@ -10,8 +10,6 @@ Mình viết bài này để các bạn tỉnh táo lại -- thực tế chươn
 
 Đúng là trung tâm của vũ trụ. Dù trường nằm trên đảo và ra vào không tiện lắm, tàu điện ngầm gần trường có thể đưa bạn tới bất kỳ điểm tham quan hay khu vui chơi lớn nào ở New York trong vòng 30 phút. Đây có thể là chương trình liên quan đến CS có tổng chi phí đắt nhất nước Mỹ -- không có học bổng thì tổng chi phí hai năm ước tính hơn $220K. Trường nhỏ nên cạnh tranh làm nghiên cứu ít hơn nhiều so với các trường công lớn, nhưng tình hình học lên PhD thì không rõ. Phần lớn sinh viên ở ký túc xá nên đời sống trong trường khá ổn -- rất dễ tụ tập chơi board game hay Ma sói. Kết quả tìm việc ở mức trung bình, và về cơ bản trường không phải target school của bất kỳ công ty công nghệ lớn nào. Sinh viên nhìn chung là những người bình thường với xuất thân khá thú vị.
 
-![Bản đồ thời gian đi tàu điện ngầm từ Cornell Tech đến các công ty công nghệ và tài chính ở New York](/img/cornelltech-map.svg)
-
 Lý do xếp hạng B+:
 1. Đắt (hơn $220K). Dù có học bổng thì cũng không được bao nhiêu. Trường hợp duy nhất được biết nhận học bổng 50% là một người có thẻ xanh Mỹ -- người mang quốc tịch Trung Quốc gần như không thể nhận mức hỗ trợ đó.
 2. Kết quả tìm việc không lý tưởng. Nhiều sinh viên nhập học kỳ 24 Fall cho biết thị trường việc làm rất khó khăn.
@@ -56,6 +54,8 @@ Thông tin tìm việc chỉ giới hạn ở sinh viên Trung Quốc đại l�
 CT cấp bằng Cornell nên đại khái có thể coi là Cornell. Có vẻ Cornell không phải target school của các công ty công nghệ lớn -- trong số những người mình biết, rất ít người vào được Meta, Google, Apple, Uber hay các big tech nổi tiếng khác. Bloomberg, nhà tài trợ lớn, có cho cơ hội phỏng vấn, và HR phụ trách trường mình cũng khá chủ động. So với một số DataPoints bị bỏ lơ hai ba tháng, các vòng tiếp theo ở CT thường hoàn tất trong 7-30 ngày. Tháng 10 họ có thu một đợt CV từ trường và tới phỏng vấn trực tiếp, nhưng đến giờ chưa có sinh viên Trung Quốc nào nhận được offer thực tập 25 Summer từ họ. So với mức độ Paycom tuyển người từ Rice thì còn kém xa.
 
 Những ai vẫn đang tìm thực tập Summer có lẽ đều trông chờ vào đợt tuyển dụng lớn của Amazon năm 2025, nhưng chuyện đó chẳng liên quan gì đến CT, haha. Tóm lại, trường gần như không hỗ trợ gì cho việc tìm việc, và danh tiếng Cornell trên thị trường việc làm có thể không giá trị bằng một số trường thiên về kỹ thuật.
+
+![Bản đồ thời gian đi tàu điện ngầm từ Cornell Tech đến các công ty công nghệ và tài chính ở New York](/img/cornelltech-map.svg)
 
 1. Chuyển từ SCU sang học đại học ở Mỹ, thực tập bốn tháng ở công ty nhỏ, nhận offer new grad của Meta
 

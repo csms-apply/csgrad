@@ -15,8 +15,6 @@ Quite a few students transfer to PhD within the department. For students interes
 
 The coursework is rigorous and mathematically demanding, so many admitted students come from math backgrounds. Most students here are aiming for a PhD or DS jobs. If you study diligently for two years, the knowledge you gain will essentially prepare you for any DS position. (That said, in the era of LLMs, DS roles also require ML/DL skills.) The program does an excellent job teaching the knowledge needed to become a Data Scientist. The career fair tends to attract more NYC financial industry companies.
 
-![Subway travel times from NYU to tech and finance offices in New York](/img/nyu-map.svg)
-
 
 ## Admission Preferences & Representative Data Points
 Tends to admit US-undergrad top-50 math/stat/econ majors. The student body is roughly 1/3 Chinese, 1/3 Korean + Indian, and 1/3 white and other ethnicities.
@@ -38,6 +36,10 @@ Average TOEFL (where required): 111
 
 ## Job Outcomes & Data Points
 Primarily DS positions. The landing rate is quite good compared to peer DS programs at the same tier.
+
+The location is very convenient: these New York offices are about 20 minutes away by subway.
+
+![Subway travel times from NYU to tech and finance offices in New York](/img/nyu-map.svg)
 
 1. NYU Data Science undergrad, multiple research experiences, landed small-company DS intern
 2. UCI DS undergrad, landed C3 AI

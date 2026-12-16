@@ -13,8 +13,6 @@ Với sinh viên đại học không học CS và chỉ muốn dùng chương tr
 
 Nếu bạn không học CS ở đại học và muốn dùng chương trình này để chuyển sang CS, hãy xem CS, CE hoặc thậm chí EE.
 
-![Bản đồ thời gian đi tàu điện ngầm từ Columbia đến các công ty công nghệ và tài chính ở New York](/img/columbia-map.svg)
-
 ## Xu hướng tuyển sinh và dữ liệu tiêu biểu
 Nhận khá nhiều người, nhưng phần đông đến từ các trường danh tiếng. Thường khoảng 200 người mỗi khóa.
 
@@ -30,6 +28,10 @@ Tỷ lệ giữa sinh viên đại học ở Trung Quốc đại lục và ở M
 Trung bình
 
 Kết quả tổng thể khá bình thường. Trường có cung cấp một số nguồn lực hỗ trợ nghề nghiệp, ví dụ DSI gửi cho sinh viên DS email hằng tuần "DSI Opportunities" tổng hợp các vị trí chính thức và thực tập. Trong học kỳ còn có email Resume Drops của các công ty, CV của sinh viên được gửi thẳng đến HR/Hiring Manager. DSI cũng tự tổ chức career fair với các công ty có quan hệ gần gũi với DSI. Tuy nhiên, tìm việc rốt cuộc vẫn phụ thuộc vào năng lực cá nhân. Hướng đi của các bạn cùng khóa rất đa dạng, có người vào công ty lớn, có người vào công ty nhỏ.
+
+Vị trí khá thuận tiện: đi tàu điện ngầm đến các văn phòng này ở New York mất khoảng 40 phút.
+
+![Bản đồ thời gian đi tàu điện ngầm từ Columbia đến các công ty công nghệ và tài chính ở New York](/img/columbia-map.svg)
 
 1. Cử nhân Statistics + DS tại UCSB, nhận thực tập Microsoft DS
 2. Cử nhân Math + CS tại Boston University, nhiều lần thực tập khi học đại học, nhận vị trí DS chính thức tại CVS

@@ -10,8 +10,6 @@ Este es un texto en defensa de la reputación de Columbia MSCS. Antes, mucha gen
 
 Este artículo cubre: 1. Evaluación de la búsqueda de empleo 2. Líneas 3. Reseñas de cursos 4. Información de admisión 5. Costos, para dar una descripción relativamente objetiva del programa Columbia MSCS.
 
-![Mapa de tiempos en metro desde Columbia hasta empresas tecnológicas y financieras de Nueva York](/img/columbia-map.svg)
-
 ## Evaluación de la búsqueda de empleo
 Quienes se tomaron en serio la búsqueda y postularon a diario prácticamente todos encontraron trabajo. La mayoría de las ofertas vinieron de empresas grandes (porque solo las grandes patrocinan a estudiantes internacionales).
 
@@ -19,7 +17,9 @@ Gente de mi entorno recibió ofertas de intern de Adobe, TikTok, Meta, Amazon, N
 
 Sin embargo, el ambiente de búsqueda de empleo en Columbia CS de verdad no es muy fuerte. A la feria de empleo solo va Bloomberg, las ferias de pregrado no admiten a estudiantes de posgrado y en general falta apoyo.
 
+La ubicación es bastante cómoda: estas oficinas de Nueva York quedan a unos 40 minutos en metro.
 
+![Mapa de tiempos en metro desde Columbia hasta empresas tecnológicas y financieras de Nueva York](/img/columbia-map.svg)
 
 ## Líneas
 Columbia CS tiene más de diez líneas. Las más populares son Software Systems y Machine Learning. Yo elegí la primera. La línea de Machine Learning tiene menos cursos obligatorios y es más flexible. La de Software Systems tiene más restricciones, pero el contenido de los cursos está casi todo relacionado con SDE. Si tienes que enviar currículums + practicar LeetCode + preparar entrevistas + llevar los cursos al mismo tiempo, la carga realmente no es poca.

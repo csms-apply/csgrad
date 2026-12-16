@@ -13,8 +13,6 @@ Para quienes no estudiaron CS en el pregrado y solo quieren usar este programa p
 
 Si tu pregrado no es en CS y quieres usar este programa para pasarte a CS, mejor mira CS, CE o incluso EE.
 
-![Mapa de tiempos en metro desde Columbia hasta empresas tecnológicas y financieras de Nueva York](/img/columbia-map.svg)
-
 ## Preferencias de admisión y casos representativos
 Admite una generación bastante grande, pero muchos vienen de universidades de prestigio. Normalmente son unos 200 estudiantes por generación.
 
@@ -30,6 +28,10 @@ La proporción es de aproximadamente 40/60 entre egresados de pregrado de China 
 Regulares
 
 El desempeño general es bastante promedio. La universidad sí ofrece algunos recursos de carrera; por ejemplo, DSI envía a los estudiantes de DS un correo semanal de "DSI Opportunities" que resume vacantes full-time y pasantías. Durante el semestre también llegan correos de Resume Drops de empresas, con los que los currículums de los estudiantes van directo a HR/Hiring Managers. DSI organiza además su propia career fair, con empresas cercanas a DSI. Aun así, conseguir trabajo depende al final de la capacidad de cada quien. Los rumbos profesionales de los compañeros son variados: algunos entran a empresas grandes y otros a empresas más pequeñas.
+
+La ubicación es bastante cómoda: estas oficinas de Nueva York quedan a unos 40 minutos en metro.
+
+![Mapa de tiempos en metro desde Columbia hasta empresas tecnológicas y financieras de Nueva York](/img/columbia-map.svg)
 
 1. UCSB, pregrado en Statistics + DS, consiguió pasantía de DS en Microsoft
 2. Boston University, pregrado en Math + CS, varias pasantías durante el pregrado, consiguió un puesto full-time de DS en CVS

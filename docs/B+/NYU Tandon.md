@@ -13,8 +13,6 @@ sidebar_label: "NYU Tandon MSCS"
 
 最后一学期有coop，很爽
 
-![从 NYU Tandon 坐地铁到纽约科技和金融公司的时间图](/img/tandon-map.svg)
-
 ## 录取bar和dp
 负责中国招生的director 是中国人，很看重中国学校的排名(985/211)，很喜欢录中国名校的
 
@@ -22,6 +20,10 @@ sidebar_label: "NYU Tandon MSCS"
 
 ## 找工和dp
 不咋好，很一般
+
+地理位置比较方便，坐地铁到纽约这些公司大概 20–35 分钟。
+
+![从 NYU Tandon 坐地铁到纽约科技和金融公司的时间图](/img/tandon-map.svg)
 
 1. 海本本科，有amazon 实习，上岸jp morgan ng
 2. 印度本科，两段四个月的实习，上岸tesla

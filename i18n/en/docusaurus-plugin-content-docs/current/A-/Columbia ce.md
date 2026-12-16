@@ -8,10 +8,12 @@ description: "Columbia MSCE course reviews and CS enrollment flexibility, with t
 ## Program Overview
 A 1.5-year program. You can do a summer internship, but fall co-op is not supported. There is a thesis option — if you find a professor, you can extend your graduation timeline.
 
-![Subway travel times from Columbia to tech and finance offices in New York](/img/columbia-map.svg)
-
 ## Job Hunting Review
 The school's career fair is basically useless. I heard that Bloomberg used to be a safety net, but now I have not heard of anyone landing there either. However, among people around me, those who applied early could still get interviews. As a data point: I had zero internships and still passed the resume screening and received offers from Meta and Amazon. But it is true that Columbia is not a target school for some companies. With zero internships, I aced the Uber and Snowflake OAs but got rejected anyway. A classmate with multiple FAANG internships also got rejected after getting perfect scores on OAs. For job hunting, public school programs like UIUC and UCSD CS75 are definitely better.
+
+The location is fairly convenient: these New York offices are about 40 minutes away by subway.
+
+![Subway travel times from Columbia to tech and finance offices in New York](/img/columbia-map.svg)
 
 1. BITS Pilani Electronics & Communications bachelor’s, NVIDIA ASIC internship during the bachelor’s, Arm SoC intern in 2025, full-time Graduate Engineer at Arm from 2026.
 

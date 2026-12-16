@@ -13,8 +13,6 @@ sidebar_label: "Columbia DS"
 
 本科不是cs想通过这个项目转码的请出门右转CS CE甚至EE
 
-![从 Columbia 坐地铁到纽约科技和金融公司的时间图](/img/columbia-map.svg)
-
 ## 录取bar和dp
 招人比较多，但是招了很多名校的,一般一届招收200人左右
 
@@ -30,6 +28,10 @@ sidebar_label: "Columbia DS"
 
 
 整体表现较为一般。学校虽然会提供一些就业资源，比如 DSI 每周会给 DS 学生发 DSI Opportunities 邮件，总结全职和实习岗位信息，学期中也会有公司 Resume Drops 邮件，学生简历能直接推到 HR/Hiring Manager 手中。DSI 还会举办自己的 career fair，来的公司和 DSI 关系紧密。但找工作最终还是主要依靠个人自身的实力。身边同学的就业方向多样，有进入大厂的，也有选择小厂
+
+地理位置还是比较方便的，坐地铁到纽约这些公司大概 40 分钟。
+
+![从 Columbia 坐地铁到纽约科技和金融公司的时间图](/img/columbia-map.svg)
 
 1. ucsb 统计+ds本科，上岸微软ds intern
 2. Boston University math+cs本科, 本科多段实习经历，上岸cvs ds全职岗位 
