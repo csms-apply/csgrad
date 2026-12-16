@@ -14,8 +14,6 @@ El campus en sí es bastante agradable: edificios bonitos, muchos espacios de es
 
 El programa permite extensiones: si no consigues pasantía en tu primer año, puedes solicitar extenderlo. Quienes eligen el track de Master Thesis incluso pueden mantener su estatus de estudiante inscribiéndose en solo 1 crédito de tesis por periodo al terminar los cursos, mientras hacen una pasantía full-time. Es un buen resquicio.
 
-![Rutas en auto desde Santa Clara University hasta Meta, Google, NVIDIA y Apple](/img/scu-map.svg)
-
 ## Qué tan amigable es para el cambio de carrera
 Siendo honestos, no es muy amigable para quienes cambian de carrera. Tendrás que tomar 3 prerrequisitos extra (Assembly, Logic Design, Data Structures) que no cuentan para tus 46 créditos de graduación: cuestan dinero y tiempo, y hay un riesgo real de reprobar. Algunos estudiantes que cambiaban de carrera estudiaron mucho para Assembly y aun así sacaron menos de C.
 
@@ -35,6 +33,10 @@ Cada generación tiene unos 200 a 300 estudiantes, aproximadamente mitad chinos 
 
 ## Resultados laborales
 Sin rodeos: la búsqueda de empleo depende totalmente de ti. La marca de la universidad prácticamente no significa nada para conseguir empleo; no te dejes engañar por el meme de la "universidad soñada de Silicon Valley". Las empresas de la Career Fair quieren sobre todo personas con green card o ciudadanía. Handshake no es nada comparado con NUworks de NEU. El ambiente de búsqueda de empleo entre compañeros también es bastante pasivo, muy lejos de la energía colectiva de NEU.
+
+La ubicación es cómoda para trabajar: sin tráfico, Meta, Google, NVIDIA y Apple quedan a unos 10–30 minutos en auto.
+
+![Rutas en auto desde Santa Clara University hasta Meta, Google, NVIDIA y Apple](/img/scu-map.svg)
 
 En la generación 22Fall, menos de 10 estudiantes internacionales chinos sin estatus migratorio encontraron pasantías (de más de 100 estudiantes chinos en total). El mercado tuvo parte de la culpa, pero está claro que SCU no da ninguna ventaja especial para buscar trabajo. Quienes sí encontraron pasantías habían empezado a aplicar muy temprano y planificaron con cuidado; lo lograron a través de Amazon o GHC, nada que ver con la universidad.
 

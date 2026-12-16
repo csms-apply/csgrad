@@ -19,8 +19,6 @@ Siendo honestos, algunos cursos aquí son bastante mediocres y el cuerpo docente
 3. Para quienes pueden estudiar por su cuenta o solo lo ven como un trampolín
 Como la libertad para elegir cursos es limitada, muchos estudiantes complementan su aprendizaje con cursos en línea o materiales del campus principal de Pittsburgh. Si de verdad quieres aprender sistemas/algoritmos/machine learning, muchas veces te toca estudiar por tu cuenta. Si tomas SE-SV como un trampolín de un año (con la mira en pasantía, full-time y quedarte en el Bay Area), funciona.
 
-![Rutas en auto desde CMU Silicon Valley hasta Meta, Google, NVIDIA y Apple](/img/cmu-sv-map.svg)
-
 
 ## Umbral de admisión
 Muchos egresados de pregrado en Estados Unidos y estudiantes con GPA alto de universidades 985/211; la dificultad es menor que la de ECE y MSIN.
@@ -30,6 +28,11 @@ Un GPA de 3.7+ con puntajes de idioma aprobatorios debería bastar. Quienes tien
 Los resultados laborales eran sólidos en años anteriores, pero con la desaceleración económica actual se han debilitado. Hoy los estudiantes dependen más de que TikTok y Amazon los contraten. Mira el gráfico de abajo para más detalles.
 
 [![Panel de primeros destinos laborales de CMU SESV; abrir a tamaño completo](/img/en/sesvcarrer.png)](/img/en/sesvcarrer.png)
+
+La ubicación es cómoda para trabajar: sin tráfico, Meta, Google, NVIDIA y Apple quedan a unos 10–15 minutos en auto.
+
+![Rutas en auto desde CMU Silicon Valley hasta Meta, Google, NVIDIA y Apple](/img/cmu-sv-map.svg)
+
 Algunos casos destacados:
 1. SJTU, pregrado en Ingeniería de Software, pasantía en Alibaba, consiguió pasantía en DoorDash y luego Google como new grad
 2. NCHU, pregrado en CS, pasantía de 6 meses en Intel, consiguió WeRide y pasó a full-time

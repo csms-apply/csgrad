@@ -23,13 +23,15 @@ Autumn 2027 起新入學申請的學生畢業學位將是Master of Science in El
 
 UW 還有 co-op 政策，只要 CPT 時間不超過一年，暑假之外的學期也可以進行全職實習。 可以做3段COOP，然後最後一個夏季學期畢業。COOP也可以回國實習，COOP回國實習不需要CPT。 2024年有學長試過6-12月連續兩個學期COOP在國內實習，順利回美
 
-![UW 到 Amazon、Google、Meta、Microsoft 的驾车路线图](/img/uw-map.svg)
-
 ## 有用的文檔 {#有用的文档}
 https://ruit.me/blog/pmp
 
 ## 找工情況 {#找工情况}
 25 summer 亞麻批發廠，幾十個亞麻intern offer
+
+工作位置比較方便，不堵車的話開車到 Amazon、Google、Meta、Microsoft 大概 10–20 分鐘。
+
+![UW 到 Amazon、Google、Meta、Microsoft 的驾车路线图](/img/uw-map.svg)
 
 1. 東吳大學 Big Data Management 本科，本科期間有騰訊 Data Engineer 實習，2026年 PMP 在讀期間上岸 aws swe intern（EC2 Nitro）。
 

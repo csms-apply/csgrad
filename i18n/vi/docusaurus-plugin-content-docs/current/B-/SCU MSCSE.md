@@ -14,8 +14,6 @@ Bản thân khuôn viên trường khá đẹp: tòa nhà đẹp, thư viện nh
 
 Chương trình cho phép gia hạn: nếu năm đầu chưa tìm được thực tập, bạn có thể xin kéo dài thời gian học. Sinh viên chọn hướng Master Thesis thậm chí có thể, sau khi học xong các môn, mỗi kỳ chỉ đăng ký 1 tín chỉ thesis để giữ tư cách sinh viên trong khi đi thực tập toàn thời gian. Đây là một "lối tắt" khá hay.
 
-![Lộ trình lái xe từ Santa Clara University đến Meta, Google, NVIDIA và Apple](/img/scu-map.svg)
-
 ## Mức độ thân thiện với người chuyển ngành
 Nói thật là không mấy thân thiện với người chuyển ngành. Bạn phải học thêm 3 môn tiên quyết (Assembly, Logic Design, Data Structures) không được tính vào 46 tín chỉ tốt nghiệp, vừa tốn tiền vừa tốn thời gian, lại có nguy cơ trượt môn thật. Đã có sinh viên chuyển ngành học Assembly rất chăm mà vẫn bị dưới C. Nếu ba môn này không được miễn (waive), nên đi học bù ở community college, đừng học ở trường vì chất lượng giảng dạy của giảng viên ở trường đáng lo ngại.
 
@@ -35,6 +33,10 @@ Mỗi khóa có khoảng 200-300 sinh viên, khoảng một nửa người Trung
 
 ## Kết quả việc làm
 Nói thẳng là tìm việc hoàn toàn dựa vào bản thân. Thương hiệu của trường gần như không có tác dụng gì cho việc tìm việc, đừng để câu đùa "trường mơ ước ở Thung lũng Silicon" đánh lừa. Các công ty ở Career Fair phần lớn chỉ tuyển người có thẻ xanh hoặc quốc tịch Mỹ. Handshake thì không thể so với NUworks của NEU. Không khí tìm việc giữa các bạn cùng khóa cũng khá thụ động, kém xa tinh thần cùng nhau "cày" của NEU.
+
+Vị trí thuận tiện cho công việc: nếu không tắc đường, lái xe đến Meta, Google, NVIDIA và Apple mất khoảng 10–30 phút.
+
+![Lộ trình lái xe từ Santa Clara University đến Meta, Google, NVIDIA và Apple](/img/scu-map.svg)
 
 Trong khóa 22Fall, số sinh viên quốc tế Trung Quốc không có thân phận (status) tìm được thực tập chưa đến 10 người (trên tổng số hơn 100 sinh viên Trung Quốc). Thị trường xấu là một phần nguyên nhân, nhưng rõ ràng SCU không mang lại lợi thế đặc biệt nào cho việc tìm việc. Những người tìm được thực tập đều bắt đầu nộp đơn rất sớm và lên kế hoạch kỹ, họ có việc qua Amazon hoặc GHC, chẳng liên quan gì đến trường.
 

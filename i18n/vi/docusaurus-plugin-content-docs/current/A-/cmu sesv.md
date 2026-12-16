@@ -19,8 +19,6 @@ Thành thật mà nói, một số môn ở đây khá tầm thường, và đ�
 3. Người có thể tự học độc lập, hoặc chỉ coi đây là bàn đạp
 Vì mức độ tự do chọn môn bị hạn chế, nhiều sinh viên tự học bổ sung bằng khóa học online hoặc tài liệu từ cơ sở chính ở Pittsburgh. Nếu bạn thật sự muốn học hệ thống/thuật toán/machine learning, thường bạn sẽ phải tự học. Nếu bạn coi SE-SV là bàn đạp một năm — nhắm đến thực tập, việc toàn thời gian, ở lại Bay Area — thì như vậy là ổn.
 
-![Lộ trình lái xe từ CMU Silicon Valley đến Meta, Google, NVIDIA và Apple](/img/cmu-sv-map.svg)
-
 
 ## Ngưỡng trúng tuyển
 Có nhiều người tốt nghiệp đại học ở Mỹ và sinh viên GPA cao từ các trường 985/211; độ khó thấp hơn ECE và MSIN.
@@ -30,6 +28,11 @@ GPA 3.7+ cùng điểm ngoại ngữ đạt yêu cầu là đủ. Sinh viên có
 Những năm trước kết quả việc làm khá tốt, nhưng với tình hình kinh tế suy thoái hiện nay thì đã yếu đi. Giờ sinh viên phụ thuộc nhiều hơn vào TikTok và Amazon. Chi tiết xem biểu đồ bên dưới.
 
 [![Bảng kết quả việc làm đầu tiên sau tốt nghiệp của CMU SESV, bấm để xem ảnh kích thước đầy đủ](/img/en/sesvcarrer.png)](/img/en/sesvcarrer.png)
+
+Vị trí thuận tiện cho công việc: nếu không tắc đường, lái xe đến Meta, Google, NVIDIA và Apple mất khoảng 10–15 phút.
+
+![Lộ trình lái xe từ CMU Silicon Valley đến Meta, Google, NVIDIA và Apple](/img/cmu-sv-map.svg)
+
 Một số data point nổi bật:
 1. Cử nhân Software Engineering tại SJTU, thực tập ở Alibaba, đậu thực tập ở DoorDash, sau đó vào Google theo diện new grad
 2. Cử nhân CS tại NCHU, thực tập 6 tháng ở Intel, vào WeRide rồi chuyển thành toàn thời gian

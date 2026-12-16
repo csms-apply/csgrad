@@ -23,13 +23,15 @@ Open CSではB-と評価されていますが、就職のしやすさではA+と
 
 UWにはco-op制度もあります。CPTの期間が1年を超えない限り、夏以外の学期でもフルタイムのインターンができます。co-opを3学期行い、最後の夏学期に修了することも可能です。co-opは中国でも行うことができ、中国国内でのco-opインターンにはCPTが不要です。2024年には、ある先輩が中国で2学期連続（6月〜12月）のco-opインターンを行い、問題なく米国に戻ってきました。
 
-![UW から Amazon、Google、Meta、Microsoft までの車のルート](/img/uw-map.svg)
-
 ## 役立つ資料
 https://ruit.me/blog/pmp
 
 ## 就職実績とデータポイント
 25 Summer：Amazonが大量にオファーを出し、Amazonのインターンオファーは数十件にのぼりました。
+
+職場へのアクセスは便利で、渋滞がなければ Amazon、Google、Meta、Microsoft まで車で約10〜20分です。
+
+![UW から Amazon、Google、Meta、Microsoft までの車のルート](/img/uw-map.svg)
 
 1. Soochow University Big Data Management学士、学部時代にTencentでData Engineerインターン、2026年にPMP在学中にAWS SWEインターン（EC2 Nitro）。
 

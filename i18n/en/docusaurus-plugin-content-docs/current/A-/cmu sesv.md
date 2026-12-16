@@ -19,8 +19,6 @@ Honestly, some courses here are quite mediocre, and the faculty is limited in si
 3. People who can self-study independently, or who just see it as a stepping stone
 Because course selection freedom is limited, many students supplement their learning with online courses or materials from the Pittsburgh main campus. If you truly want to learn systems/algorithms/machine learning, you often have to self-study. If you treat SE-SV as a one-year stepping stone — aiming for internship, full-time, staying in the Bay Area — this works.
 
-![Driving routes from CMU Silicon Valley to Meta, Google, NVIDIA and Apple](/img/cmu-sv-map.svg)
-
 
 ## Admission Threshold
 Plenty of US undergrads and high-GPA students from 985/211 universities; difficulty is lower than ECE and MSIN.
@@ -30,6 +28,11 @@ GPA 3.7+ with passing language scores should suffice. Students with multiple int
 Job outcomes were solid in previous years, but with the current economic downturn they have weakened. Nowadays students rely more on TikTok and Amazon to pick people up. See the chart below for details.
 
 [![CMU SESV first-destination outcomes dashboard; open full size](/img/en/sesvcarrer.png)](/img/en/sesvcarrer.png)
+
+The location is convenient for work: Meta, Google, NVIDIA and Apple are about 10–15 minutes away by car without traffic.
+
+![Driving routes from CMU Silicon Valley to Meta, Google, NVIDIA and Apple](/img/cmu-sv-map.svg)
+
 Some strong data points:
 1. SJTU Software Engineering undergrad, Alibaba internship, landed DoorDash internship, then landed Google for new grad
 2. NCHU CS undergrad, 6-month Intel internship, landed WeRide and converted to full-time

@@ -23,13 +23,15 @@ Autumn 2027 起新入学申请的学生毕业学位将是Master of Science in El
 
 UW 还有 co-op 政策，只要 CPT 时间不超过一年，暑假之外的学期也可以进行全职实习。 可以做3段COOP，然后最后一个夏季学期毕业。COOP也可以回国实习，COOP回国实习不需要CPT。 2024年有学长试过6-12月连续两个学期COOP在国内实习，顺利回美
 
-![UW 到 Amazon、Google、Meta、Microsoft 的驾车路线图](/img/uw-map.svg)
-
 ## 有用的文档
 https://ruit.me/blog/pmp
 
 ## 找工情况
 25 summer 亚麻批发厂，几十个亚麻intern offer
+
+工作位置比较方便，不堵车的话开车到 Amazon、Google、Meta、Microsoft 大概 10–20 分钟。
+
+![UW 到 Amazon、Google、Meta、Microsoft 的驾车路线图](/img/uw-map.svg)
 
 1. 东吴大学 Big Data Management 本科，本科期间有腾讯 Data Engineer 实习，2026年 PMP 在读期间上岸 aws swe intern（EC2 Nitro）。
 

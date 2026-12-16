@@ -14,8 +14,6 @@ Santa Clara University의 Master of Science in Computer Science and Engineering�
 
 프로그램은 기간 연장이 가능합니다. 1학년에 인턴십을 구하지 못하면 연장을 신청할 수 있습니다. Master Thesis 트랙을 선택한 학생은 수업을 마친 뒤 학기마다 thesis 1학점만 등록해도 학생 신분을 유지하면서 풀타임으로 인턴십을 할 수 있습니다. 꽤 좋은 우회로입니다.
 
-![Santa Clara University에서 Meta, Google, NVIDIA, Apple까지의 운전 경로](/img/scu-map.svg)
-
 ## 전공 전환 친화도
 솔직히 전공 전환자에게는 별로 친화적이지 않습니다. 졸업 학점 46에 포함되지 않는 선수 과목 3개(Assembly, Logic Design, Data Structures)를 추가로 들어야 해서 비용도 시간도 많이 들고, 낙제할 위험도 실제로 있습니다. 전공 전환 학생 중 Assembly를 열심히 공부하고도 C 미만을 받은 경우가 있습니다.
 
@@ -35,6 +33,10 @@ MSCSE의 상당수 과목은 업무량이 많고 성적 산정은 복불복 같�
 
 ## 취업 결과
 직설적으로 말하면 구직은 전적으로 본인 몫입니다. 학교 브랜드는 취업에 사실상 아무 의미가 없으니 "실리콘밸리 드림 스쿨"이라는 밈에 속지 마세요. Career Fair 참가 기업은 대부분 영주권자나 시민권자를 원합니다. Handshake는 NEU의 NUworks와 비교도 안 됩니다. 동료들의 구직 분위기도 꽤 수동적이어서 NEU의 집단적인 열정에는 한참 못 미칩니다.
+
+직장과의 접근성이 좋은 편으로, 막히지 않으면 Meta, Google, NVIDIA, Apple까지 차로 약 10~30분 걸립니다.
+
+![Santa Clara University에서 Meta, Google, NVIDIA, Apple까지의 운전 경로](/img/scu-map.svg)
 
 22Fall 기수에서는 신분이 없는 중국 유학생 중 인턴십을 구한 사람이 10명 미만이었습니다(중국인 학생 전체 100명 이상 중). 시장 상황 탓도 일부 있지만 SCU가 구직에 특별한 이점을 주지 않는 것은 분명합니다. 인턴십을 구한 사람들은 아주 일찍 지원하기 시작하고 꼼꼼히 계획한 사람들이었고, Amazon이나 GHC를 통해 취업했으며 학교와는 무관했습니다.
 

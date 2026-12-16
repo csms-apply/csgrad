@@ -23,13 +23,15 @@ Open CS에서는 B-로 평가되지만, 구직 친화도는 A+로 볼 수 있다
 
 UW에는 co-op 정책도 있습니다. CPT 기간이 1년을 넘지 않는 한 여름 이외의 학기에도 풀타임 인턴십을 할 수 있습니다. co-op을 3학기 하고 마지막 여름 학기에 졸업할 수 있습니다. co-op은 중국에서도 할 수 있으며, 중국 내 co-op 인턴십에는 CPT가 필요하지 않습니다. 2024년에 한 선배가 중국에서 연속 두 학기(6월-12월) co-op 인턴십을 하고도 문제없이 미국으로 돌아왔습니다.
 
-![UW에서 Amazon, Google, Meta, Microsoft까지의 운전 경로](/img/uw-map.svg)
-
 ## 유용한 자료
 https://ruit.me/blog/pmp
 
 ## 취업 결과와 데이터 포인트
 25 Summer: Amazon이 대량으로 오퍼를 냈습니다. Amazon 인턴 오퍼가 수십 건이었습니다.
+
+직장과의 접근성이 좋은 편으로, 막히지 않으면 Amazon, Google, Meta, Microsoft까지 차로 약 10~20분 걸립니다.
+
+![UW에서 Amazon, Google, Meta, Microsoft까지의 운전 경로](/img/uw-map.svg)
 
 1. Soochow University Big Data Management 학사, 학부 때 Tencent Data Engineer 인턴십, 2026년 PMP 재학 중 AWS SWE 인턴(EC2 Nitro).
 

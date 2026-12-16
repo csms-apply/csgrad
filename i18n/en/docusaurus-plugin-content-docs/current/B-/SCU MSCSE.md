@@ -14,8 +14,6 @@ The campus itself is quite nice: beautiful buildings, plenty of library study sp
 
 The program allows extensions — if you don't land an internship in your first year, you can apply to extend. Students who choose the Master Thesis track can even maintain student status by enrolling in just 1 thesis credit per term after finishing coursework, while interning full-time. That's a nice loophole.
 
-![Driving routes from Santa Clara University to Meta, Google, NVIDIA and Apple](/img/scu-map.svg)
-
 ## Career-Change Friendliness
 Honestly, not very friendly for career changers. You'll need to take 3 extra prerequisite courses (Assembly, Logic Design, Data Structures) that don't count toward your 46 graduation credits — costly, time-consuming, and there's real risk of failing. Some career-changing students studied hard for Assembly and still got below C.
 
@@ -35,6 +33,10 @@ Each cohort is about 200-300 students, roughly half Chinese and half Indian. The
 
 ## Job Outcomes
 To be blunt, job hunting is entirely on your own. The school's brand means essentially nothing for employment — don't be fooled by the "Silicon Valley dream school" meme. Career Fair companies mostly want green card holders or citizens. Handshake is nothing compared to NEU's NUworks. The peer job-hunting atmosphere is also quite passive, nowhere near NEU's collective hustle energy.
+
+The location is convenient for work: Meta, Google, NVIDIA and Apple are about 10–30 minutes away by car without traffic.
+
+![Driving routes from Santa Clara University to Meta, Google, NVIDIA and Apple](/img/scu-map.svg)
 
 In the 22Fall cohort, fewer than 10 Chinese international students without status found internships (out of 100+ total Chinese students). Market conditions were partly to blame, but SCU clearly doesn't provide any special job-hunting advantage. Those who did find internships had started applying very early and planned carefully — they landed through Amazon or GHC, nothing to do with the school.
 
