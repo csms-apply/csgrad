@@ -55,6 +55,8 @@ CT拿Cornell的文憑，所以大致可以看做Cornell。好像對於大科技�
 
 還在找Summer Intern的大家應該都在指著 2025 年 Amazon 大放水了，但是這和CT也沒啥關係了lol。總之學校基本提供不了什麼找工的幫助，Cornell的Title在招工市場上可能不如一些理工強校。
 
+地理位置很優越，具體看圖。
+
 ![从 Cornell Tech 坐地铁到纽约科技和金融公司的时间图](/img/cornelltech-map.svg)
 
 1. scu轉學美本，有四個月小廠實習，上岸meta ng

@@ -29,7 +29,7 @@ Average
 
 Overall performance is fairly average. The school does provide some career resources — for example, DSI sends DS students a weekly "DSI Opportunities" email summarizing full-time and internship positions. During the semester, there are also company Resume Drops emails where student resumes get pushed directly to HR/Hiring Managers. DSI also hosts its own career fair, with companies that have close ties to DSI. However, job hunting ultimately depends on individual ability. Classmates' career directions are diverse — some join large companies, while others go to smaller ones.
 
-The location is fairly convenient: these New York offices are about 40 minutes away by subway.
+The location is excellent: these New York offices are about 40 minutes away by subway (see the map).
 
 ![Subway travel times from Columbia to tech and finance offices in New York](/img/columbia-map.svg)
 

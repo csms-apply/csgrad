@@ -29,7 +29,7 @@ https://ruit.me/blog/pmp
 ## 找工情況 {#找工情况}
 25 summer 亞麻批發廠，幾十個亞麻intern offer
 
-工作位置比較方便，不堵車的話開車到 Amazon、Google、Meta、Microsoft 大概 10–20 分鐘。
+地理位置很優越，不堵車的話開車到 Amazon、Google、Meta、Microsoft 大概 10–20 分鐘，具體看圖。
 
 ![UW 到 Amazon、Google、Meta、Microsoft 的驾车路线图](/img/uw-map.svg)
 

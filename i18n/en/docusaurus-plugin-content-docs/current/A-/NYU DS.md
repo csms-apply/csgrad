@@ -37,7 +37,7 @@ Average TOEFL (where required): 111
 ## Job Outcomes & Data Points
 Primarily DS positions. The landing rate is quite good compared to peer DS programs at the same tier.
 
-The location is very convenient: these New York offices are about 20 minutes away by subway.
+The location is excellent: these New York offices are about 20 minutes away by subway (see the map).
 
 ![Subway travel times from NYU to tech and finance offices in New York](/img/nyu-map.svg)
 

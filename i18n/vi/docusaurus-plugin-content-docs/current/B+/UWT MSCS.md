@@ -41,6 +41,8 @@ Yêu cầu môn tiên quyết như sau:
 
 ## So sánh UWT và UWB
 
+Vị trí của UW Bothell rất đắc địa, chi tiết xem bản đồ.
+
 ![Lộ trình lái xe từ UW Bothell đến Amazon, Google, Meta và Microsoft](/img/uwb-map.svg)
 
 | Tiêu chí | UW Bothell MSCSSE | UW Tacoma MSCSS | So sánh |

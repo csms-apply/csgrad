@@ -34,7 +34,7 @@ Cada generación tiene unos 200 a 300 estudiantes, aproximadamente mitad chinos 
 ## Resultados laborales
 Sin rodeos: la búsqueda de empleo depende totalmente de ti. La marca de la universidad prácticamente no significa nada para conseguir empleo; no te dejes engañar por el meme de la "universidad soñada de Silicon Valley". Las empresas de la Career Fair quieren sobre todo personas con green card o ciudadanía. Handshake no es nada comparado con NUworks de NEU. El ambiente de búsqueda de empleo entre compañeros también es bastante pasivo, muy lejos de la energía colectiva de NEU.
 
-La ubicación es cómoda para trabajar: sin tráfico, Meta, Google, NVIDIA y Apple quedan a unos 10–30 minutos en auto.
+La ubicación es excelente: sin tráfico, Meta, Google, NVIDIA y Apple quedan a unos 10–30 minutos en auto (ver el mapa).
 
 ![Rutas en auto desde Santa Clara University hasta Meta, Google, NVIDIA y Apple](/img/scu-map.svg)
 

@@ -29,7 +29,7 @@ Starting from Fall 2025, popularity has decreased and the admission threshold ha
 
 The core value is still job hunting / Co-op. Silicon Valley's biggest selling point is this: being in the heart of tech, internship opportunities are theoretically abundant, and NEU's Co-op system is genuinely strong -- many companies specifically recruit Northeastern students through the system. Amazon even has an Align-specific prep program (helps you practice OA, but it's not a guaranteed pass). However, reality is harsh, especially after the 2023-2025 downturn: advisor help is limited, and often comes down to "focus on your coursework first." The employment rate is roughly 1/3 to 1/2 of students finding internships/full-time positions relatively early, and getting return offers from big companies is difficult. Ultimately, it still comes down to your own ability -- LeetCode grinding + projects + resume. Strongly recommend grinding hard before enrollment or during your first year (200-400 problems minimum as a starting point), so you can go straight for internships in the third semester. Many people regret not starting earlier, ending up pulling all-nighters in the library after work during their co-op.
 
-The location is convenient for work: Meta, Google, NVIDIA and Apple are about 10–30 minutes away by car without traffic.
+The location is excellent: Meta, Google, NVIDIA and Apple are about 10–30 minutes away by car without traffic (see the map).
 
 ![Driving routes from Northeastern Silicon Valley to Meta, Google, NVIDIA and Apple](/img/neu-sv-map.svg)
 

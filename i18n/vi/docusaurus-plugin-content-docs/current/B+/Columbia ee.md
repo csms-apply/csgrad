@@ -48,7 +48,7 @@ Ngưỡng trúng tuyển khá dễ chịu: có hồ sơ sinh viên trường 985
 ## Kết quả việc làm
 Có người được thực tập ở Meta và Amazon. Qua vòng lọc CV thì dễ, phần còn lại hoàn toàn tùy vào bản thân. Bloomberg cũng tuyển từ Columbia: trong hệ thống nội bộ của Bloomberg, Columbia được xếp là trường có ROI cao nên họ đến tận nơi tuyển dụng và phỏng vấn (năm 2022 tuyển cả một đợt lớn).
 
-Vị trí khá thuận tiện: đi tàu điện ngầm đến các văn phòng này ở New York mất khoảng 40 phút.
+Vị trí rất đắc địa: đi tàu điện ngầm đến các văn phòng này ở New York mất khoảng 40 phút (xem bản đồ).
 
 ![Bản đồ thời gian đi tàu điện ngầm từ Columbia đến các công ty công nghệ và tài chính ở New York](/img/columbia-map.svg)
 

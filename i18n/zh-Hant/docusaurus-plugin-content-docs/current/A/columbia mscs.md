@@ -17,7 +17,7 @@ description: "Columbia MSCS 在讀體驗：Software Systems 與 ML 方向怎麼�
 
 不過哥大cs找工氛圍確實不濃厚，career fair只有bbg，本科生的career fair不讓研究生參加，沒有人文關懷。
 
-地理位置還是比較方便的，坐地鐵到紐約這些公司大概 40 分鐘。
+地理位置很優越，坐地鐵到紐約這些公司大概 40 分鐘，具體看圖。
 
 ![从 Columbia 坐地铁到纽约科技和金融公司的时间图](/img/columbia-map.svg)
 

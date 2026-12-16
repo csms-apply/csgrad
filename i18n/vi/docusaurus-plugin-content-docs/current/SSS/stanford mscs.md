@@ -10,6 +10,8 @@ description: "Trải nghiệm chọn môn, cơ hội TA/RA và đời sống tro
 ## Tổng quan chương trình
 Đỉnh của đỉnh, chương trình duy nhất không có điểm trừ. Vị trí không đâu sánh bằng (nắng và biển California), tên trường danh giá, thứ hạng CS hàng đầu, ngay sát Meta và Google (khoảng 15 phút lái xe), còn Nvidia cách khoảng 25 phút. Nếu thực tập hè ở Meta hay Nvidia, bạn thậm chí không cần tìm chỗ ở riêng (cứ ở lại ký túc xá đang ở). Kết quả việc làm cũng đáng kinh ngạc: gần như mọi bạn cùng khóa mình biết đều được phỏng vấn Nvidia. Nếu muốn chuyển sang PhD thì phải nộp hồ sơ lại. Chất lượng môn học rất tốt: CS229 Machine Learning, CS231N Deep Learning for Computer Vision, CS224N (NLP) đều là những môn nổi tiếng mà hầu như sinh viên CS nào cũng từng học. Bạn còn có thể học các môn giải trí như cưỡi ngựa, bắn cung hay tiếng Nhật, sống một cuộc sống cân bằng. Điều kiện ký túc xá không đâu bằng.
 
+Vị trí rất đắc địa, chi tiết xem bản đồ.
+
 ![Lộ trình lái xe từ Stanford đến trụ sở Meta, Google, NVIDIA và Apple](/img/stanford-map.svg)
 
 

@@ -17,7 +17,7 @@ Gente de mi entorno recibió ofertas de intern de Adobe, TikTok, Meta, Amazon, N
 
 Sin embargo, el ambiente de búsqueda de empleo en Columbia CS de verdad no es muy fuerte. A la feria de empleo solo va Bloomberg, las ferias de pregrado no admiten a estudiantes de posgrado y en general falta apoyo.
 
-La ubicación es bastante cómoda: estas oficinas de Nueva York quedan a unos 40 minutos en metro.
+La ubicación es excelente: estas oficinas de Nueva York quedan a unos 40 minutos en metro (ver el mapa).
 
 ![Mapa de tiempos en metro desde Columbia hasta empresas tecnológicas y financieras de Nueva York](/img/columbia-map.svg)
 

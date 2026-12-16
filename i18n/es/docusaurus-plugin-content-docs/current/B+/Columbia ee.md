@@ -49,7 +49,7 @@ La exigencia de admisión es amigable: hay casos de estudiantes de universidades
 ## Resultados laborales
 Hay colocaciones como intern en Meta y Amazon. Pasar el filtro de currículum es fácil; el resto depende por completo de cada quien. Bloomberg también recluta en Columbia: en el sistema interno de Bloomberg, Columbia figura como una escuela de alto ROI, así que vienen expresamente a reclutar y entrevistar (en 2022 contrataron a un grupo grande).
 
-La ubicación es bastante cómoda: estas oficinas de Nueva York quedan a unos 40 minutos en metro.
+La ubicación es excelente: estas oficinas de Nueva York quedan a unos 40 minutos en metro (ver el mapa).
 
 ![Mapa de tiempos en metro desde Columbia hasta empresas tecnológicas y financieras de Nueva York](/img/columbia-map.svg)
 

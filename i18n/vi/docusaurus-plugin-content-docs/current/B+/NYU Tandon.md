@@ -20,7 +20,7 @@ Nhiều sinh viên Fudan với GPA 3.3 vào NYU Tandon.
 ## Kết quả tìm việc & DataPoints
 Không tốt, khá bình thường.
 
-Vị trí thuận tiện: đi tàu điện ngầm đến các văn phòng này ở New York mất khoảng 20–35 phút.
+Vị trí rất đắc địa: đi tàu điện ngầm đến các văn phòng này ở New York mất khoảng 20–35 phút (xem bản đồ).
 
 ![Bản đồ thời gian đi tàu điện ngầm từ NYU Tandon đến các công ty công nghệ và tài chính ở New York](/img/tandon-map.svg)
 

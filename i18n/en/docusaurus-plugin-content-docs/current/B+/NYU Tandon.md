@@ -20,7 +20,7 @@ Many Fudan students with 3.3 GPA end up at NYU Tandon.
 ## Job Outcomes & Data Points
 Not great, pretty average.
 
-The location is convenient: these New York offices are about 20–35 minutes away by subway.
+The location is excellent: these New York offices are about 20–35 minutes away by subway (see the map).
 
 ![Subway travel times from NYU Tandon to tech and finance offices in New York](/img/tandon-map.svg)
 

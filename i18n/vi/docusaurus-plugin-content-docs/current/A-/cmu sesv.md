@@ -29,7 +29,7 @@ Những năm trước kết quả việc làm khá tốt, nhưng với tình hì
 
 [![Bảng kết quả việc làm đầu tiên sau tốt nghiệp của CMU SESV, bấm để xem ảnh kích thước đầy đủ](/img/en/sesvcarrer.png)](/img/en/sesvcarrer.png)
 
-Vị trí thuận tiện cho công việc: nếu không tắc đường, lái xe đến Meta, Google, NVIDIA và Apple mất khoảng 10–15 phút.
+Vị trí rất đắc địa: nếu không tắc đường, lái xe đến Meta, Google, NVIDIA và Apple mất khoảng 10–15 phút (xem bản đồ).
 
 ![Lộ trình lái xe từ CMU Silicon Valley đến Meta, Google, NVIDIA và Apple](/img/cmu-sv-map.svg)
 

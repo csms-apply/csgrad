@@ -29,7 +29,7 @@ Los resultados laborales eran sólidos en años anteriores, pero con la desacele
 
 [![Panel de primeros destinos laborales de CMU SESV; abrir a tamaño completo](/img/en/sesvcarrer.png)](/img/en/sesvcarrer.png)
 
-La ubicación es cómoda para trabajar: sin tráfico, Meta, Google, NVIDIA y Apple quedan a unos 10–15 minutos en auto.
+La ubicación es excelente: sin tráfico, Meta, Google, NVIDIA y Apple quedan a unos 10–15 minutos en auto (ver el mapa).
 
 ![Rutas en auto desde CMU Silicon Valley hasta Meta, Google, NVIDIA y Apple](/img/cmu-sv-map.svg)
 

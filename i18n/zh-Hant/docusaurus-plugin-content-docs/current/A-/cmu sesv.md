@@ -26,7 +26,7 @@ gpa 3.7+ 過線語言即可，有多段大廠實習可以低gpa 逆襲，有同�
 
 ![](/img/sesvcarrer.png)
 
-工作位置比較方便，不堵車的話開車到 Meta、Google、NVIDIA、Apple 大概 10–15 分鐘。
+地理位置很優越，不堵車的話開車到 Meta、Google、NVIDIA、Apple 大概 10–15 分鐘，具體看圖。
 
 ![CMU Silicon Valley 到 Meta、Google、NVIDIA、Apple 的驾车路线图](/img/cmu-sv-map.svg)
 

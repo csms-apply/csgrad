@@ -49,7 +49,7 @@ The admission threshold is friendly -- there are data points of 985 university s
 ## Job Outcomes
 Has Meta intern and Amazon intern placements. Getting past the resume screen is easy; the rest is entirely up to the individual. Bloomberg also recruits from Columbia -- Columbia is rated as a high-ROI school in Bloomberg's internal system, so they specifically come to recruit and interview (recruited a large batch in 2022).
 
-The location is fairly convenient: these New York offices are about 40 minutes away by subway.
+The location is excellent: these New York offices are about 40 minutes away by subway (see the map).
 
 ![Subway travel times from Columbia to tech and finance offices in New York](/img/columbia-map.svg)
 

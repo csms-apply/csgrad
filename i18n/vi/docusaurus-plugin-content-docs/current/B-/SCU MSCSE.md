@@ -34,7 +34,7 @@ Mỗi khóa có khoảng 200-300 sinh viên, khoảng một nửa người Trung
 ## Kết quả việc làm
 Nói thẳng là tìm việc hoàn toàn dựa vào bản thân. Thương hiệu của trường gần như không có tác dụng gì cho việc tìm việc, đừng để câu đùa "trường mơ ước ở Thung lũng Silicon" đánh lừa. Các công ty ở Career Fair phần lớn chỉ tuyển người có thẻ xanh hoặc quốc tịch Mỹ. Handshake thì không thể so với NUworks của NEU. Không khí tìm việc giữa các bạn cùng khóa cũng khá thụ động, kém xa tinh thần cùng nhau "cày" của NEU.
 
-Vị trí thuận tiện cho công việc: nếu không tắc đường, lái xe đến Meta, Google, NVIDIA và Apple mất khoảng 10–30 phút.
+Vị trí rất đắc địa: nếu không tắc đường, lái xe đến Meta, Google, NVIDIA và Apple mất khoảng 10–30 phút (xem bản đồ).
 
 ![Lộ trình lái xe từ Santa Clara University đến Meta, Google, NVIDIA và Apple](/img/scu-map.svg)
 
