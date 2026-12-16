@@ -13,6 +13,8 @@ Với sinh viên đại học không học CS và chỉ muốn dùng chương tr
 
 Nếu bạn không học CS ở đại học và muốn dùng chương trình này để chuyển sang CS, hãy xem CS, CE hoặc thậm chí EE.
 
+![Bản đồ thời gian đi tàu điện ngầm từ Columbia đến các công ty công nghệ và tài chính ở New York](/img/columbia-map.svg)
+
 ## Xu hướng tuyển sinh và dữ liệu tiêu biểu
 Nhận khá nhiều người, nhưng phần đông đến từ các trường danh tiếng. Thường khoảng 200 người mỗi khóa.
 

@@ -10,6 +10,8 @@ Here to give you a reality check -- this program is actually much worse than wha
 
 Truly the center of the universe. Although the school is on an island and getting off isn't the most convenient, the subway near campus can take you to any major NYC attraction or entertainment venue within 30 minutes. It may have the most expensive total cost of any CS-related program in the US -- without scholarships, the two-year total cost is estimated at $220K+. The school is small, so research competition is much less than at large public universities, though the PhD situation is unclear. Most students live in the dorms, so campus life is decent -- easy to get together for board games or Mafia. Job hunting outcomes are mediocre and it's basically not a target school for any major tech company. Students are generally normal people with interesting backgrounds.
 
+![Subway travel times from Cornell Tech to tech and finance offices in New York](/img/cornelltech-map.svg)
+
 Reasons for the B+ rating:
 1. Expensive ($220K+). Even with scholarships, they won't cover much. The only known case of a 50% scholarship was a US green card holder -- Chinese nationals basically can't get that level of aid.
 2. Job hunting outcomes are not ideal. Multiple students who enrolled in 24 Fall reported that the job market was very tough.

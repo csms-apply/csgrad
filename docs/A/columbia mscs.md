@@ -10,6 +10,8 @@ description: "Columbia MSCS 在读体验：Software Systems 与 ML 方向怎么�
 
 本文将分为1. 找工评价 2. track 3. 课程评价 4.录取信息 5.费用  相对客观的描述columbia mscs项目
 
+![从 Columbia 坐地铁到纽约科技和金融公司的时间图](/img/columbia-map.svg)
+
 ## 找工评价
 认真找的每天都投基本都找到了，主要是大厂offer比较多（因为只有大厂sponsor国际生）。
 

@@ -13,6 +13,8 @@ For students whose undergrad was not in CS and who simply want to use this progr
 
 If your undergrad is not in CS and you want to use this program to transition into CS, please look at CS, CE, or even EE instead.
 
+![Subway travel times from Columbia to tech and finance offices in New York](/img/columbia-map.svg)
+
 ## Admission Preferences & Representative Data Points
 Admits a fairly large class, but many come from prestigious schools. Typically around 200 students per cohort.
 

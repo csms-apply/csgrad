@@ -12,6 +12,8 @@ Cần phân biệt rõ với MSCS của NYU COURANT -- MSCS của COURANT thiên
 
 Học kỳ cuối có co-op, khá tốt.
 
+![Bản đồ thời gian đi tàu điện ngầm từ NYU Tandon đến các công ty công nghệ và tài chính ở New York](/img/tandon-map.svg)
+
 ## Ngưỡng trúng tuyển & DataPoints
 Giám đốc phụ trách tuyển ứng viên Trung Quốc là người Trung Quốc và rất coi trọng xếp hạng đại học Trung Quốc (985/211), nên ưu tiên nhận sinh viên từ các trường top của Trung Quốc.
 

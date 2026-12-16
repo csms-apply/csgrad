@@ -10,6 +10,8 @@ This is a post defending Columbia MSCS's reputation. Previously, many people rea
 
 This article covers: 1. Job Hunting Assessment 2. Tracks 3. Course Reviews 4. Admission Info 5. Costs -- providing a relatively objective description of the Columbia MSCS program.
 
+![Subway travel times from Columbia to tech and finance offices in New York](/img/columbia-map.svg)
+
 ## Job Hunting Assessment
 Those who took job hunting seriously and applied daily basically all found jobs. Most offers were from big companies (since only large companies sponsor international students).
 

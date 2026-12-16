@@ -11,6 +11,8 @@ description: "Yêu cầu tín chỉ EE của Columbia MSEE kết hợp với mô
 
 Tự nấu ở nhà + ăn ngoài (70% / 30%), tổng chi phí cho một năm rưỡi khoảng 800 nghìn RMB (không phải lối sống đặc biệt tiết kiệm). Những lời trên Xiaohongshu rằng ở New York tiêu 1 triệu RMB mỗi năm là hoàn toàn vô căn cứ, rõ ràng không dựa trên tìm hiểu thực tế nào. Người tiêu được 1 triệu RMB mỗi năm ở New York thì ở UCSD cũng tiêu được chừng ấy. New York là nơi tuyệt vời với rất nhiều lựa chọn văn hóa và giải trí.
 
+![Bản đồ thời gian đi tàu điện ngầm từ Columbia đến các công ty công nghệ và tài chính ở New York](/img/columbia-map.svg)
+
 ## Chọn môn học
 Bạn có thể học nhiều môn CS, phù hợp để chuyển ngành sang CS.
 

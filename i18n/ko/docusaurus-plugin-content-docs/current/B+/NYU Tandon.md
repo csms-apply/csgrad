@@ -12,6 +12,8 @@ NYU COURANT의 MSCS와 구별하는 것이 중요합니다 -- COURANT의 MSCS는
 
 마지막 학기에 co-op이 있어서 좋습니다.
 
+![NYU Tandon에서 뉴욕 테크·금융 기업까지의 지하철 소요 시간 지도](/img/tandon-map.svg)
+
 ## 합격 기준 & DataPoints
 중국 지원자 선발을 담당하는 디렉터가 중국인이며 중국 대학 랭킹(985/211)을 매우 중시해서, 중국 top 대학 출신 학생을 선호해 합격시킵니다.
 

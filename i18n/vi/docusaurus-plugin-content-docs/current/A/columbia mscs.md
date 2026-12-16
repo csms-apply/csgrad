@@ -10,6 +10,8 @@ description: "Trải nghiệm học Columbia MSCS: chọn hướng Software Syst
 
 Bài viết gồm: 1. Đánh giá tìm việc 2. Các track 3. Đánh giá môn học 4. Thông tin xét tuyển 5. Chi phí — nhằm mô tả chương trình Columbia MSCS một cách tương đối khách quan.
 
+![Bản đồ thời gian đi tàu điện ngầm từ Columbia đến các công ty công nghệ và tài chính ở New York](/img/columbia-map.svg)
+
 ## Đánh giá tìm việc
 Những ai nghiêm túc tìm việc và nộp đơn mỗi ngày thì gần như đều có việc. Phần lớn offer đến từ các công ty lớn (vì chỉ công ty lớn mới bảo lãnh visa cho sinh viên quốc tế).
 

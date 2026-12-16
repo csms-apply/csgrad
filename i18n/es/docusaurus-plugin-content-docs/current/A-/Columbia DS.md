@@ -13,6 +13,8 @@ Para quienes no estudiaron CS en el pregrado y solo quieren usar este programa p
 
 Si tu pregrado no es en CS y quieres usar este programa para pasarte a CS, mejor mira CS, CE o incluso EE.
 
+![Mapa de tiempos en metro desde Columbia hasta empresas tecnológicas y financieras de Nueva York](/img/columbia-map.svg)
+
 ## Preferencias de admisión y casos representativos
 Admite una generación bastante grande, pero muchos vienen de universidades de prestigio. Normalmente son unos 200 estudiantes por generación.
 
