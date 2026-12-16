@@ -6,13 +6,13 @@ description: "A reference list of CS and related master's programs discussed for
 ---
 # CS Programs With Co-op
 
+![When each CS master's program allows a full-time co-op](/img/coop-timeline.svg)
+
 Gatech MSCS
 
 Gatech MS CSE — a separate degree from MSCS, no need to transfer into the MSCS program; co-op is GT's institute-wide Graduate Co-op Program, which CSE students can also join
 
 Duke ECE MEng — starting from Fall 2024, the program announced it offers co-op
-
-JHU MSECS (not many people know about this one, but a friend emailed JHU and confirmed that co-op is available)
 
 UCSD ECE / CS75 (ECE can do co-op; CS75 has also offered co-op since 2025)
 
