@@ -14,6 +14,9 @@ msmite 前兩個學期在匹茲堡，之後去sv（2026-27 學年官網：Standa
 找工情況不錯，詳情參考官方報告（真實數據應該比那個好，因為ini有個傻逼的制度就是如果你上報了offer就不能改offer了，如果你收到了更好的offer也不能去，因此有的同學就等所有offer塵埃落定了再上報），Top Employers: NVIDIA, amazon, apple, tiktok
 
 ## 錄取dp {#录取dp}
+
+![CMU MSMITE 24 Fall 录取背景](/img/cmu-msmite-admits.png)
+
 申請msin如果沒中有概率轉到msmite，錄取bar 應該略低於msin
 1. 港中深cs本科，tiktok ios實習
 2. 北京郵電大學本科（應該是用的uci交換時候的簽證）, 有uci 半年交換，gpa 92+, 國獎，快手實習

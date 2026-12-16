@@ -14,6 +14,9 @@ En MSMITE pasas los dos primeros semestres en Pittsburgh y luego te mudas a Sili
 Los resultados laborales son sólidos; consulta el informe oficial para más detalles (las cifras reales deberían ser mejores que las reportadas, porque INI tiene una política molesta: una vez que reportas una oferta, no puedes cambiarla. Si después recibes una mejor, no puedes actualizarla. Por eso algunos estudiantes esperan a tener todas las ofertas definidas antes de reportar). Principales empleadores: NVIDIA, Amazon, Apple, TikTok.
 
 ## Casos de admisión
+
+![Perfil de admitidos de CMU MSMITE, otoño de 2024](/img/en/cmu-msmite-admits.png)
+
 Si postulas a MSIN y no entras, existe la posibilidad de que te redirijan a MSMITE. El umbral de admisión debería ser un poco más bajo que el de MSIN.
 1. Pregrado en CS en CUHK-Shenzhen, pasantía de iOS en TikTok
 2. Pregrado en Beijing University of Posts and Telecommunications (probablemente usó la visa del intercambio en UCI), seis meses de intercambio en UCI, GPA 92+, Beca Nacional, pasantía en Kuaishou

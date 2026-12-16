@@ -14,6 +14,9 @@ MSMITE spends the first two semesters in Pittsburgh and then moves to Silicon Va
 Job outcomes are solid -- see the official report for details (the real numbers should be better than reported, because INI has this annoying policy where once you report an offer you can't change it. If you receive a better offer later, you can't switch. So some students wait until all offers are finalized before reporting). Top Employers: NVIDIA, Amazon, Apple, TikTok.
 
 ## Admission Data Points
+
+![CMU MSMITE Fall 2024 admit profile](/img/en/cmu-msmite-admits.png)
+
 If you apply for MSIN and don't get in, there's a chance of being redirected to MSMITE. The admission threshold should be slightly lower than MSIN.
 1. CUHK-Shenzhen CS undergrad, TikTok iOS internship
 2. Beijing University of Posts and Telecommunications undergrad (likely used UCI exchange visa), six-month UCI exchange, GPA 92+, National Scholarship, Kuaishou internship

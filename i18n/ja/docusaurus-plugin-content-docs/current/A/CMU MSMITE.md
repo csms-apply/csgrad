@@ -14,6 +14,9 @@ MSMITE は最初の 2 学期を Pittsburgh で過ごし、その後 Silicon Vall
 就職実績は堅実です。詳しくは公式レポートをご覧ください（実際の数字はレポートより良いはずです。INI には、一度オファーを報告すると変更できないという厄介な方針があり、後でより良いオファーをもらっても切り替えられません。そのため、すべてのオファーが確定してから報告する学生もいます）。主な就職先（Top Employers）：NVIDIA、Amazon、Apple、TikTok。
 
 ## 合格データポイント
+
+![CMU MSMITE 2024 年秋入学の合格者プロフィール](/img/en/cmu-msmite-admits.png)
+
 MSIN に出願して不合格になった場合、MSMITE に回されることがあります。合格ラインは MSIN よりやや低いと思われます。
 1. CUHK-Shenzhen CS 学部、TikTok iOS インターン
 2. Beijing University of Posts and Telecommunications 学部（UCI の交換留学ビザを使ったと思われる）、UCI 交換留学 6 か月、GPA 92+、国家奨学金（National Scholarship）、Kuaishou インターン
