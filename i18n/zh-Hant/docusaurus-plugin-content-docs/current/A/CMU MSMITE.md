@@ -60,6 +60,9 @@ Distributed Systems，Advanced Cloud Computing (ACC), Cloud Computing(CC)，
 6. 10714：Deep Learning Systems：實現一個pytorch，課程很實用，如果上了這門課應該比較對口nvidia
 
 ## 選課安排 {#选课安排}
+
+![CMU MSMITE 选课时间表](/img/cmu-msmite-courses.svg)
+
 ### 開擺（找工純享版） {#开摆找工纯享版}
 25 Summer：實習，刷題，改簡歷，做 project，玩
 25 Fall：14776（經管），14740（Network），15513

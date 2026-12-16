@@ -22,6 +22,8 @@ SS and ES are for newcomers with less than 2 years of work experience, while Pro
 
 Most courses are liberal arts / non-technical courses. Not recommended for career changers to CS without SDE-related work experience. Recommended for students with 3+ years of full-time work experience. This program has almost no coding courses, limited course selection flexibility, and the required courses are not high quality. It feels more like MISM rather than SCS. During the application process, they will send you an email requiring you to solve two LeetCode problems.
 
+![CMU MSE course plan by semester](/img/cmu-mse-courses.svg)
+
 ## Admission Preferences & Representative Data Points
 The student body is roughly half Indian and half Chinese. Work/internship experience is valued highly — having internships at major companies like BBAT (Baidu, ByteDance, Alibaba, Tencent) can help you get in despite a weaker profile.
 

@@ -16,6 +16,8 @@ Not much different from INI next door. In fact, having "computer" in the program
 
 The courses are excellent, but life is truly exhausting. Writing labs and projects takes a huge amount of time during the semester, so LeetCode grinding may also be affected.
 
+![CMU ECE course plan by semester](/img/cmu-ece-courses.svg)
+
 ## Admission Threshold & Data Points
 CS/EE/ECE/DS/ME undergrads can all apply. GPA 3.7+.
 With some luck, there have been data points of 3.5 GPA admissions in previous years. 24 Fall saw significant enrollment cuts, with spots going almost entirely to current students.

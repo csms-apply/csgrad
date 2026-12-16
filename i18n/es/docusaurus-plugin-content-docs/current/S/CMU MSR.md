@@ -12,6 +12,8 @@ Puedes tratarlo como una solicitud de PhD. MSR es un programa de dos años orien
 
 Tampoco está garantizado el financiamiento completo. Depende sobre todo de cómo te vaya en la entrevista con el advisor y de qué tan bien conozcas el área de investigación, además de tu dominio de las herramientas relevantes. Puede que solo recibas cobertura parcial, e incluso es posible que no encuentres advisor.
 
+![Plan de cursos de CMU MSR por semestre](/img/cmu-msr-courses.svg)
+
 ## Casos de admisión
 1. Pregrado en ME en CMU, dos publicaciones
 2. Estudiante de India, GPA de pregrado 9.12/10, TOEFL 115, con experiencia a tiempo completo en Microsoft y AWS

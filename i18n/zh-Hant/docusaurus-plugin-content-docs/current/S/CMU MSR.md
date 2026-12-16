@@ -13,6 +13,8 @@ sidebar_label: "CMU MSR"
 
 全獎也是不準確的，主要看你和導師約的面試時候的面試表現和你對這個領域熟不熟悉，還有配套的工具鏈的熟悉程度，有可能只cover一些，甚至找不到導師都有可能
 
+![CMU MSR 选课时间表](/img/cmu-msr-courses.svg)
+
 ## 錄取dp {#录取dp}
 1. CMU ME本科，兩篇pub
 2. 印度同學本科gpa9.12/10, toefl 115, 有微軟和aws全職經歷

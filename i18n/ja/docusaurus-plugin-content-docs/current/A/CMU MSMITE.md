@@ -60,6 +60,9 @@ Distributed Systems、Advanced Cloud Computing (ACC)、Cloud Computing (CC)。
 6. 10714：Deep Learning Systems。PyTorch の実装を自分で作ります。とても実践的な授業です。この授業を取ると NVIDIA との相性が非常に良くなります。
 
 ## 履修計画
+
+![CMU MSMITE の学期別履修プラン](/img/cmu-msmite-courses.svg)
+
 ### のんびりモード（就職活動特化版）
 25 Summer：インターン、LeetCode 演習、履歴書の修正、プロジェクト、遊び
 25 Fall：14776（ビジネス/マネジメント）、14740（Network）、15513

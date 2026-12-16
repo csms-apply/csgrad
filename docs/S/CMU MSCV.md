@@ -11,6 +11,7 @@ sidebar_label: "CMU MSCV"
 ## 项目介绍
 SCS Robotics Institute下面1.5年的CV项目，强制暑期实习但也可以通过校内暑研来代替
 
+![CMU MSCV 选课时间表](/img/cmu-mscv-courses.svg)
 
 ## 录取偏好
 很看重是否match，喜欢有cv顶会与科研/cv实习或工作经验，没有cv bg需要三维很高。

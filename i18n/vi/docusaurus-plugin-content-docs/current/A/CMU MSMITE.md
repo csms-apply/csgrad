@@ -60,6 +60,9 @@ Distributed Systems, Advanced Cloud Computing (ACC), Cloud Computing (CC).
 6. 10714: Deep Learning Systems, tự xây một bản triển khai PyTorch. Môn rất thực dụng. Học môn này giúp bạn rất hợp với NVIDIA.
 
 ## Lập kế hoạch môn học
+
+![Kế hoạch chọn môn CMU MSMITE theo học kỳ](/img/cmu-msmite-courses.svg)
+
 ### Chế độ nhẹ nhàng (bản chỉ tập trung tìm việc)
 25 Summer: Thực tập, luyện LeetCode, sửa CV, làm dự án, đi chơi
 25 Fall: 14776 (Kinh doanh/Quản lý), 14740 (Network), 15513

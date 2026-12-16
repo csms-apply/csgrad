@@ -12,6 +12,8 @@ Can be treated like a PhD application. MSR is a research-oriented two-year progr
 
 Full funding is not guaranteed either. It mainly depends on your interview performance with the advisor and your familiarity with the research area, as well as your proficiency with the relevant toolchain. You might only get partial coverage, and it's even possible that you won't find an advisor at all.
 
+![CMU MSR course plan by semester](/img/cmu-msr-courses.svg)
+
 ## Admission Data Points
 1. CMU ME undergrad, two publications
 2. Indian student, undergrad GPA 9.12/10, TOEFL 115, had full-time experience at Microsoft and AWS

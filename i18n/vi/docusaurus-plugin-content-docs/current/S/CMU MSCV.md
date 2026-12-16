@@ -11,6 +11,7 @@ title: "Hướng dẫn ứng tuyển CMU MSCV: môn học và trải nghiệm ch
 ## Tổng quan chương trình
 Chương trình CV kéo dài 1,5 năm thuộc SCS Robotics Institute. Thực tập mùa hè là bắt buộc nhưng có thể thay bằng nghiên cứu mùa hè tại trường.
 
+![Kế hoạch chọn môn CMU MSCV theo học kỳ](/img/cmu-mscv-courses.svg)
 
 ## Xu hướng tuyển sinh
 Rất coi trọng độ phù hợp (match). Ưu tiên ứng viên có bài báo ở hội nghị CV hàng đầu, kinh nghiệm nghiên cứu CV hoặc kinh nghiệm thực tập/làm việc về CV. Ứng viên không có nền tảng CV thì cần hồ sơ (GPA, điểm thi, kinh nghiệm) rất cao.

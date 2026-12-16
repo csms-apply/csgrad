@@ -60,6 +60,9 @@ Taking these 3 courses no longer counts against the 24-unit electives quota, so 
 6. 10714: Deep Learning Systems -- build a PyTorch implementation. Very practical course. Taking this course makes you a strong fit for NVIDIA.
 
 ## Course Planning
+
+![CMU MSMITE course plan by semester](/img/cmu-msmite-courses.svg)
+
 ### Chill Mode (Pure Job Hunting Version)
 25 Summer: Internship, LeetCode grinding, resume editing, projects, fun
 25 Fall: 14776 (Business/Management), 14740 (Network), 15513

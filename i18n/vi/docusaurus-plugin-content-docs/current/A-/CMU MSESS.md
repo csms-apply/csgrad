@@ -22,6 +22,8 @@ SS và ES dành cho người mới có dưới 2 năm kinh nghiệm làm việc,
 
 Phần lớn các môn là môn xã hội / phi kỹ thuật. Không khuyến khích cho người chuyển ngành sang CS mà chưa có kinh nghiệm làm việc liên quan đến SDE. Phù hợp với sinh viên có từ 3 năm kinh nghiệm làm việc toàn thời gian trở lên. Chương trình gần như không có môn lập trình, ít linh hoạt trong việc chọn môn, và chất lượng các môn bắt buộc không cao. Cảm giác giống MISM hơn là SCS. Trong quá trình xét hồ sơ, trường sẽ gửi email yêu cầu bạn giải hai bài LeetCode.
 
+![Kế hoạch chọn môn CMU MSE theo học kỳ](/img/cmu-mse-courses.svg)
+
 ## Tiêu chí tuyển sinh và Data Points tiêu biểu
 Sinh viên đại khái một nửa là người Ấn Độ, một nửa là người Trung Quốc. Trường coi trọng kinh nghiệm thực tập — có kinh nghiệm thực tập ở các công ty lớn như BBAT (Baidu, ByteDance, Alibaba, Tencent) có thể giúp bạn trúng tuyển dù hồ sơ hơi yếu.
 

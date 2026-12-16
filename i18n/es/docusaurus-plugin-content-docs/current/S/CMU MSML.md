@@ -10,6 +10,7 @@ title: "Guía de admisión de CMU MSML: cursos y experiencia en el programa"
 ## Descripción del programa
 Un programa insignia de SCS. El plan de estudios es casi por completo de cursos de ML, con 9 cursos obligatorios de ML. Trabajar como RA puede cubrir hasta el 75% de la matrícula, aunque depende de si tu advisor está dispuesto a pagar y cuánto. Si pasas al PhD dentro del departamento, solo necesitas un curso adicional, lo cual es excelente. Muchos amigos cercanos han pasado al PhD. ML es un departamento muy unido, con eventos y seminarios frecuentes, así que todos se conocen bien.
 
+![Plan de cursos de CMU MSML por semestre](/img/cmu-msml-courses.svg)
 
 ## Nivel de admisión y casos reales
 

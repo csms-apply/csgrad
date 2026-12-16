@@ -22,6 +22,8 @@ SS y ES son para recién llegados con menos de 2 años de experiencia laboral, m
 
 La mayoría de los cursos son de humanidades / no técnicos. No se recomienda para quienes cambian de carrera a CS sin experiencia laboral relacionada con SDE. Se recomienda para estudiantes con 3+ años de experiencia laboral full-time. Este programa casi no tiene cursos de programación, la flexibilidad para elegir cursos es limitada y los cursos obligatorios no son de gran calidad. Se parece más a MISM que a SCS. Durante el proceso de aplicación te envían un correo pidiéndote resolver dos problemas de LeetCode.
 
+![Plan de cursos de CMU MSE por semestre](/img/cmu-mse-courses.svg)
+
 ## Preferencias de admisión y casos representativos
 El alumnado es aproximadamente mitad indio y mitad chino. Se valora mucho la experiencia laboral y de pasantías: tener pasantías en grandes empresas como BBAT (Baidu, ByteDance, Alibaba, Tencent) puede ayudarte a entrar aunque tu perfil sea más débil.
 
