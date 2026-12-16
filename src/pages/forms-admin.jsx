@@ -12,6 +12,8 @@ const typeLabel = (t) => (FIELD_TYPES.find((x) => x.type === t) || {}).label || 
 const cellText = (v) => (Array.isArray(v) ? v.join('、') : v == null ? '' : String(v));
 const errText = (err) => (err.status === 401 ? '令牌不正确' : err.message);
 
+const collecting = (f) => f.status === 'open' && !(f.closesAt && f.closesAt * 1000 <= Date.now());
+
 // Unix 秒 → datetime-local 输入框用的本地时间字符串
 function toLocalInput(sec) {
   if (!sec) return '';
@@ -277,6 +279,10 @@ function Editor({ token, initial, isNew, onDone, onCancel }) {
               <Toggle checked={form.status === 'open'} onChange={(v) => set({ status: v ? 'open' : 'closed' })}>收集回复</Toggle>
               <Toggle checked={!!form.requireLogin} onChange={(v) => set({ requireLogin: v })}>必须用 Google/GitHub 登录才能填写</Toggle>
             </div>
+            <label className={styles.lbl}>截止时间</label>
+            <input className={styles.input} type="datetime-local" value={toLocalInput(form.closesAt)}
+              onChange={(e) => set({ closesAt: e.target.value ? Math.floor(new Date(e.target.value).getTime() / 1000) : null })} />
+            <div className={styles.hint}>到点自动停止收集回复。留空则一直开放。</div>
             <label className={styles.lbl}>统计结果公开时间</label>
             <input className={styles.input} type="datetime-local" value={toLocalInput(form.resultsPublicAt)}
               onChange={(e) => set({ resultsPublicAt: e.target.value ? Math.floor(new Date(e.target.value).getTime() / 1000) : null })} />
@@ -297,6 +303,26 @@ function Editor({ token, initial, isNew, onDone, onCancel }) {
       </div>
     </>
   );
+}
+
+// ---------------- 统计 ----------------
+const share = (f, o) => `${o.count}（${f.answered ? Math.round((o.count / f.answered) * 100) : 0}%）`;
+
+// 每道选项题的总占比；有就读项目题时再按项目拆开。只有后台能看到。
+function Stats({ results, byProgram }) {
+  return results.fields.map((f, i) => (
+    <div key={f.id} className={`${styles.tableWrap} ${styles.stats}`}>
+      <table className={styles.table}>
+        <thead><tr><th>{f.label}</th><th>人数</th>{f.options.map((o) => <th key={o.label}>{o.label}</th>)}</tr></thead>
+        <tbody>
+          <tr><td><b>全部</b></td><td>{f.answered}</td>{f.options.map((o) => <td key={o.label}><b>{share(f, o)}</b></td>)}</tr>
+          {byProgram.map((g) => (
+            <tr key={g.program}><td>{g.program}</td><td>{g.fields[i].answered}</td>{g.fields[i].options.map((o) => <td key={o.label}>{share(g.fields[i], o)}</td>)}</tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  ));
 }
 
 // ---------------- 回复 ----------------
@@ -324,6 +350,7 @@ function Responses({ token, id, onBack }) {
       </div>
       {error && <div className={styles.error} role="alert">{error}</div>}
       {!data && !error && <p className={styles.muted}>加载中…</p>}
+      {data && data.results && data.responses.length > 0 && <Stats results={data.results} byProgram={data.byProgram} />}
       {data && (
         <div className={styles.tableWrap}>
           <table className={styles.table}>
@@ -428,8 +455,9 @@ export default function FormsAdminPage() {
               <div className={styles.rowMain}>
                 <div className={styles.rowTitle}>
                   {f.title}
-                  <span className={f.status === 'open' ? styles.badgeOn : styles.badgeOff}>{f.status === 'open' ? '收集中' : '已关闭'}</span>
+                  <span className={collecting(f) ? styles.badgeOn : styles.badgeOff}>{collecting(f) ? '收集中' : '已关闭'}</span>
                   {f.requireLogin && <span className={styles.badgeOff}>需登录</span>}
+                  {f.status === 'open' && f.closesAt && <span className={styles.badgeOff}>{f.closesAt * 1000 <= Date.now() ? '已截止' : `${new Date(f.closesAt * 1000).toLocaleString()} 截止`}</span>}
                   {f.resultsPublicAt && <span className={styles.badgeOff}>{f.resultsPublicAt * 1000 <= Date.now() ? '结果已公开' : `${new Date(f.resultsPublicAt * 1000).toLocaleString()} 公开结果`}</span>}
                 </div>
                 <div className={styles.rowMeta}>
@@ -438,7 +466,7 @@ export default function FormsAdminPage() {
               </div>
               <div className={styles.rowActions}>
                 <button type="button" className={styles.ghost}
-                  onClick={() => setView({ name: 'edit', isNew: false, form: { id: f.id, title: f.title, description: f.description || '', status: f.status, requireLogin: !!f.requireLogin, resultsPublicAt: f.resultsPublicAt || null, fields: f.fields || [] } })}>编辑</button>
+                  onClick={() => setView({ name: 'edit', isNew: false, form: { id: f.id, title: f.title, description: f.description || '', status: f.status, requireLogin: !!f.requireLogin, closesAt: f.closesAt || null, resultsPublicAt: f.resultsPublicAt || null, fields: f.fields || [] } })}>编辑</button>
                 <button type="button" className={styles.ghost} onClick={() => setView({ name: 'responses', id: f.id })}>查看回复</button>
                 <button type="button" className={styles.ghost} onClick={() => copy(f.id)}>{copied === f.id ? '已复制' : '复制链接'}</button>
                 <a className={styles.ghost} href={formLink(f.id)} target="_blank" rel="noopener noreferrer">打开</a>
