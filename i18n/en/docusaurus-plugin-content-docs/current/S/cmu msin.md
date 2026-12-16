@@ -10,7 +10,7 @@ description: "CMU MSIN student perspectives on systems courses and CSAPP prepara
 ## Program Overview
 Flagship career-oriented program under the INI school. You can piece together a course schedule nearly identical to CMU MSCS, making it essentially the ceiling for mainland China undergrads applying to US CS master's programs for job placement. The program is hardcore with in-depth course projects, and past cohorts have had excellent employment outcomes (see details below). 14-513 (CSAPP) is required for MSIN and is a prerequisite for many other courses; the program strongly recommends taking it in your first semester. If you finish CSAPP in the summer before you enroll, you can take advanced systems courses in your first semester. Basically every CS course a CS student could want (ML, Storage, ACC...) is available. If you plan to take the distributed systems/OS/storage trio, this program only has two more easy courses than MSCS (business and security), making it essentially a mini-MSCS.
 
-![CMU course plan by semester for infra/backend and MLE/research tracks](/img/cmu-courses.svg)
+![CMU course plan by semester for infra/backend, MLE/research and AI agent tracks](/img/cmu-courses.svg)
 
 **Study options and tuition**
 

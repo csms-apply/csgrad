@@ -37,6 +37,8 @@ SDE を目指す学生は Software and Networked Systems トラックを選べ�
 15619 Cloud Computing
 17637 Web Application Development
 
+![CMU の学期別履修プラン：Infra / Backend、MLE / Research、AI Agent](/img/cmu-courses.svg)
+
 ## 合格情報
 学費は比較的高めで約 $85K です。合格ラインは妥当で、GPA 3.8+ に speaking のスコアが 25 あれば可能性は非常に高いです。選考の過程で speaking のテストを受ける可能性が高いです。speaking のスコアが 25 未満なら必ずテストがあり、25 点でも受けることがあります。メールで面接日程の調整の連絡が来ます。
 

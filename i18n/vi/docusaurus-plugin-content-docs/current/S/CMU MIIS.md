@@ -10,6 +10,7 @@ title: "Hướng dẫn ứng tuyển CMU MIIS: môn học và trải nghiệm ch
 ## Tổng quan chương trình
 Chương trình do LTI mở, chủ yếu hướng tới việc làm, có thể tốt nghiệp sau một năm rưỡi hoặc hai năm. MIIS thuộc trường SCS nên được ưu tiên cao khi đăng ký môn, có thể chọn được nhiều môn CS hot như Distributed Systems, Operating System, v.v. Hai học kỳ đầu bắt buộc phải làm nghiên cứu. LTI có phòng tự học riêng, sinh viên MSAII, MIIS và MCDS đều dùng được. Không khí tìm việc ở MIIS rất tốt, cố vấn (advisor) phụ trách MIIS rất tận tâm.
 
+![Kế hoạch chọn môn CMU theo học kỳ: Infra / Backend, MLE / Research và AI Agent](/img/cmu-courses.svg)
 
 ## Ngưỡng trúng tuyển và hồ sơ tham khảo
 Ngưỡng rất cao, chỉ tiêu rất ít. Số liệu chính thức năm 2024: 350 hồ sơ, 58 người trúng tuyển (tỷ lệ khoảng 17%). Chương trình ưa chuộng ứng viên có nền tảng AI/NLP.

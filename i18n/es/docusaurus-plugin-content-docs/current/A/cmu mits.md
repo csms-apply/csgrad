@@ -37,6 +37,8 @@ En los semestres posteriores, básicamente puedes entrar a cualquier curso de SC
 15619 Cloud Computing
 17637 Web Application Development
 
+![Plan de cursos de CMU por semestre: Infra / Backend, MLE / Research y AI Agent](/img/cmu-courses.svg)
+
 ## Información de admisión
 La matrícula es relativamente cara, alrededor de $85K. El umbral de admisión es razonable: con GPA 3.8+ y 25 en speaking tienes muy buenas posibilidades. Es bastante probable que evalúen tu speaking durante la admisión. Si tu puntaje de speaking está por debajo de 25, te evaluarán con seguridad. Incluso con 25 podrían evaluarte: te mandan un correo para agendar una entrevista.
 

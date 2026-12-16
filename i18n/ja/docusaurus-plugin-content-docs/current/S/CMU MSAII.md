@@ -10,6 +10,7 @@ title: "CMU MSAII 出願ガイド：授業とプログラム体験談"
 ## プログラム概要
 SCS 傘下の看板 AI プログラムで、就職志向です。研究をしたいなら SCS の MSR や MSML を見てください。プログラムは非常に柔軟で異分野からの CS 転向にも好意的で、さまざまなバックグラウンドからの転向 DataPoints がたくさんあります。学科長はスペックの高い出願者を好みます -- GPA、GRE、TOEFL は高ければ高いほど良いです（TOEFL 105+、GRE 330+、最上位の GPA）。作業量の少ない楽な授業が多く、選択科目8枠をすべてハードな SCS のシステム系授業で埋めることもできます -- CC、ACC、OS、Storage いずれも可能です。Coding Bootcamp という LeetCode のトレーニング授業があり、SDE 職を探すのに非常に好都合です。
 
+![CMU の学期別履修プラン：Infra / Backend、MLE / Research、AI Agent](/img/cmu-courses.svg)
 
 ## 合格ライン & DataPoints
 TOEFL 105+、GRE 330+、最上位の GPA は事実上必須です。同じ学校の同級生からの peer pressure を感じるかもしれません。

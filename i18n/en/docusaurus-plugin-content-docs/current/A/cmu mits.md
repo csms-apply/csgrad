@@ -37,6 +37,8 @@ In later semesters, you can basically get into any SCS course you want. Course s
 15619 Cloud Computing
 17637 Web Application Development
 
+![CMU course plan by semester for infra/backend, MLE/research and AI agent tracks](/img/cmu-courses.svg)
+
 ## Admission Info
 Tuition is relatively expensive, around $85K. The admission threshold is reasonable -- GPA 3.8+ and speaking score of 25 gives you a very good chance. There's a good chance you'll be tested on speaking during admission. If your speaking score is below 25, you'll definitely be tested. Even with a 25, you might still be tested -- they'll send an email to schedule an interview.
 

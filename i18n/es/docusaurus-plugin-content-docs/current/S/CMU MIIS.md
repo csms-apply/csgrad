@@ -10,6 +10,7 @@ title: "Guía de admisión de CMU MIIS: cursos y experiencia en el programa"
 ## Descripción del programa
 Lo ofrece LTI y está orientado sobre todo al empleo. Puedes graduarte en 1.5 o 2 años. MIIS pertenece a la escuela SCS y tiene alta prioridad en la selección de cursos, lo que da acceso a varios cursos populares de CS como Distributed Systems, Operating System, etc. Los dos primeros semestres exigen investigación obligatoria. LTI tiene una sala de estudio propia que pueden usar los estudiantes de MSAII, MIIS y MCDS. En MIIS hay muy buen ambiente de búsqueda de empleo y el advisor a cargo del programa es muy responsable.
 
+![Plan de cursos de CMU por semestre: Infra / Backend, MLE / Research y AI Agent](/img/cmu-courses.svg)
 
 ## Nivel de admisión y casos reales
 El nivel de admisión es muy alto y hay muy pocos cupos. Datos oficiales de 2024: 58 admitidos de 350 solicitudes (cerca del 17%). Prefiere candidatos con formación en AI/NLP.
