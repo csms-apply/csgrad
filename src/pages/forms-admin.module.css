@@ -246,6 +246,7 @@ textarea.input { resize: vertical; display: block; }
 
 /* ---------- 回复表格 ---------- */
 .tableWrap { overflow-x: auto; background: var(--fa-card); border: 1px solid var(--fa-line); border-radius: 14px; }
+.stats { margin-bottom: 16px; }
 .table { width: 100%; border-collapse: collapse; font-size: 0.85rem; display: table; margin: 0; }
 .table th, .table td { padding: 9px 12px; border: none; border-bottom: 1px solid var(--fa-line); text-align: left; vertical-align: top; }
 .table th { background: var(--fa-chip); white-space: nowrap; }

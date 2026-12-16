@@ -3,6 +3,8 @@ import Layout from '@theme/Layout';
 import Head from '@docusaurus/Head';
 import SignInButtons from '@site/src/lib/auth/SignInButtons';
 import { startOAuth } from '@site/src/lib/auth/oauth';
+import { listPrograms } from '@site/src/lib/dp/api';
+import { searchPrograms } from '@site/src/lib/dp/program-search.mjs';
 import { getPublicForm, isVisible, submitResponse } from '@site/src/lib/forms/schema';
 import styles from './f.module.css';
 
@@ -16,6 +18,8 @@ const ERRORS = {
   unauthorized: '登录已过期，请重新登录后提交',
   not_found: '表单不存在',
 };
+
+const localTime = (sec) => new Date(sec * 1000).toLocaleString('zh-CN', { dateStyle: 'medium', timeStyle: 'short' });
 
 function Chips({ options, value, onChange, multi }) {
   const selected = multi ? value || [] : [value];
@@ -32,6 +36,31 @@ function Chips({ options, value, onChange, multi }) {
         </button>
       ))}
     </div>
+  );
+}
+
+const programName = (p) => `${p.school} ${p.program}`;
+
+// 边输入边提示站内项目（支持“哥大”这类中文和简称），点一下填入；站内没有的直接填写。
+function ProgramInput({ value, onChange }) {
+  const [programs, setPrograms] = useState([]);
+  useEffect(() => {
+    listPrograms().then((r) => setPrograms(r.rows || [])).catch(() => {}); // 拉不到列表时就是普通输入框
+  }, []);
+  const query = (value || '').trim();
+  const matches = query ? [...new Set(searchPrograms(programs, query).map(programName))].slice(0, 8) : [];
+  return (
+    <>
+      <input className={styles.input} type="text" maxLength={1000} placeholder="例如 CMU MSCS" autoComplete="off"
+        value={value || ''} onChange={(e) => onChange(e.target.value)} />
+      {matches.length > 0 && !matches.includes(query) && (
+        <div className={`${styles.chips} ${styles.suggestions}`} role="group" aria-label="匹配的项目">
+          {matches.map((name) => (
+            <button key={name} type="button" className={styles.chip} onClick={() => onChange(name)}>{name}</button>
+          ))}
+        </div>
+      )}
+    </>
   );
 }
 
@@ -56,6 +85,8 @@ function Question({ field, value, onChange, error }) {
         {field.options.map((o) => <option key={o} value={o}>{o}</option>)}
       </select>
     );
+  } else if (field.type === 'program') {
+    control = <ProgramInput value={value} onChange={onChange} />;
   } else if (field.type === 'paragraph') {
     control = <textarea className={styles.textarea} rows={4} maxLength={5000} value={value || ''} onChange={(e) => onChange(e.target.value)} />;
   } else {
@@ -158,6 +189,7 @@ export default function FormPage() {
       setStatus('idle');
       if (err.field) return showFieldError(err.field, ERRORS[err.message] || err.message);
       if (err.status === 401) setData((d) => ({ ...d, user: null }));
+      if (err.message === 'form_closed') setData((d) => ({ ...d, form: { ...d.form, status: 'closed' } }));
       setError(ERRORS[err.message] || '提交失败，请稍后重试');
     }
   }
@@ -234,7 +266,8 @@ export default function FormPage() {
               {form.description && <p className={`${styles.sub} ${styles.preLine}`}>{form.description}</p>}
               <p className={styles.heroNote}>
                 带 * 的题目为必填项
-                {form.resultsPublicAt && !data.results && `；统计结果将于 ${new Date(form.resultsPublicAt * 1000).toLocaleString('zh-CN', { dateStyle: 'medium', timeStyle: 'short' })} 公开`}
+                {form.closesAt && `；截止时间 ${localTime(form.closesAt)}（你的当地时间）`}
+                {form.resultsPublicAt && !data.results && `；统计结果将于 ${localTime(form.resultsPublicAt)} 公开`}
               </p>
             </header>
           )}

@@ -198,3 +198,5 @@
 .barTrack { height: 10px; border-radius: 999px; background: var(--live-chip); border: 1px solid var(--live-line); overflow: hidden; }
 .barFill { display: block; height: 100%; background: var(--live-gold); border-radius: inherit; }
 .barValue { color: var(--live-muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+.suggestions { margin-top: 8px; }

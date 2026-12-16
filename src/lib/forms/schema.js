@@ -2,7 +2,7 @@
 // 后端在 csgrad-backend/cloudflare-worker/src/forms.js 有同一份规则的校验，改题型时两边一起改。
 //
 // 表单结构：
-//   { id（后端随机生成，16 位）, title, description, status: 'open'|'closed', requireLogin, fields: Field[], createdAt, updatedAt }
+//   { id（后端随机生成，16 位）, title, description, status: 'open'|'closed', closesAt, requireLogin, fields: Field[], createdAt, updatedAt }
 // Field：
 //   { id, type, label, help?, required?, options?: string[], showIf?: { field, equals } }
 // 回答：answers = { [fieldId]: string | string[] }（multi 为数组，其余为字符串）
@@ -11,6 +11,7 @@ import { SITE_API_BASE } from '@site/src/lib/positioning/api';
 
 export const FIELD_TYPES = [
   { type: 'short', label: '简答' },
+  { type: 'program', label: '就读项目' }, // 输入时提示站内项目，站内没有的也能直接填
   { type: 'paragraph', label: '段落' },
   { type: 'email', label: '邮箱' },
   { type: 'url', label: '链接' },
