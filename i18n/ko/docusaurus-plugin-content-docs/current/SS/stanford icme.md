@@ -11,6 +11,9 @@ title: "Stanford ICME 지원 가이드: 수업과 프로그램 후기"
 수학 배경 요구 수준이 매우 높습니다. 학부 때 DS 수업을 많이 들었거나 DS 전공이라면 ICME DS 트랙 지원을 고려해 보세요. 매우 유연해서 quant로 갈 수도 있고 SDE로 돌아갈 수도 있습니다. ICME에는 네 가지 트랙이 있습니다.
 General, Data Science, Imaging Science, MCF. 합격 난이도: MCF > General > Data Science > Imaging Science
 
+![Stanford에서 Meta, Google, NVIDIA, Apple 본사까지의 운전 경로](/img/stanford-map.svg)
+
+*교통 체증이 없을 때의 예상 시간입니다. 로고의 권리는 각 소유자에게 있으며, CS Grad는 그림에 나온 학교 및 회사와 제휴 관계가 없습니다.*
 
 ## 합격 문턱과 데이터 포인트
 거의 확실히 타깃 스쿨 출신이어야 합니다. 중국 국내에서는 칭화대, 베이징대, C5를 의미합니다(이전 몇 년간 중국 본토 학부 합격자는 사실상 1명뿐이었습니다. 중국 본토 지원자에게 ICME 합격 난이도는 SSS 티어 프로그램과 비슷할 수 있습니다). 미국에서는 적어도 UCSD 수준 이상이어야 합니다. 합격자를 비교적 많이 배출하는 학교로는 HYPSM + Caltech, 그리고 UC 계열 학교, CMU, UIUC 등이 있습니다. 유럽에서는 Oxbridge + Ecole Polytechnique입니다. 캐나다에서는 UWaterloo와 UofT입니다. 그 밖의 학교에서도 드문드문 합격자가 있지만, 다른 영역에서 매우 뛰어나야 합니다(아주 강력한 추천서나 좋은 인맥).

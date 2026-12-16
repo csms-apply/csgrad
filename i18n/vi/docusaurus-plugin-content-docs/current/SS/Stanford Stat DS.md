@@ -10,6 +10,10 @@ title: "Hướng dẫn ứng tuyển Stanford Statistics Data Science: môn họ
 ## Tổng quan chương trình
 Stanford DS có giáo sư giỏi nhất, khuôn viên đẹp và bạn học rất đáng nể (nhiều người đã có hơn 4 năm kinh nghiệm ở Phố Wall, thấy hơi mệt nên quay lại trường đi học). Chất lượng nghiên cứu xuất sắc, và bạn có thể làm rất nhiều nghiên cứu liên ngành.
 
+![Lộ trình lái xe từ Stanford đến trụ sở Meta, Google, NVIDIA và Apple](/img/stanford-map.svg)
+
+*Thời gian ước tính khi không tắc đường. Logo thuộc về chủ sở hữu tương ứng; CS Grad không liên kết với trường và các công ty trong hình.*
+
 ## Ngưỡng trúng tuyển và Data Points
 Mỗi khóa tuyển khoảng 50 người.
 Gần như toàn bộ tốt nghiệp đại học ở Mỹ, GPA hàng đầu (3.9+) từ trường top, GRE 330+, đại loại hồ sơ như vậy.

@@ -14,6 +14,10 @@ En cuanto a admisión, de China continental Tsinghua tiene 5 admitidos o menos p
 
 Los estudiantes de programas conjuntos solo pueden quedar exentos de los requisitos de idioma si su carrera se dictó completamente en inglés. La admisión es más accesible que la de MSCS.
 
+![Rutas en auto desde Stanford hasta las sedes de Meta, Google, NVIDIA y Apple](/img/stanford-map.svg)
+
+*Tiempos estimados sin tráfico. Los logotipos pertenecen a sus respectivos dueños; CS Grad no está afiliado a la universidad ni a las empresas que aparecen.*
+
 ## Preferencias de admisión
 
 Este programa es probablemente el techo para los pregrados de China continental que postulan a programas de MS en el área de CS en EE. UU. Para cualquier postulante es básicamente una lotería. Muchos postulan cada año y muy pocos son admitidos. Entrar a Stanford es cuestión de destino.

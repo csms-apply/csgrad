@@ -14,6 +14,10 @@ Admission-wise, Tsinghua admits 5 or fewer per year for mainland China, and Peki
 
 Joint-program students can waive language requirements only if their degree was taught entirely in English. Admission is more accessible than MSCS.
 
+![Driving routes from Stanford to the Meta, Google, NVIDIA and Apple headquarters](/img/stanford-map.svg)
+
+*Estimated times without traffic. Logos belong to their respective owners; CS Grad is not affiliated with the university or companies shown.*
+
 ## Admission Preferences
 
 This program is arguably the ceiling for mainland China undergrads applying to MS programs in the US CS space. It's basically a lottery school for every applicant. Many apply each year, very few are admitted. Getting into Stanford comes down to fate.

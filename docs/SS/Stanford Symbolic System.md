@@ -16,6 +16,10 @@ computer science, linguistics, philosophy, psychology, neuroscience, mathematics
 
 项目非常看重diversity，需要体现自己在“Humanities and Social Sciences”上的贡献
 
+![Stanford 到 Meta、Google、NVIDIA、Apple 总部的驾车路线图](/img/stanford-map.svg)
+
+*不堵车时的估算时间。图中标志归各自所有者，CS Grad 与图中学校和公司无关联。*
+
 ## 录取bar和dp
 external admission rate为5%
 
