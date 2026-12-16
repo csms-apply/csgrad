@@ -19,6 +19,8 @@ Siendo honestos, algunos cursos aquí son bastante mediocres y el cuerpo docente
 3. Para quienes pueden estudiar por su cuenta o solo lo ven como un trampolín
 Como la libertad para elegir cursos es limitada, muchos estudiantes complementan su aprendizaje con cursos en línea o materiales del campus principal de Pittsburgh. Si de verdad quieres aprender sistemas/algoritmos/machine learning, muchas veces te toca estudiar por tu cuenta. Si tomas SE-SV como un trampolín de un año (con la mira en pasantía, full-time y quedarte en el Bay Area), funciona.
 
+![Rutas en auto desde CMU Silicon Valley hasta Meta, Google, NVIDIA y Apple](/img/cmu-sv-map.svg)
+
 
 ## Umbral de admisión
 Muchos egresados de pregrado en Estados Unidos y estudiantes con GPA alto de universidades 985/211; la dificultad es menor que la de ECE y MSIN.

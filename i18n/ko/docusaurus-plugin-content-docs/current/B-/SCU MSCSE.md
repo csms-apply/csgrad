@@ -14,6 +14,8 @@ Santa Clara University의 Master of Science in Computer Science and Engineering�
 
 프로그램은 기간 연장이 가능합니다. 1학년에 인턴십을 구하지 못하면 연장을 신청할 수 있습니다. Master Thesis 트랙을 선택한 학생은 수업을 마친 뒤 학기마다 thesis 1학점만 등록해도 학생 신분을 유지하면서 풀타임으로 인턴십을 할 수 있습니다. 꽤 좋은 우회로입니다.
 
+![Santa Clara University에서 Meta, Google, NVIDIA, Apple까지의 운전 경로](/img/scu-map.svg)
+
 ## 전공 전환 친화도
 솔직히 전공 전환자에게는 별로 친화적이지 않습니다. 졸업 학점 46에 포함되지 않는 선수 과목 3개(Assembly, Logic Design, Data Structures)를 추가로 들어야 해서 비용도 시간도 많이 들고, 낙제할 위험도 실제로 있습니다. 전공 전환 학생 중 Assembly를 열심히 공부하고도 C 미만을 받은 경우가 있습니다.
 

@@ -14,6 +14,8 @@ Bản thân khuôn viên trường khá đẹp: tòa nhà đẹp, thư viện nh
 
 Chương trình cho phép gia hạn: nếu năm đầu chưa tìm được thực tập, bạn có thể xin kéo dài thời gian học. Sinh viên chọn hướng Master Thesis thậm chí có thể, sau khi học xong các môn, mỗi kỳ chỉ đăng ký 1 tín chỉ thesis để giữ tư cách sinh viên trong khi đi thực tập toàn thời gian. Đây là một "lối tắt" khá hay.
 
+![Lộ trình lái xe từ Santa Clara University đến Meta, Google, NVIDIA và Apple](/img/scu-map.svg)
+
 ## Mức độ thân thiện với người chuyển ngành
 Nói thật là không mấy thân thiện với người chuyển ngành. Bạn phải học thêm 3 môn tiên quyết (Assembly, Logic Design, Data Structures) không được tính vào 46 tín chỉ tốt nghiệp, vừa tốn tiền vừa tốn thời gian, lại có nguy cơ trượt môn thật. Đã có sinh viên chuyển ngành học Assembly rất chăm mà vẫn bị dưới C. Nếu ba môn này không được miễn (waive), nên đi học bù ở community college, đừng học ở trường vì chất lượng giảng dạy của giảng viên ở trường đáng lo ngại.
 

@@ -16,6 +16,8 @@ If you want to apply for this program, note that you cannot have taken more than
 
 Align currently has no application fee.
 
+![Driving routes from Northeastern Silicon Valley to Meta, Google, NVIDIA and Apple](/img/neu-sv-map.svg)
+
 
 ## Admission Preferences & Representative Data Points
 The student body is extremely diverse: fresh graduates, second master's degree holders, and career changers with years of work experience. Chinese students make up a large proportion (making homework discussions and group projects super convenient), and there are also many Indian students. The atmosphere is friendly, with everyone helping each other out, and frequent dinners and outings together. Each Align cohort is roughly 80-150 students, and the program is still expanding.

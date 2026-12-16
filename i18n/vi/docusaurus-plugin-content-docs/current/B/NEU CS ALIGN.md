@@ -16,6 +16,8 @@ Nếu muốn nộp vào chương trình này, lưu ý là bạn không được 
 
 Align hiện không thu phí nộp hồ sơ.
 
+![Lộ trình lái xe từ Northeastern Silicon Valley đến Meta, Google, NVIDIA và Apple](/img/neu-sv-map.svg)
+
 
 ## Xu hướng tuyển chọn và các trường hợp tiêu biểu
 Thành phần sinh viên cực kỳ đa dạng: người mới tốt nghiệp, người học thạc sĩ thứ hai, và người chuyển ngành sau nhiều năm đi làm. Sinh viên Trung Quốc chiếm tỷ lệ lớn (bàn bài tập và làm dự án nhóm rất tiện), cũng có nhiều sinh viên Ấn Độ. Không khí thân thiện, mọi người giúp đỡ nhau, thường xuyên đi ăn và đi chơi cùng nhau. Mỗi khóa Align có khoảng 80-150 sinh viên, và chương trình vẫn đang mở rộng.

@@ -14,6 +14,8 @@ The campus itself is quite nice: beautiful buildings, plenty of library study sp
 
 The program allows extensions — if you don't land an internship in your first year, you can apply to extend. Students who choose the Master Thesis track can even maintain student status by enrolling in just 1 thesis credit per term after finishing coursework, while interning full-time. That's a nice loophole.
 
+![Driving routes from Santa Clara University to Meta, Google, NVIDIA and Apple](/img/scu-map.svg)
+
 ## Career-Change Friendliness
 Honestly, not very friendly for career changers. You'll need to take 3 extra prerequisite courses (Assembly, Logic Design, Data Structures) that don't count toward your 46 graduation credits — costly, time-consuming, and there's real risk of failing. Some career-changing students studied hard for Assembly and still got below C.
 

@@ -23,6 +23,8 @@ Autumn 2027 起新入學申請的學生畢業學位將是Master of Science in El
 
 UW 還有 co-op 政策，只要 CPT 時間不超過一年，暑假之外的學期也可以進行全職實習。 可以做3段COOP，然後最後一個夏季學期畢業。COOP也可以回國實習，COOP回國實習不需要CPT。 2024年有學長試過6-12月連續兩個學期COOP在國內實習，順利回美
 
+![UW 到 Amazon、Google、Meta、Microsoft 的驾车路线图](/img/uw-map.svg)
+
 ## 有用的文檔 {#有用的文档}
 https://ruit.me/blog/pmp
 

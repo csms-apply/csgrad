@@ -16,6 +16,8 @@ Si quieres postular a este programa, ten en cuenta que no puedes haber tomado m�
 
 Actualmente Align no cobra tarifa de postulación.
 
+![Rutas en auto desde Northeastern Silicon Valley hasta Meta, Google, NVIDIA y Apple](/img/neu-sv-map.svg)
+
 
 ## Preferencias de admisión y casos representativos
 El alumnado es extremadamente diverso: recién graduados, personas con una segunda maestría y gente que cambia de carrera con años de experiencia laboral. Los estudiantes chinos son una proporción grande (lo que hace muy cómodo discutir tareas y hacer proyectos en grupo), y también hay muchos estudiantes indios. El ambiente es amigable, todos se ayudan entre sí y son frecuentes las cenas y salidas en grupo. Cada cohorte de Align tiene aproximadamente 80-150 estudiantes, y el programa sigue creciendo.

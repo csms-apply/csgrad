@@ -14,6 +14,8 @@ El campus en sí es bastante agradable: edificios bonitos, muchos espacios de es
 
 El programa permite extensiones: si no consigues pasantía en tu primer año, puedes solicitar extenderlo. Quienes eligen el track de Master Thesis incluso pueden mantener su estatus de estudiante inscribiéndose en solo 1 crédito de tesis por periodo al terminar los cursos, mientras hacen una pasantía full-time. Es un buen resquicio.
 
+![Rutas en auto desde Santa Clara University hasta Meta, Google, NVIDIA y Apple](/img/scu-map.svg)
+
 ## Qué tan amigable es para el cambio de carrera
 Siendo honestos, no es muy amigable para quienes cambian de carrera. Tendrás que tomar 3 prerrequisitos extra (Assembly, Logic Design, Data Structures) que no cuentan para tus 46 créditos de graduación: cuestan dinero y tiempo, y hay un riesgo real de reprobar. Algunos estudiantes que cambiaban de carrera estudiaron mucho para Assembly y aun así sacaron menos de C.
 
