@@ -15,10 +15,6 @@ You must complete a thesis and have research experience. Recommendation letters 
 
 The program places strong emphasis on diversity and expects applicants to demonstrate their contributions to "Humanities and Social Sciences."
 
-![Driving routes from Stanford to the Meta, Google, NVIDIA and Apple headquarters](/img/stanford-map.svg)
-
-*Estimated times without traffic. Logos belong to their respective owners; CS Grad is not affiliated with the university or companies shown.*
-
 ## Admission Threshold & Data Points
 External admission rate is 5%.
 

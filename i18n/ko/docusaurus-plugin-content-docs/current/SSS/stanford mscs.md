@@ -12,8 +12,6 @@ description: "Stanford MSCS 학생들의 시각으로 본 수업, 캠퍼스 생�
 
 ![Stanford에서 Meta, Google, NVIDIA, Apple 본사까지의 운전 경로](/img/stanford-map.svg)
 
-*교통 체증이 없을 때의 예상 시간입니다. 로고의 권리는 각 소유자에게 있으며, CS Grad는 그림에 나온 학교 및 회사와 제휴 관계가 없습니다.*
-
 
 
 

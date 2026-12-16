@@ -12,8 +12,6 @@ description: "Trải nghiệm chọn môn, cơ hội TA/RA và đời sống tro
 
 ![Lộ trình lái xe từ Stanford đến trụ sở Meta, Google, NVIDIA và Apple](/img/stanford-map.svg)
 
-*Thời gian ước tính khi không tắc đường. Logo thuộc về chủ sở hữu tương ứng; CS Grad không liên kết với trường và các công ty trong hình.*
-
 
 
 

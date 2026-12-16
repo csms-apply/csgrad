@@ -16,8 +16,6 @@ Stanford 是CS四大`✅`，並且綜排top ,地處加州，近水樓臺先得�
 
 ![Stanford 到 Meta、Google、NVIDIA、Apple 总部的驾车路线图](/img/stanford-map.svg)
 
-*不堵車時的估算時間。圖中標誌歸各自所有者，CS Grad 與圖中學校和公司無關聯。*
-
 ## 錄取偏好 {#录取偏好}
 
 這個項目應該算是陸本申請美國MSCS專業的上限了，基本屬於每一個申請者的抽獎校。每年申請者眾多，錄取者極少，錄取Stanford講緣分。

@@ -11,10 +11,6 @@ title: "Stanford ICME Admissions Guide: Courses and Program Experience"
 Has very high math background requirements. If you took a lot of DS courses during undergrad, or if you majored in DS, you should consider applying to the ICME DS track. It's very flexible -- you can go into quant or fall back on SDE. ICME has four tracks:
 General, Data Science, Imaging Science, and MCF. Admission difficulty: MCF > General > Data Science > Imaging Science
 
-![Driving routes from Stanford to the Meta, Google, NVIDIA and Apple headquarters](/img/stanford-map.svg)
-
-*Estimated times without traffic. Logos belong to their respective owners; CS Grad is not affiliated with the university or companies shown.*
-
 ## Admission Threshold & Data Points
 You almost certainly need to be from a target school. Domestically (China), that means Tsinghua, Peking, and C5 (mainland China undergrad enrollment in previous years has been essentially just 1 person -- for mainland China applicants, the difficulty of getting into ICME may be comparable to SSS-tier programs). In the US, you need to be at least at the UCSD level or above. Schools that typically produce more admits include HYPSM + Caltech, plus UC schools, CMU, UIUC, etc. In Europe, it's Oxbridge + Ecole Polytechnique. In Canada, it's UWaterloo and UofT. There are scattered admits from other schools, but they need to be exceptionally strong in other areas (very strong recommendation letters or good connections).
 
