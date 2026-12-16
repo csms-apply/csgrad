@@ -36,7 +36,7 @@ Chương trình rất coi trọng bài luận. Thay vì SOP truyền thống, c�
 
 Người trái ngành cũng được chào đón -- có DataPoints sinh viên y (hệ đại học y lâm sàng 5 năm) học bù các môn tiên quyết CS rồi trúng tuyển MSIN.
 
-![Phân bố GPA của người trúng tuyển CMU MSIN](/img/vi/msingpa.svg)
+![Hồ sơ người trúng tuyển CMU MSIN Fall 2024: GPA, thứ hạng, TOEFL, thực tập và trường đại học](/img/en/cmu-msin-admits.png)
 
 
 

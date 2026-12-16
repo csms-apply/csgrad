@@ -36,7 +36,7 @@ ini学院下面旗舰就业项目，可以拼出来跟cmu mscs差不多的课表
 
 可以转码,有医学生（本科临床医学5年制）修完了计算机的先修课然后申请到msin的dp
 
-![](/img/msingpa.png)
+![CMU MSIN 24 Fall 录取背景：GPA、专业排名、托福、实习和本科院校](/img/cmu-msin-admits.png)
 
 
 

@@ -36,7 +36,7 @@ ini學院下面旗艦就業項目，可以拼出來跟cmu mscs差不多的課表
 
 可以轉碼,有醫學生（本科臨床醫學5年制）修完了計算機的先修課然後申請到msin的dp
 
-![](/img/msingpa.png)
+![CMU MSIN 24 Fall 录取背景：GPA、专业排名、托福、实习和本科院校](/img/cmu-msin-admits.png)
 
 
 

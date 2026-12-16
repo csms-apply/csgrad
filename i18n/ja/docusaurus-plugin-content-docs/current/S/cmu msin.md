@@ -36,7 +36,7 @@ INI スクールに属する代表的な就職志向のプログラムです。C
 
 異分野出身者も歓迎です -- 医学部生（5年制の臨床医学部）が CS の前提科目を修了して MSIN に合格した DataPoints があります。
 
-![CMU MSIN 合格者の GPA 分布](/img/ja/msingpa.svg)
+![CMU MSIN 2024 Fall 合格者の背景：GPA、順位、TOEFL、インターン、出身校](/img/en/cmu-msin-admits.png)
 
 
 
