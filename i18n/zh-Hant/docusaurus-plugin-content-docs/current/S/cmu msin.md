@@ -8,9 +8,16 @@ description: "CMU MSIN 能選哪些系統課，申請文書如何體現自己的
 # CMU MSIN
 
 ## 項目介紹 {#项目介绍}
-ini學院下面旗艦就業項目，可以拼出來跟cmu mscs差不多的課表，基本是🇺🇸cs碩士找工就業項陸本申請的天花板，項目硬核，課程proj 有深度，往年就業placement出路很好(具體參考後文)。14-513(csapp)是 MSIN 的必修課，也是很多課程的先修課，官網強烈建議第一學期就上。基本一個cs人想選的cs課程(ml、storage、acc... )都能修到, 如果有打算想上分佈式系統/os/storage三件套的話，這個項目就只比mscs多兩門14水課(business和security), 堪比小mscs
+ini學院下面旗艦就業項目，可以拼出來跟cmu mscs差不多的課表，基本是🇺🇸cs碩士找工就業項陸本申請的天花板，項目硬核，課程proj 有深度，往年就業placement出路很好(具體參考後文)。14-513(csapp)是 MSIN 的必修課，也是很多課程的先修課，官網強烈建議第一學期就上。暑假先修完 CSAPP 的話，第一學期就能上高階系統課。基本一個cs人想選的cs課程(ml、storage、acc... )都能修到, 如果有打算想上分佈式系統/os/storage三件套的話，這個項目就只比mscs多兩門14水課(business和security), 堪比小mscs
 
 ![CMU 选课时间表：Infra / Backend 与 MLE / Research 两个方向](/img/cmu-courses.svg)
+
+**學制和學費**
+
+- Standard（3 學期）和 Advanced（4 學期）：實習是選修
+- Applied（3 學期）和 Applied Advanced（4 學期）：27 fall 起新增，暑期實習是畢業要求，要自己找
+- 申請時就要選學制。官網建議 26 fall 這屆國際生實習走 pre-completion OPT，INI 會補 $470 申請費
+- 2026-27 學年學費每學期 $30,755，三學期約 9.2 萬刀，四學期約 12.3 萬刀，不含雜費和漲價
 
 ## 代表錄取dp {#代表录取dp}
 很看文書，沒有傳統sop，只有好幾個小作文。文書建議往sys和網絡和xcpc那邊寫
@@ -37,6 +44,8 @@ ini學院下面旗艦就業項目，可以拼出來跟cmu mscs差不多的課表
 
 身邊觀察到的dp感覺hr 不是很care 學院，也分不清cmu的各種program，只要是cmu的默認學cs，問了朋友25 summer ini上岸率大概能有2/3。本來有一些人沒上岸，但是amazon 發麵之後也都上岸了，雪花/dbx等廠會在cmu 定向撈人，假如來ini上過db(15445)，會到時候收集簡歷約人面試(至少24 fall的約人面試了)
 
+2026 暑期實習時薪中位數 $52，主要去向 Amazon、ByteDance、Google。
+
 2024 summer(23 fall入學)找工情況，那年是找工最慘烈的一年，很多廠都不招人，不過找intern 的數據還是還行，主要依舊是amazon 撈的多
 
 ![](/img/msincarrer.png)
@@ -53,6 +62,8 @@ ini學院下面旗艦就業項目，可以拼出來跟cmu mscs差不多的課表
 
 ## ng找工情況 {#ng找工情况}
 即便是class of 2024這種地獄找工年，ng 出路也是不錯，一方面是因為cmu cs的名聲全美都認可，另一方面也是因為招收的人能力都足夠，找到工作的比例是91%。上岸大廠的多一點，比如Apple, oracle, tiktok, adobe。25ng ini和scs ng 很多上岸dbx和雪花的。
+
+2025 屆全職年薪中位數 $146,700（2024 屆是 $136,000），主要去向 Amazon、Meta、Databricks、Google。
 
 1. 電子科大cs本科，微軟實習了十個月，amazon 實習了8個月，上岸google
 2. nyu cs+math本科，2026年MSIN Advanced Study畢業，2025年amazon sde intern，2026年上岸google swe全職。
