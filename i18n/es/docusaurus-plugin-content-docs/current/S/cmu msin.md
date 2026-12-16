@@ -36,7 +36,7 @@ El programa valora mucho los ensayos. No hay un SOP tradicional; en su lugar hay
 
 Se aceptan candidatos que cambian de carrera: hay un caso de un estudiante de medicina (pregrado de 5 años en medicina clínica) que completó los prerrequisitos de CS y fue admitido a MSIN.
 
-![Distribución del GPA de los admitidos a CMU MSIN](/img/en/msingpa.svg)
+![Perfil de admitidos a CMU MSIN, Fall 2024: GPA, ranking, TOEFL, pasantías y universidad de origen](/img/en/cmu-msin-admits.png)
 
 
 
