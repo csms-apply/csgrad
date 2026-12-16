@@ -56,6 +56,9 @@ Entre las colocaciones destacadas están OpenAI Research Engineer, las mejores f
 
 
 ## Reseñas de cursos
+
+![Plan de cursos de CMU por semestre: Infra / Backend y MLE / Research](/img/cmu-courses.svg)
+
 * Desde que apareció Chain-of-Thought, los proyectos de curso en todas las universidades se volvieron o bien exigentes o bien fáciles de pasar sin esfuerzo (salvo Cloud Computing). Por eso, el viejo problema de que la carga pesada de CMU estorbaba la búsqueda de empleo quedó en el pasado. De hecho, creo que estos cursos que antes pedían 16+ horas/semana son los que garantizan que los estudiantes sigan aprendiendo algo en la era de la AI. Así que me centraré en el contenido de los cursos y en si me parecen prácticos, sin hablar de la carga.
 * Elegir cursos se siente totalmente distinto entre la opción de 3 semestres y la de 4. Con 4 semestres, sea cual sea tu track, puedes tomar prácticamente todo lo que quieras (hasta podrías completar dos tracks). Con 3 semestres, los cursos obligatorios ocupan demasiado del horario, y con CC más el reclutamiento de otoño cuesta acomodar todo lo que quieres.
 

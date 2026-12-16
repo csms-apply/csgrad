@@ -10,6 +10,8 @@ description: "CMU MSIN được chọn những môn hệ thống nào, bài lu�
 ## Tổng quan chương trình
 Đây là chương trình hướng việc làm tiêu biểu thuộc trường INI. Bạn có thể xếp thời khóa biểu gần như giống hệt CMU MSCS, nên với sinh viên đại học ở Trung Quốc đại lục nộp thạc sĩ CS ở Mỹ để đi làm, đây gần như là mục tiêu cao nhất. Chương trình rất "hardcore", project môn học có chiều sâu, và kết quả tìm việc của các khóa trước rất nổi bật (xem chi tiết bên dưới). 14-513 (CSAPP) là môn bắt buộc của MSIN đồng thời là môn tiên quyết của nhiều môn khác, chương trình khuyến khích mạnh mẽ học ngay học kỳ đầu. Các môn CS mà sinh viên CS mong muốn (ML, Storage, ACC...) gần như đều có. Nếu bạn định học bộ ba hệ phân tán/hệ điều hành/lưu trữ, chương trình này chỉ có thêm hai môn dễ (kinh doanh và bảo mật) so với MSCS, nên thực chất là một MSCS thu nhỏ.
 
+![Kế hoạch chọn môn CMU theo học kỳ: Infra / Backend và MLE / Research](/img/cmu-courses.svg)
+
 ## DataPoints trúng tuyển tiêu biểu
 Chương trình rất coi trọng bài luận. Thay vì SOP truyền thống, có nhiều bài luận ngắn. Nên viết về các chủ đề hệ thống, mạng hoặc thi thuật toán (XCPC).
 

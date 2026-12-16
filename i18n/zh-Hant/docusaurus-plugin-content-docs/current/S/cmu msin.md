@@ -10,6 +10,8 @@ description: "CMU MSIN 能選哪些系統課，申請文書如何體現自己的
 ## 項目介紹 {#项目介绍}
 ini學院下面旗艦就業項目，可以拼出來跟cmu mscs差不多的課表，基本是🇺🇸cs碩士找工就業項陸本申請的天花板，項目硬核，課程proj 有深度，往年就業placement出路很好(具體參考後文)。14-513(csapp)是 MSIN 的必修課，也是很多課程的先修課，官網強烈建議第一學期就上。基本一個cs人想選的cs課程(ml、storage、acc... )都能修到, 如果有打算想上分佈式系統/os/storage三件套的話，這個項目就只比mscs多兩門14水課(business和security), 堪比小mscs
 
+![CMU 选课时间表：Infra / Backend 与 MLE / Research 两个方向](/img/cmu-courses.svg)
+
 ## 代表錄取dp {#代表录取dp}
 很看文書，沒有傳統sop，只有好幾個小作文。文書建議往sys和網絡和xcpc那邊寫
 
