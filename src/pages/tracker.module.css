@@ -138,6 +138,8 @@
 .btn:hover { background: var(--hover-2); }
 .root .primary { background: var(--accent); color: #fff; border-color: var(--accent); }
 .root .primary:hover { background: rgb(0, 117, 211); }
+.openOnly { margin-right: 6px; white-space: nowrap; }
+.root .openOnly[aria-pressed='true'] { background: rgb(0, 99, 178); border-color: rgb(0, 99, 178); }
 .sharePanel { flex-basis: 100%; display: grid; gap: 8px; margin-top: 6px; }
 .sharePanel label { color: var(--fg-2); font-size: 12px; }
 .row2 { display: flex; gap: 6px; flex-wrap: wrap; }

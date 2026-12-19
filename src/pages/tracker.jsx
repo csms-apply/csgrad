@@ -10,7 +10,7 @@ import {toTraditional} from '../lib/i18n/traditional';
 import DATA from '../lib/tracker/school-list.json';
 import {
   TIERS, TIER_COLOR, GRE, KIND, UI, ALIAS, isQuiet, encodeShare, decodeShare, enCell, shortCell,
-  searchIndex, matches, picksFromLegacyCards, fill, finalDeadlineKey,
+  searchIndex, matches, picksFromLegacyCards, fill, finalDeadline, finalDeadlineKey,
 } from '../lib/tracker/school-list.mjs';
 import styles from './tracker.module.css';
 
@@ -94,6 +94,7 @@ export default function TrackerPage() {
   const [gre, setGre] = useState(() => new Set());
   const [tiers, setTiers] = useState(() => new Set());
   const [hideHalt, setHideHalt] = useState(false);
+  const [openOnly, setOpenOnly] = useState(false);
   const [sort, setSort] = useState('tier');
   const [menu, setMenu] = useState(null);
   const [peekId, setPeekId] = useState(null);
@@ -187,7 +188,7 @@ export default function TrackerPage() {
 
   const inView = (r) => view === 'all' || (view === 'mine' ? starred.has(r.id) : shared?.ids.has(r.id));
   const list = ROWS.filter((r) => inView(r) && (!gre.size || gre.has(r.gre)) && (!tiers.size || tiers.has(r.tier)) &&
-    (!hideHalt || !r.halt) && matches(index.get(r.id), q)).sort(SORTS[sort][1]);
+    (!hideHalt || !r.halt) && (!openOnly || (!!finalDeadline(r) && !isPast(finalDeadline(r)))) && matches(index.get(r.id), q)).sort(SORTS[sort][1]);
 
   // Header checkbox: acts only on the rows currently shown (view + filters + search).
   const allOn = list.length > 0 && list.every((r) => starred.has(r.id));
@@ -415,6 +416,7 @@ export default function TrackerPage() {
                     onChange={(e) => setQ(e.target.value)} onBlur={() => !q && setSearchOpen(false)} />
                 </label>
               )}
+              <button type="button" className={cx('btn', 'primary', 'openOnly')} aria-pressed={openOnly} onClick={() => setOpenOnly((v) => !v)}>{openOnly && '✓ '}{t('openOnly')}</button>
               <button type="button" className={cx('iconBtn', filtered && 'active')} aria-label={t('filter')} aria-expanded={menu === 'filter'} onClick={() => setMenu((m) => (m === 'filter' ? null : 'filter'))}>
                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" aria-hidden="true"><path d="M2.5 4.5h11M4.5 8h7M6.5 11.5h3" /></svg>
               </button>
