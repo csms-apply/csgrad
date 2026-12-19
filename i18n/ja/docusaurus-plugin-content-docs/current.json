@@ -58,5 +58,9 @@
   "sidebar.tutorialSidebar.doc.找CS Grad作者辅导": {
     "message": "CS Grad 著者による個別指導",
     "description": "The label for the consulting page in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.参与贡献": {
+    "message": "コントリビュート",
+    "description": "The label for category 参与贡献 in sidebar tutorialSidebar"
   }
 }

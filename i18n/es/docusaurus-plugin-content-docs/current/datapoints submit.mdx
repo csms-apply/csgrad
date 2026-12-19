@@ -1,72 +1,139 @@
 ---
 slug: /datapoints-submission-guide
-sidebar_label: "📌 Guía de envío a la base de datos DataPoints"
-title: "Envía datos de admisión de CS: guía del formulario de DataPoints"
-description: "Cómo enviar tu información de solicitante, tus DataPoints de admisión y los programas que faltan mediante los formularios de recolección, y qué registros se pueden actualizar."
+title: "Cómo enviar un DP: tutorial de envío de DataPoints"
+sidebar_label: "Cómo enviar un DP"
+description: "Guía paso a paso para enviar un DP (dato de admisión) en CS Grad: iniciar sesión, completar tu perfil de solicitante, enviar el resultado de cada programa y, después, editarlo o eliminarlo."
 ---
+
 import Head from '@docusaurus/Head';
 
 <Head>
   <meta name="robots" content="noindex, nofollow" />
 </Head>
 
-# 📌 Guía de envío a la base de datos DataPoints
+# Cómo enviar un DP
 
-## 1. Aviso importante
+DP es la abreviatura de DataPoint: **un DP es el resultado de tu solicitud a un programa concreto**, por ejemplo "CMU MSCS, 26 Fall, Admitido". Los DP de todos se reúnen en la [página de DataPoints](/datapoints), donde quienes apliquen después pueden filtrar por perfil y ver a qué programas entraron personas con una situación parecida a la suya.
 
-**La base de datos DataPoints© es una tabla de solo lectura.**
+Para enviar un DP no necesitas saber usar GitHub ni abrir un PR: basta con llenar un formulario en el sitio. Todo el proceso toma unos 5 minutos.
 
-Para agregar o actualizar contenido en estas 3 subtablas:
+## Antes de enviar
 
-- DataPoints
-- Información del solicitante
-- Lista de programas
+- **Hay que iniciar sesión**: con una cuenta de Google o de GitHub.
+- **Son dos pasos**: primero completas una vez tu "perfil de solicitante" y luego envías un DP por cada programa. El perfil se llena una sola vez; después, cada DP queda vinculado a él automáticamente.
+- **Qué se publica**: el perfil y los DP se muestran en la página de DataPoints, incluidos los textos de los campos de notas y detalles. **El campo "Página personal / contacto" no se publica**: solo lo ven tú y los administradores del sitio. Por eso, no escribas en las notas datos que permitan identificarte, como tu nombre o tu número de estudiante.
+- **Se puede cambiar cuando quieras**: tanto el perfil como los DP se pueden editar después de enviarlos, y los DP también se pueden eliminar.
 
-Hazlo siempre a través del **formulario de recolección (Form)** correspondiente, no modificando la base de datos directamente.
+## Paso 1: abre la página de envío e inicia sesión
 
----
+Abre la página [Enviar DataPoints](/submit-dp) (también puedes entrar con el botón "Enviar DataPoints", arriba a la derecha en la [página de DataPoints](/datapoints)) y haz clic en "Iniciar sesión con Google" o "Iniciar sesión con GitHub".
 
-## 2. Proceso de envío
+## Paso 2: completa tu perfil de solicitante
 
-### Paso 1️⃣ Envía tu información de solicitante (una sola vez)
+Al iniciar sesión verás "Paso 1 · Perfil de solicitante". Los campos con un `*` rojo son obligatorios; son 4 en total:
 
-Primero completa tus datos personales en el **"Formulario de información del solicitante"**.
+| Campo obligatorio | Cómo llenarlo |
+| --- | --- |
+| Tipo de universidad de pregrado | Elige en la lista desplegable; por ejemplo, Universidad del Proyecto 985, Universidad del Proyecto 211, Otra universidad de China continental, Universidad de EE. UU. o Universidad conjunta sino-extranjera (p. ej., XJTLU) |
+| Nombre de la universidad de pregrado | Escribe y elige entre las sugerencias; si tu universidad no aparece, elige "Otra (mi universidad no está en la lista)" y escribe su nombre completo |
+| Año de graduación | El año en que terminas el pregrado; por ejemplo, 2026 |
+| Carrera de pregrado | Elige en la lista desplegable; por ejemplo, CS, SE, ECE o Matemáticas / Estadística |
 
-- ✅ Solo se envía una vez
-- ❌ No se puede modificar después de enviarlo
-- 🔗 Todos tus DataPoints posteriores quedarán vinculados a esta cuenta
+Los demás son opcionales, pero cuanto más completes, más útil será tu perfil para quienes vengan después:
 
----
+- **GPA**: escala de GPA, GPA de pregrado y posición por GPA.
+- **Exámenes de idioma (TOEFL / IELTS)**: el total y el puntaje de cada sección.
+- **GRE**: si lo rendiste, marca "Tengo puntaje de GRE" y completa los puntajes.
+- **Investigación / Pasantías**: cuántas experiencias tuviste en tu país y cuántas en el extranjero, más una breve descripción.
+- **Cartas de recomendación**: en cada carta puedes marcar varias etiquetas (Carta de investigación, Carta de pasantía, Carta de trabajo de tiempo completo, Carta de curso, Carta de TA).
+- **Publicaciones**: si tienes artículos publicados o en revisión en conferencias top.
+- **Otros**: otros antecedentes, y la página personal o el contacto, que no se muestran públicamente.
 
-### Paso 2️⃣ Envía tus DataPoints de admisión
+Cuando termines, haz clic en "Crear perfil". Si ves "Perfil creado. Ya puedes enviar tus DP abajo.", se guardó correctamente. Cuando vuelvas a esta página, el botón dirá "Actualizar perfil" y podrás modificarlo cuando quieras.
 
-Envía tus datos de admisión en el **"Formulario de DataPoints"**.
+## Paso 3: envía tus DP
 
-- Al llenarlo, vincula la información personal que enviaste antes mediante el **campo Solicitante**
-- Admite **actualizaciones y modificaciones ilimitadas**
+Una vez guardado el perfil, ya puedes llenar la sección "Paso 2 · Enviar DataPoints (puedes enviar varios)", más abajo en la página. Envía un DP por cada programa:
 
----
+| Campo | ¿Obligatorio? | Cómo llenarlo |
+| --- | --- | --- |
+| Programa | Obligatorio | Escribe en el buscador el nombre de la universidad o del programa (por ejemplo, `stanford mscs` o `CMU MIIS`) y elige uno de los resultados |
+| Resultado | Obligatorio | Una de cinco opciones: Admitido, Rechazado, Lista de espera, Rechazo sin aviso o Retirado |
+| Año | Opcional | El año de ingreso; por defecto, el año actual. Si aplicas a 26 Fall, pon 2026 |
+| Semestre | Opcional | Otoño, Primavera, Invierno o Verano; por defecto, Otoño |
+| Con financiamiento | Opcional | Márcalo si la admisión incluye beca |
+| Destino final | Opcional | Márcalo si al final decidiste ir a este programa (solo en uno) |
+| Fecha de la decisión | Opcional | La fecha en que recibiste el resultado |
+| Fecha de envío de la solicitud | Opcional | La fecha en que enviaste la solicitud en línea |
+| Notas / entrevista / contacto | Opcional | Si hubo entrevista, contacto con profesores, documentos adicionales, etc.; se muestra públicamente |
 
-## 3. Agregar programas que no están en la lista
+Cuando termines, haz clic en "Enviar este DP". Si sale bien, la página mostrará "Enviado" y el formulario se vaciará; sigue con el siguiente programa. **Los rechazos y los rechazos sin aviso son igual de valiosos: te recomendamos enviar todos los programas a los que aplicaste.**
 
-Si el programa al que aplicaste todavía no está en la base de datos:
+## Un ejemplo completo que puedes copiar
 
-1. Envía el programa con el formulario **"Agregar nuevo programa"**
-2. Espera a que se apruebe
-3. Después podrás buscarlo y seleccionarlo en el "campo Programa" cuando llenes futuros registros
+Supón que estudiaste el pregrado en una universidad 985, en la carrera de CS, que te gradúas en 2026 y aplicas a 26 Fall; te admitieron en CMU MSCS y decidiste ir, y Stanford MSCS te rechazó.
 
----
+**El perfil se llena así:**
 
-## ✅ Resumen del flujo
+| Campo | Qué poner |
+| --- | --- |
+| Tipo de universidad de pregrado | Universidad del Proyecto 985 |
+| Nombre de la universidad de pregrado | Zhejiang University |
+| Año de graduación | 2026 |
+| Carrera de pregrado | CS |
+| Escala de GPA | 4.0 |
+| GPA de pregrado | 3.92 |
+| Posición por GPA | 5% |
+| TOEFL · Total | 108 |
+| Investigación · Nacionales | 1 |
+| Detalles de investigación | Un año en un laboratorio de la universidad optimizando la inferencia de LLM; un artículo en revisión |
+| Pasantías · Nacionales | 2 |
+| Detalles de las pasantías | Dos pasantías de desarrollo backend en grandes empresas tecnológicas |
+| Cartas de recomendación | Carta 1: Carta de investigación; Carta 2: Carta de pasantía; Carta 3: Carta de curso |
 
-Información del solicitante (una sola vez)
-↓
-DataPoints (se puede actualizar varias veces)
-↓
-Progreso (se puede actualizar varias veces)
-↓
-Si falta el programa → Agregar nuevo programa
+**Primer DP (admisión):**
 
----
+| Campo | Qué poner |
+| --- | --- |
+| Programa | Busca `cmu mscs` y elige el MSCS de CMU |
+| Resultado | Admitido |
+| Año | 2026 |
+| Semestre | Otoño |
+| Con financiamiento | Sin marcar |
+| Destino final | Marcado |
+| Fecha de la decisión | 2026-02-20 |
+| Fecha de envío de la solicitud | 2025-12-10 |
+| Notas / entrevista / contacto | Sin entrevista; aviso por correo electrónico |
 
-Si tienes alguna pregunta, contacta al administrador.
+**Segundo DP (rechazo):**
+
+| Campo | Qué poner |
+| --- | --- |
+| Programa | Busca `stanford mscs` y elige el MSCS de Stanford |
+| Resultado | Rechazado |
+| Año | 2026 |
+| Semestre | Otoño |
+| Fecha de la decisión | 2026-03-28 |
+| Fecha de envío de la solicitud | 2025-12-02 |
+
+## Paso 4: consulta, edita o elimina
+
+Haz clic en "Ver mis DP enviados →", en la parte inferior de la página de envío, o abre directamente [Mis DataPoints](/my-dp). Ahí verás todos los DP que has enviado:
+
+- Con "Editar" puedes cambiar el resultado, el financiamiento, el destino final, el año y el semestre, las fechas y las notas. Por ejemplo, si primero enviaste Lista de espera y luego te admitieron, vuelve y cámbialo a Admitido.
+- "Eliminar" borra ese DP de forma permanente; no se puede deshacer.
+- El perfil se modifica en la página [Enviar DataPoints](/submit-dp); al terminar, haz clic en "Actualizar perfil".
+
+## Preguntas frecuentes
+
+**¿Qué hago si no encuentro el programa al que apliqué?**
+Prueba primero con otra palabra clave (la sigla de la universidad o la abreviatura del programa). Si de verdad no está, avisa a los administradores en [Discord](https://discord.gg/g9x4WCX2xz) o en el grupo de QQ (1039432843), o abre un issue en [GitHub Issues](https://github.com/csms-apply/csgrad/issues). Cuando lo agreguen, podrás seleccionarlo.
+
+**¿Puedo enviar un DP antes de tener el resultado?**
+Es mejor esperar a tenerlo. Si el resultado cambia (por ejemplo, de Lista de espera a Admitido), vuelve a "Mis DataPoints" y edítalo.
+
+**¿Puedo enviar los resultados de otra persona?**
+Cada cuenta corresponde a un único perfil de solicitante; envía solo tus propios resultados.
+
+**¿Quieres aportar la guía de un programa en lugar de un resultado de admisión?**
+Para eso hay que enviar un PR. Consulta [Cómo enviar un PR](/contribute).
