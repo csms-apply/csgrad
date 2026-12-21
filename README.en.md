@@ -29,9 +29,9 @@ To give applicants a fuller picture, we include **admission data points (admissi
 
 ## Join Our QQ Discussion Group
 
-QQ group number: 1039432843
+[Join the QQ group](https://qm.qq.com/q/l2I1ev1Exq), scan the code in QQ, or search for **1039432843**.
 
-![QQ group](static/img/csgradqqchat.png)
+<a href="https://qm.qq.com/q/l2I1ev1Exq"><img src="static/img/readme/qq-group.png" width="196" height="196" alt="Scan in QQ to join the CS Grad discussion group" /></a>
 
 ## Why Apply to North American MSCS Programs?
 
@@ -65,7 +65,7 @@ The program tiers were developed through discussions among the project’s early
 
 If you are applying to MSCS programs for **Fall 2027** entry, the approximate timeline is:
 
-![MSCS application timeline](static/img/applytimeline.png)
+![Fall 2027 MSCS application timeline](static/img/en/applytimeline.svg)
 
 ## A Few Principles for Choosing CS Programs
 
