@@ -8,49 +8,63 @@ description: "Stanford MSEE 的软件系统、机器学习方向如何选课？�
 # Stanford MSEE
 
 ## 项目介绍
-Stanford 是CS四大`✅`，并且综排top ,地处加州，近水楼台先得月，找工作很方便。  
-当TA的话可以免学费并且每个月给3k刀工资，track选择很自由，可以选成全软的课表，比如CS229或者CS 245 Database Systems Principles，申请的时候会发一个问卷填track，有machine learning、software system，architecutre等等track。  
-录取体感，陆本清华招生人数小于等于5人，北复交浙每个学校招收人数最多两人。申请stanford需要交托福或雅思（IELTS Academic），托福不到109或雅思不到8，入学后要考 Stanford 的英语分级考试，可能被要求上语言课。中外合办不能自动豁免语言成绩，要本科全英文授课，或英语为母语，或过去10年内有连续2年以上英文工作/学习经历才能免交。Stanford选课和毕业的track都很自由所以转CS也很容易，别的课程也很多，比如网球和小提琴，或者1学分的语言课，cs本科的同学来到msee 几乎可以全选CS的课，非常flexible
 
-中外合办只有本科全英文授课才能waive语言要求。相比mscs录取更友好。
+Stanford 是 CS 四大名校之一，综合排名也很靠前。学校就在加州，找工作很方便。
 
-地理位置很优越，具体看图。
+申请时会收到一份问卷，让你填写感兴趣的方向，比如机器学习、软件系统、计算机体系结构等。入学后选课和选择毕业方向都很自由，想转 CS 也比较容易。本科读 CS 的同学可以把课表几乎全排成 CS 课，走纯软件路线，比如选 CS 229 和 CS 245（Database Systems Principles）。除此之外，还可以选网球课、小提琴课，或者 1 学分的语言课。
+
+当 TA 可以免学费，每个月还有 3,000 美元的工资。
+
+申请 Stanford 需要提交托福或雅思学术类（IELTS Academic）成绩。托福不到 109 分或雅思不到 8 分，入学后要参加 Stanford 的英语分级考试，之后可能还要上语言课。
+
+中外合办项目的学生不能自动豁免语言成绩。要凭本科学习经历申请豁免，本科阶段必须全英文授课。母语为英语，或者过去 10 年内有连续 2 年以上全英文工作或学习经历的同学，也可以免交。
+
+从 Stanford 开车到几家科技公司总部要多久，可以看下面这张图。
 
 ![Stanford 到 Meta、Google、NVIDIA、Apple 总部的驾车路线图](/img/stanford-map.svg)
 
 ## 录取偏好
 
-这个项目应该算是陆本申请美国MSCS专业的上限了，基本属于每一个申请者的抽奖校。每年申请者众多，录取者极少，录取Stanford讲缘分。
+对想去美国读 CS 硕士的陆本同学来说，Stanford MSEE 应该算是能冲的最高一档了。每年申请的人很多，能录取的很少。对几乎所有人来说，Stanford 都是抽奖校，能不能录取还得看缘分。
 
-贴一个我post 到open cs上总结出来的描述：女生，高gpa(大于90即可，不强制)，ai pub(需要有实际的顶会产出)，海外connection（有海外比较强的推荐信会加很多分，比如有莫纳什或者eth的很强的推荐信能把你送进去stanford ）。  
-如果是中外合办的话，会有很大的加分，比如成电格拉斯哥学院每年都有不少的Stanford MSEE录取，疑似每年MSEE都在格院定向招人。mscs bar 高于msee，msee 美本top 30的高gpa都有机会，mscs需要参考往年有没有学长学姐录取，没有的话不要头铁，是按照学校分配名额的
+按我的观察，MSEE 从清华录取的陆本同学不超过 5 人，北大、复旦、上交和浙大每所学校最多 2 人。
 
-MSEE一共录了120人，MSCS是150人（MSEE对陆本更友好，即便是cs申请者，可以选择ai track， 存在一些dp 证明中等985 也是能录取的。MSCS对海本申请更友好，不过需要是target school，比如清华贵系、ut、ubc、gatech这样的）
+我之前在 Open CS 上总结过，往年录取里比较有优势的条件有这么几个：
 
-## 代表性dp
-1. Penn State University ee+physics gpa 4.0，三年半ra经历
-2. 电科格拉斯哥学院本科ee， gpa3.95+, 微软实习
-3. iit本科女生，gpa 9.67/10, 2年RA经历，西门子实习
-4. 台大ee本科,gpa4.25/5, 两篇pub, 有小厂实习
-5. University of Maryland ee本科，gpa3.9+,tesla intern
-6. 天津大学ee本科，国奖,gpa3.9
-7. Purdue ee 本科，gpa4.0, 特斯拉硬件岗位一年半实习
-8. Vanderbilt University math+cs本科，gpa3.96, tencent intern 
-9. 北大本科女生，gpa 3.7+三封强推 
-10. top30 美本工科强校女生，gpa 4.0，两年本校科研经历 
-11. 陆本985本科女生，gpa 3.9+一篇论文产出 
-12. 中外合办女生，gpa 3.9(rk1)_+ MITACS research 实习
-13. 武汉大学physics本科，gpa 3.96，有小厂intern ，一篇物理顶刊
-14. 印度同学,iit ee本科, gpa 9.91/10 rk1,两段google intern, 三年本校RA经历
-15. ucla ee本科，gpa4.0， 有tesla intern
+- 女生，GPA 高。百分制成绩在 90 分以上就算高了，90 分并非硬性门槛。
+- 做 AI 科研，有实打实的顶会论文。
+- 跟海外导师有联系，能拿到有分量的推荐信。比如，来自莫纳什大学或 ETH 的一封强推，就可能帮你敲开 Stanford 的门。
 
+中外合办的背景也很加分。比如电子科大格拉斯哥学院每年都有不少同学拿到 Stanford MSEE 的录取，我甚至怀疑 MSEE 每年都在格院定向招人。
 
-## 找工数据
-认识的在stanford msee的同学无论在国内有没有实习在美国找实习都找的不错，有朋友之前通过系里的nvidia招聘邮件投递了一次，然后半个小时约了面试，堪比国内约面效率。
-oracle、nvidia非常喜欢招stanford的。
-1. psu ee本科上岸apple
-2. 天津大学ee本科，本科无intern ，上岸apple
-3. Vanderbilt University math+cs本科 上岸meta intern
-4. ucla ee本科 上岸aws intern
+我了解到的这批录取里，MSEE 一共录了 120 人，MSCS 录了 150 人。相比之下，MSEE 的录取门槛低一些，对陆本也更友好。即使本科读的是 CS，也可以申请 MSEE 的 AI 方向。往年就有中等 985 院校的同学被录取。美本排名前 30 的学校里，GPA 高的同学都有机会被 MSEE 录取。
 
-5. uw ee本科，入学前有Siemens Healthineers全职经历，2023年微软ee intern，2024年上岸微软ee全职。
+MSCS 对海本更友好，也更看重本科院校。常见的目标院校或院系有清华计算机系、UT、UBC、Georgia Tech 等。从往年的情况看，我觉得 MSCS 是按学校分配名额的。申请前最好先看看本校有没有学长学姐被录取过，如果从来没有，就别太头铁。
+
+## 代表性录取案例
+
+1. Penn State University 电子工程和物理学本科，GPA 4.0，做过三年半的 RA。
+2. 电子科大格拉斯哥学院电子工程本科，GPA 3.95+，有微软实习经历。
+3. IIT 本科女生，GPA 9.67/10，做过 2 年 RA，在西门子实习过。
+4. 台大电子工程本科，GPA 4.25/5，发表过两篇论文，有小厂实习经历。
+5. University of Maryland 电子工程本科，GPA 3.9+，有特斯拉实习经历。
+6. 天津大学电子工程本科，拿过国家奖学金，GPA 3.9。
+7. Purdue 电子工程本科，GPA 4.0，在特斯拉的硬件岗实习过一年半。
+8. Vanderbilt University 数学和 CS 本科，GPA 3.96，有腾讯实习经历。
+9. 北大本科女生，GPA 3.7+，有三封强推。
+10. 美本排名前 30 的工科强校女生，GPA 4.0，有两年本校科研经历。
+11. 陆本 985 院校女生，GPA 3.9+，发表过一篇论文。
+12. 中外合办项目女生，GPA 3.9，排名第一，有 Mitacs 科研实习经历。
+13. 武汉大学物理学本科，GPA 3.96，有小厂实习经历，在物理学顶刊发表过一篇论文。
+14. 印度同学，IIT 电子工程本科，GPA 9.91/10，排名第一，有两段 Google 实习经历，做过三年本校的 RA。
+15. UCLA 电子工程本科，GPA 4.0，有特斯拉实习经历。
+
+## 求职情况
+
+我认识的 Stanford MSEE 同学，不管之前在国内有没有实习过，在美国找实习都找得不错。有个朋友通过系里转发的 NVIDIA 招聘邮件投了简历，半小时后就收到了面试邀请，效率堪比国内。Oracle 和 NVIDIA 都很喜欢招 Stanford 的学生。
+
+1. Penn State University 电子工程本科，拿到 Apple 的 offer。
+2. 天津大学电子工程本科，本科期间没有实习经历，拿到 Apple 的 offer。
+3. Vanderbilt University 数学和 CS 本科，拿到 Meta 的实习 offer。
+4. UCLA 电子工程本科，拿到 AWS 的实习 offer。
+5. UW 电子工程本科，入学前在 Siemens Healthineers 做过全职工作，2023 年在微软电子工程岗实习，2024 年拿到微软电子工程岗的全职 offer。
