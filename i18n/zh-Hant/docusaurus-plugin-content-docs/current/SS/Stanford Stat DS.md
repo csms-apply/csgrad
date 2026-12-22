@@ -8,27 +8,32 @@ sidebar_label: "Stanford STATS DS"
 # Stanford STATS DS
 
 ## 項目介紹 {#项目介绍}
-stf ds有最好的教授，校園很漂亮，同學很牛（很多4+ yoe的同學在華爾街覺得有點累了重新回到校園讀書）科研質量非常棒，
-可以做很多交叉的research
 
-## 錄取bar和dp {#录取bar和dp}
-一屆的錄取人數大概50人
-基本都是美本，top 學校的top gpa(3.9+)，gre 330+這種的
-1. nyu ds+math本科，多段ta+ra經歷,gpa3.95
-2. ucla math+統計本科，gpa3.98，多段ds intern
-3. Georgetown University 運籌學本科，minor math,小廠ds intern
-4. 劍橋 經濟本科一等學位，半年qd經歷，有ds intern
-5. 電子科大統計本科，gpa3.95+, harvard 四個月research intern
-6. duke 統計本科，gpa3.97,多段mle intern
-7. ucb ds本科，gpa4.0,多段ds/mle intern
-8. ucla ds本科，gpa4.0, 兩年半ra經歷
-## 找工情況 {#找工情况}
-走mle和ds的佔據了大部分，當quant的很少，主要是icme那波人在搞，去jane或citdal的都是鳳毛麟角了。剩下的基本80%+都能去tech大廠(faang)，主流是ds崗位，還有部分會去當SWE
+Stanford DS 有一流的教授，校園很漂亮，同學也很牛。不少同學已經有 4 年以上的工作經驗，在華爾街幹累了，又回到校園讀書。這裡的科研水平很高，做跨學科研究的機會也很多。
 
-也有部分不想去大廠想去start up（主要stf鼓勵學生創業），會自己開公司或者加入初創公司
+## 錄取偏好和往年案例 {#录取偏好和往年案例}
 
-1. ucla統計本科，2024年碩士畢業，有apple和小廠 ds intern，2024年上岸QuantCo ds全職。
+一屆大概錄取 50 人，基本都是美本。常見的背景是本科名校、GPA 3.9+、GRE 330+。
+
+1. NYU 數據科學和數學本科，GPA 3.95，有多段 TA 和 RA 經歷。
+2. UCLA 數學和統計學本科，GPA 3.98，有多段 DS 實習經歷。
+3. Georgetown University 運籌學本科，輔修數學，有小廠 DS 實習經歷。
+4. 劍橋大學經濟學本科，一等學位，有半年 QD 工作經歷，也做過 DS 實習。
+5. 電子科大統計學本科，GPA 3.95+，在 Harvard 做過 4 個月的科研實習。
+6. Duke 統計學本科，GPA 3.97，有多段 MLE 實習經歷。
+7. UC Berkeley 數據科學本科，GPA 4.0，有多段 DS 和 MLE 實習經歷。
+8. UCLA 數據科學本科，GPA 4.0，做過兩年半的 RA。
+
+## 求職情況 {#求职情况}
+
+大多數同學走 MLE 和 DS 方向。做量化的很少，能去 Jane Street 或 Citadel 的更是鳳毛麟角。在 Stanford，做量化的主要還是 ICME 那批同學。
+
+不走量化的同學裡，有 80% 以上能去 FAANG 這類科技大廠，主要做 DS，也有一部分做 SWE。
+
+Stanford 很鼓勵學生創業。有些同學不想去大廠，就自己開公司，或者加入初創公司。
+
+1. UCLA 統計學本科，2024 年碩士畢業，曾在 Apple 和小廠做過 DS 實習，同年拿到 QuantCo 的 DS 全職 offer。
 
 ## 本校轉博 {#本校转博}
 
-統計系並沒有可以直轉phd的操作， 轉博很難很難
+統計系沒有直接轉博的途徑，想留在本系讀博非常難。

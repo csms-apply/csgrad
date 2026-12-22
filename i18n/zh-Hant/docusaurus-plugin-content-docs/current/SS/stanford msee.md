@@ -8,49 +8,63 @@ description: "Stanford MSEE 的軟件系統、機器學習方向如何選課？�
 # Stanford MSEE
 
 ## 項目介紹 {#项目介绍}
-Stanford 是CS四大`✅`，並且綜排top ,地處加州，近水樓臺先得月，找工作很方便。  
-當TA的話可以免學費並且每個月給3k刀工資，track選擇很自由，可以選成全軟的課表，比如CS229或者CS 245 Database Systems Principles，申請的時候會發一個問卷填track，有machine learning、software system，architecutre等等track。  
-錄取體感，陸本清華招生人數小於等於5人，北復交浙每個學校招收人數最多兩人。申請stanford需要交託福或雅思（IELTS Academic），託福不到109或雅思不到8，入學後要考 Stanford 的英語分級考試，可能被要求上語言課。中外合辦不能自動豁免語言成績，要本科全英文授課，或英語為母語，或過去10年內有連續2年以上英文工作/學習經歷才能免交。Stanford選課和畢業的track都很自由所以轉CS也很容易，別的課程也很多，比如網球和小提琴，或者1學分的語言課，cs本科的同學來到msee 幾乎可以全選CS的課，非常flexible
 
-中外合辦只有本科全英文授課才能waive語言要求。相比mscs錄取更友好。
+Stanford 是 CS 四大名校之一，綜合排名也很靠前。學校就在加州，找工作很方便。
 
-地理位置很優越，具體看圖。
+申請時會收到一份問卷，讓你填寫感興趣的方向，比如機器學習、軟件系統、計算機體系結構等。入學後選課和選擇畢業方向都很自由，想轉 CS 也比較容易。本科讀 CS 的同學可以把課表幾乎全排成 CS 課，走純軟件路線，比如選 CS 229 和 CS 245（Database Systems Principles）。除此之外，還可以選網球課、小提琴課，或者 1 學分的語言課。
+
+當 TA 可以免學費，每個月還有 3,000 美元的工資。
+
+申請 Stanford 需要提交託福或雅思學術類（IELTS Academic）成績。託福不到 109 分或雅思不到 8 分，入學後要參加 Stanford 的英語分級考試，之後可能還要上語言課。
+
+中外合辦項目的學生不能自動豁免語言成績。要憑本科學習經歷申請豁免，本科階段必須全英文授課。母語為英語，或者過去 10 年內有連續 2 年以上全英文工作或學習經歷的同學，也可以免交。
+
+從 Stanford 開車到幾家科技公司總部要多久，可以看下面這張圖。
 
 ![Stanford 到 Meta、Google、NVIDIA、Apple 总部的驾车路线图](/img/stanford-map.svg)
 
 ## 錄取偏好 {#录取偏好}
 
-這個項目應該算是陸本申請美國MSCS專業的上限了，基本屬於每一個申請者的抽獎校。每年申請者眾多，錄取者極少，錄取Stanford講緣分。
+對想去美國讀 CS 碩士的陸本同學來說，Stanford MSEE 應該算是能衝的最高一檔了。每年申請的人很多，能錄取的很少。對幾乎所有人來說，Stanford 都是抽獎校，能不能錄取還得看緣分。
 
-貼一個我post 到open cs上總結出來的描述：女生，高gpa(大於90即可，不強制)，ai pub(需要有實際的頂會產出)，海外connection（有海外比較強的推薦信會加很多分，比如有莫納什或者eth的很強的推薦信能把你送進去stanford ）。  
-如果是中外合辦的話，會有很大的加分，比如成電格拉斯哥學院每年都有不少的Stanford MSEE錄取，疑似每年MSEE都在格院定向招人。mscs bar 高於msee，msee 美本top 30的高gpa都有機會，mscs需要參考往年有沒有學長學姐錄取，沒有的話不要頭鐵，是按照學校分配名額的
+按我的觀察，MSEE 從清華錄取的陸本同學不超過 5 人，北大、復旦、上交和浙大每所學校最多 2 人。
 
-MSEE一共錄了120人，MSCS是150人（MSEE對陸本更友好，即便是cs申請者，可以選擇ai track， 存在一些dp 證明中等985 也是能錄取的。MSCS對海本申請更友好，不過需要是target school，比如清華貴系、ut、ubc、gatech這樣的）
+我之前在 Open CS 上總結過，往年錄取裡比較有優勢的條件有這麼幾個：
 
-## 代表性dp
-1. Penn State University ee+physics gpa 4.0，三年半ra經歷
-2. 電科格拉斯哥學院本科ee， gpa3.95+, 微軟實習
-3. iit本科女生，gpa 9.67/10, 2年RA經歷，西門子實習
-4. 臺大ee本科,gpa4.25/5, 兩篇pub, 有小廠實習
-5. University of Maryland ee本科，gpa3.9+,tesla intern
-6. 天津大學ee本科，國獎,gpa3.9
-7. Purdue ee 本科，gpa4.0, 特斯拉硬件崗位一年半實習
-8. Vanderbilt University math+cs本科，gpa3.96, tencent intern 
-9. 北大本科女生，gpa 3.7+三封強推 
-10. top30 美本工科強校女生，gpa 4.0，兩年本校科研經歷 
-11. 陸本985本科女生，gpa 3.9+一篇論文產出 
-12. 中外合辦女生，gpa 3.9(rk1)_+ MITACS research 實習
-13. 武漢大學physics本科，gpa 3.96，有小廠intern ，一篇物理頂刊
-14. 印度同學,iit ee本科, gpa 9.91/10 rk1,兩段google intern, 三年本校RA經歷
-15. ucla ee本科，gpa4.0， 有tesla intern
+- 女生，GPA 高。百分制成績在 90 分以上就算高了，90 分並非硬性門檻。
+- 做 AI 科研，有實打實的頂會論文。
+- 跟海外導師有聯繫，能拿到有分量的推薦信。比如，來自莫納什大學或 ETH 的一封強推，就可能幫你敲開 Stanford 的門。
 
+中外合辦的背景也很加分。比如電子科大格拉斯哥學院每年都有不少同學拿到 Stanford MSEE 的錄取，我甚至懷疑 MSEE 每年都在格院定向招人。
 
-## 找工數據 {#找工数据}
-認識的在stanford msee的同學無論在國內有沒有實習在美國找實習都找的不錯，有朋友之前通過系裡的nvidia招聘郵件投遞了一次，然後半個小時約了面試，堪比國內約面效率。
-oracle、nvidia非常喜歡招stanford的。
-1. psu ee本科上岸apple
-2. 天津大學ee本科，本科無intern ，上岸apple
-3. Vanderbilt University math+cs本科 上岸meta intern
-4. ucla ee本科 上岸aws intern
+我瞭解到的這批錄取裡，MSEE 一共錄了 120 人，MSCS 錄了 150 人。相比之下，MSEE 的錄取門檻低一些，對陸本也更友好。即使本科讀的是 CS，也可以申請 MSEE 的 AI 方向。往年就有中等 985 院校的同學被錄取。美本排名前 30 的學校裡，GPA 高的同學都有機會被 MSEE 錄取。
 
-5. uw ee本科，入學前有Siemens Healthineers全職經歷，2023年微軟ee intern，2024年上岸微軟ee全職。
+MSCS 對海本更友好，也更看重本科院校。常見的目標院校或院系有清華計算機系、UT、UBC、Georgia Tech 等。從往年的情況看，我覺得 MSCS 是按學校分配名額的。申請前最好先看看本校有沒有學長學姐被錄取過，如果從來沒有，就別太頭鐵。
+
+## 代表性錄取案例 {#代表性录取案例}
+
+1. Penn State University 電子工程和物理學本科，GPA 4.0，做過三年半的 RA。
+2. 電子科大格拉斯哥學院電子工程本科，GPA 3.95+，有微軟實習經歷。
+3. IIT 本科女生，GPA 9.67/10，做過 2 年 RA，在西門子實習過。
+4. 臺大電子工程本科，GPA 4.25/5，發表過兩篇論文，有小廠實習經歷。
+5. University of Maryland 電子工程本科，GPA 3.9+，有特斯拉實習經歷。
+6. 天津大學電子工程本科，拿過國家獎學金，GPA 3.9。
+7. Purdue 電子工程本科，GPA 4.0，在特斯拉的硬件崗實習過一年半。
+8. Vanderbilt University 數學和 CS 本科，GPA 3.96，有騰訊實習經歷。
+9. 北大本科女生，GPA 3.7+，有三封強推。
+10. 美本排名前 30 的工科強校女生，GPA 4.0，有兩年本校科研經歷。
+11. 陸本 985 院校女生，GPA 3.9+，發表過一篇論文。
+12. 中外合辦項目女生，GPA 3.9，排名第一，有 Mitacs 科研實習經歷。
+13. 武漢大學物理學本科，GPA 3.96，有小廠實習經歷，在物理學頂刊發表過一篇論文。
+14. 印度同學，IIT 電子工程本科，GPA 9.91/10，排名第一，有兩段 Google 實習經歷，做過三年本校的 RA。
+15. UCLA 電子工程本科，GPA 4.0，有特斯拉實習經歷。
+
+## 求職情況 {#求职情况}
+
+我認識的 Stanford MSEE 同學，不管之前在國內有沒有實習過，在美國找實習都找得不錯。有個朋友通過系裡轉發的 NVIDIA 招聘郵件投了簡歷，半小時後就收到了面試邀請，效率堪比國內。Oracle 和 NVIDIA 都很喜歡招 Stanford 的學生。
+
+1. Penn State University 電子工程本科，拿到 Apple 的 offer。
+2. 天津大學電子工程本科，本科期間沒有實習經歷，拿到 Apple 的 offer。
+3. Vanderbilt University 數學和 CS 本科，拿到 Meta 的實習 offer。
+4. UCLA 電子工程本科，拿到 AWS 的實習 offer。
+5. UW 電子工程本科，入學前在 Siemens Healthineers 做過全職工作，2023 年在微軟電子工程崗實習，2024 年拿到微軟電子工程崗的全職 offer。
