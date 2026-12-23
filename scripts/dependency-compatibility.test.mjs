@@ -37,3 +37,22 @@ test('spoofed RegExp flags and Date strings cannot inject worker code', () => {
     assert.equal(context.injected, false);
   }
 });
+
+test('博客内容可以解析、筛选并重新输出嵌套的 HTML', () => {
+  const $ = require('cheerio').load('<article><p>Yale <b>MSCS</b></p></article>');
+  assert.equal($('article > p').text(), 'Yale MSCS');
+  $('article b').remove();
+  assert.equal($('article').html(), '<p>Yale </p>');
+});
+
+test('构建错误信息仍可通过 RenderKid 渲染', () => {
+  const RenderKid = require('renderkid');
+  assert.match(new RenderKid().render('<b>Yale</b>'), /Yale/);
+});
+
+test('文档中的原始 HTML 可转换为节点', async () => {
+  const {raw} = await import('hast-util-raw');
+  const tree = raw({type: 'root', children: [{type: 'raw', value: '<p>耶鲁</p>'}]});
+  assert.equal(tree.children[0].tagName, 'p');
+  assert.equal(tree.children[0].children[0].value, '耶鲁');
+});
