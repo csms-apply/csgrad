@@ -43,8 +43,7 @@ research is not required。只看gpa、本科學校、toefl、gre
 
 找工層面，最大的硬傷就是隻有一年時間，而且不支持 CPT、不能做暑期實習。雖然項目可以申請延期半年（1.5 年），但國際生 1.5 年畢業按政策拿不到 OPT，相當於變相逼著你別延一學期；真想拉長戰線的話，得考慮一整年的 visiting student（變成兩年），這樣才有 OPT。好在耶魯的牌子在大多數 Tech 公司簡歷關都挺管用，比如算是 **Bloomberg** 的 target school，往年行情好時對 **Google、Meta、Amazon** 應該也算友好（只是碰上大廠 freeze 大家就都難），但在頂級大 Hedge Fund（比如 **Citadel、Two Sigma、Jane Street**）那兒不算核心 target，一些中小型 trading firm 還有機會。學校雖然有 Career Center 改簡歷，Career Fair 也很小，找工主要還是靠自己刷題、練 behavior、海投；不過小 community 的好處在這兒很明顯——同學之間不卷，校友也特別給力，系主任經常轉發校友的招聘郵件，往屆學長學姐都很樂意幫忙 refer，而且班裡有不少有工作經驗、因為沒抽中 H1B 回來重新讀 master 的同學，多和他們 connect 往往能挖到內推和實戰經驗。前幾年大環境不好時，有實習、全力衝秋招的朋友基本也都能拿到 OA 和麵試，不至於掛零，最後去向涵蓋 **Bloomberg、Oracle、TikTok**，以及 **Goldman Sachs、JPMorgan** 這類投行和一些中小廠，也有直接回國的。
 
-一般，主要是因為沒有美國實習，很難找ng，上岸主要靠tiktok和amazon撈人，24ng上岸率10%-15%，整體
-上來看不如同為一年制的UCB EECS MENG
+24ng上岸率10%-15%，整體上來看不如同為一年制的UCB EECS MENG
 
 一些上岸的dp:
 
