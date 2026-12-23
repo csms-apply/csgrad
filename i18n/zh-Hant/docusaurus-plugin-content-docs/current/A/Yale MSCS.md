@@ -55,6 +55,6 @@ research is not required。只看gpa、本科學校、toefl、gre
 
 ## 一年制和兩年制怎麼選？ {#一年制和两年制怎么选}
 
-一年制 General Track 以修課為主，想做科研也可以聯繫教授，通常得自己掏學費。兩年制 Thesis Track 要跟導師做科研、寫論文，學校提供學費獎學金，另外還發一筆小額生活津貼。
+一年制 General Track 以修課為主，想做科研也可以聯繫教授，通常得自己掏學費。兩年制 Thesis Track 要跟導師做科研、寫論文。四個學期都要擔任助教（Teaching Fellow），每週 20 小時，學校免全額學費，另發生活津貼。
 
 [兩年制項目詳情](../SS/Yale%20MSCS%202year.md) · [一年制往屆申請與求職記錄](../tutorial-basics/yale%20mscs%201%20year.md)

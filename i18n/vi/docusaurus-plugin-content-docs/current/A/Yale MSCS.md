@@ -51,6 +51,6 @@ Nhìn chung, chương trình phù hợp nhất với ba nhóm: **người cần 
 
 ## Chọn chương trình một năm hay hai năm?
 
-Hệ General Track một năm chủ yếu tập trung vào các môn học. Nếu muốn nghiên cứu, bạn có thể liên hệ với giáo sư. Học phí thường do bạn tự trả. Ở hệ Thesis Track hai năm, bạn làm nghiên cứu cùng giảng viên hướng dẫn và viết luận văn. Yale cấp học bổng học phí và một khoản trợ cấp sinh hoạt nhỏ.
+Hệ General Track một năm chủ yếu tập trung vào các môn học. Nếu muốn nghiên cứu, bạn có thể liên hệ với giáo sư. Học phí thường do bạn tự trả. Ở hệ Thesis Track hai năm, bạn làm nghiên cứu cùng giảng viên hướng dẫn và viết luận văn. Bạn làm trợ giảng 20 giờ mỗi tuần trong cả bốn học kỳ và được nhận học bổng toàn phần học phí cùng một khoản sinh hoạt phí.
 
 [Chi tiết chương trình hai năm](../SS/Yale%20MSCS%202year.md) · [Hồ sơ ứng tuyển và tìm việc của các khóa trước hệ một năm](../tutorial-basics/yale%20mscs%201%20year.md)

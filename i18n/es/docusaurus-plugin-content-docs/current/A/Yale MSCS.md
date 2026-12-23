@@ -51,6 +51,6 @@ En conjunto, el programa encaja especialmente bien con tres perfiles: **quienes 
 
 ## ¿Un año o dos?
 
-En el General Track de un año, lo principal son las clases. Si te interesa investigar, puedes hablar con un profesor. Por lo general, pagas la matrícula de tu bolsillo. En el Thesis Track de dos años, haces investigación con un tutor y escribes una tesis. Yale ofrece una beca de matrícula y una pequeña ayuda para gastos de manutención.
+En el General Track de un año, lo principal son las clases. Si te interesa investigar, puedes hablar con un profesor. Por lo general, pagas la matrícula de tu bolsillo. En el Thesis Track de dos años, haces investigación con un tutor y escribes una tesis. Durante los cuatro semestres, trabajas 20 horas semanales como asistente docente y recibes una beca que cubre toda la matrícula, además de un estipendio.
 
 [Detalles del programa de dos años](../SS/Yale%20MSCS%202year.md) · [Admisión y empleo de promociones anteriores del programa de un año](../tutorial-basics/yale%20mscs%201%20year.md)

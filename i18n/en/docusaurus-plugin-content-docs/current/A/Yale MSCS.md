@@ -51,6 +51,6 @@ Overall, I’d recommend the program most to **people looking to renew OPT who w
 
 ## Which track should you choose?
 
-The one-year General Track focuses on coursework. You can approach a professor about research, but you generally pay your own tuition. On the two-year Thesis Track, you do research with an adviser and write a thesis. Yale provides a tuition fellowship and a small living stipend.
+The one-year General Track focuses on coursework. You can approach a professor about research, but you generally pay your own tuition. On the two-year Thesis Track, you do research with an adviser and write a thesis. Students work as Teaching Fellows for 20 hours a week in all four semesters and receive a full tuition fellowship and a stipend.
 
 [Two-year program details](../SS/Yale%20MSCS%202year.md) · [Past applications and job searches in the one-year program](../tutorial-basics/yale%20mscs%201%20year.md)
