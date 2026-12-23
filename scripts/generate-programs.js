@@ -59,6 +59,7 @@ const SCHOOL_MAP = {
 
 // Keep identifiers already stored in users' tracker cards when a tier changes.
 const LEGACY_IDS = {
+  '/SS/yale-mscs-2year': 'ss-yale-university-mscs-2-year',
   '/A+/ucla-meng': 'bplus-ucla-meng',
   // 项目改名为 ECE PMP，id 保持不变
   '/A/uw-ece-pmp': 'a-university-of-washington-ee-pmp',
