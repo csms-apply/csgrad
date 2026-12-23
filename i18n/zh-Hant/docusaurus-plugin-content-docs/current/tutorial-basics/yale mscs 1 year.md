@@ -1,26 +1,33 @@
 ---
 slug: /A/yale-mscs-1-year
 title: "Yale MSCS 一年制（補充） 申請指南：課程與項目體驗"
-description: "Yale 一年制 MSCS 的補充介紹，記錄校園與理論方向、往年錄取成績要求，以及不同就業年份的找工經歷和案例。"
-sidebar_label: "Yale mscs 1 year"
+description: "整理 Yale 一年制 MSCS 往屆申請者的本科背景、成績和求職案例，說明不同年份的樣本能看出什麼。"
+sidebar_label: "Yale 一年制 MSCS 補充"
 ---
 
-# Yale mscs 1 year
-## 項目介紹 {#项目介绍}
-top 名校開的cs碩士很多都是一年制的項目，比如yale、ucb等等，開兩年制的要麼太難stf mscs/stf msee/cmu mscs，要麼不開比如mit eecs（想拿mit eecs master只有一種方法就是mit eecs phd drop out）。因此yale 算是很多國內cs小夥伴想圓夢top 10名校的選擇，yale 校園很好看，像霍格沃茨，yale cs theory 很強
+# Yale 一年制 MSCS 往屆申請與求職記錄 {#yale-一年制-mscs-往届申请与求职记录}
 
+如果你正在選項目，建議先看[一年制的課表、校園生活和秋招經歷](../A/Yale%20MSCS.md)，或者直接瞭解[兩年制的論文和助教要求](../SS/Yale%20MSCS%202year.md)。這一頁保留往屆同學整理的小樣本，方便對照自己的背景。
 
-## 錄取bar 和dp {#录取bar-和dp}
-yale 非常非常卡三維，根據民間dp, 實習不看，頂會paper 不看，簡歷只看三項。gpa>=3.8 gre>=328 toefl>=105（注：從24 fall, 25 fall開始，有存在gre 325 322錄取的dp，不過yale mscs是一個大型三維加權計算器的錄取本質沒有改變）,科研經歷沒有要求，官網上也明確說了：This is not a research degree, so research experience is not required.
+## 申請成績怎麼看？ {#申请成绩怎么看}
 
+早年的經驗帖裡經常出現一組數字：GPA 3.8、GRE 328、託福 105。到了 2024 和 2025 年秋季申請季，已經能看到 GRE 325 分、322 分的錄取案例。[耶魯計算機系](https://engineering.yale.edu/academic-study/departments/computer-science/graduate-study/master-science-program)也說明，標準化考試沒有硬性分數線。
 
-陸本bg主要是985（22年在浙大招了幾乎20個人），海本比較diverse，不過共同點是名校+高gpa
+陸本案例裡，985 高校的同學較多，浙大尤其常見。有同學回憶，2022 年有近 20 名浙大學生拿到錄取。另有往屆記錄把浙大計算機專業和浙大與 UIUC 合辦項目的學生合在一起統計，人數超過 20。兩種統計範圍不同，不能把人數相加。
 
-## 找工情況 {#找工情况}
-23年比較糟糕（當時根據身邊統計的dp，30多個人只上岸了兩個人），整體來看比較看年景，如果是找工情況好的年景可能好一點。不過和同樣為一年制項目的ucb eecs meng比起來並沒有顯著的優勢。推薦在國內有大段實習經歷/sde全職經歷的人來yale mscs一年制
+海本同學的學校分佈更廣，GPA 高是比較常見的特點。想做理論方向的同學也可以留意耶魯的計算機理論課程和研究組。
 
-1. 武漢大學cs本科3.89，字節跳動1年實習，yale 畢業後上岸🇺🇸tt
-2. ut cs本科，yale mscs畢業後上岸google
-3. ut cs本科，gpa 3.96, 微軟蘇州實習，yale mscs畢業後上岸databricks
-4. ucsd cs本科, 諾基亞三個月實習，yale mscs畢業後上岸IXL
+## 不同年份的找工經歷 {#不同年份的找工经历}
 
+2023 年，一位同學統計了身邊 30 多人的求職進展，當時只有兩人找到了工作。另一份針對 2024 屆應屆生的記錄估計，找到工作的比例在 10%–15% 左右。兩份記錄都缺少完整的跟蹤信息，不能當作全班最終就業率，也沒法據此判斷哪一屆找工更容易。
+
+往屆分享中，有人提到 TikTok 和 Amazon 給了不少面試機會。也有同學覺得，單看找工，Yale 和同樣只讀一年的 UC Berkeley EECS MEng 相比沒有明顯優勢。讀一年制之前，如果已經在國內做過較長時間的實習，或全職做過軟件開發，開學時就有具體的項目經歷可以拿去面試。
+
+## 往屆案例 {#往届案例}
+
+以下記錄與主頁面的案例可能有重合。
+
+1. 武漢大學 CS 本科，GPA 3.89，在字節跳動實習一年，畢業後去了 TikTok 美國團隊。
+2. UT CS 本科，畢業後去了 Google。
+3. UT CS 本科，GPA 3.96，在微軟蘇州實習過，畢業後去了 Databricks。
+4. UCSD CS 本科，在諾基亞實習 3 個月，畢業後去了 IXL。

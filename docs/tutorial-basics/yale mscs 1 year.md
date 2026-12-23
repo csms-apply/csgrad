@@ -1,6 +1,6 @@
 ---
 slug: /A/yale-mscs-1-year
-title: "Yale 一年制 MSCS 补充：往届申请与求职记录"
+title: "Yale MSCS 一年制（补充） 申请指南：课程与项目体验"
 description: "整理 Yale 一年制 MSCS 往届申请者的本科背景、成绩和求职案例，说明不同年份的样本能看出什么。"
 sidebar_label: "Yale 一年制 MSCS 补充"
 ---
