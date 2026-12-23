@@ -1,24 +1,33 @@
 ---
 slug: /A/yale-mscs-1-year
 title: "Yale MSCS One-Year (Supplement) Admissions Guide: Courses and Program Experience"
-description: "A separate account of Yale's one-year MSCS, focusing on GPA and test-score patterns, the campus and theory group, and cohort job-search experiences."
-sidebar_label: "Yale MSCS 1 Year"
+description: "What small samples from past cohorts tell us about undergraduate backgrounds, grades, test scores and job searches in Yale’s one-year MSCS."
+sidebar_label: "Yale One-Year MSCS Supplement"
 ---
 
-# Yale MSCS 1 Year
+# Yale’s One-Year MSCS: Past Applications and Job Searches
 
-## Program Overview
-Many CS master's programs at top universities are one-year programs, such as Yale and UC Berkeley. The ones that offer two-year programs are either extremely hard to get into (Stanford MSCS / Stanford MSEE / CMU MSCS) or simply don't exist — for example, MIT EECS (the only way to get an MIT EECS master's is to drop out of the MIT EECS PhD program). Therefore, Yale is a popular choice for many CS students in China who want to fulfill their dream of attending a top-10 university. Yale's campus is beautiful, resembling Hogwarts, and Yale's CS theory group is very strong.
+If you’re comparing programs, start with [courses, campus life and fall recruiting in the one-year track](../A/Yale%20MSCS.md) or read about [thesis and teaching requirements in the two-year track](../SS/Yale%20MSCS%202year.md). This page collects small samples from past students so you can compare their backgrounds with yours.
 
-## Admission Preferences & Representative Data Points
-Yale places extremely heavy emphasis on hard metrics. According to community-reported data points, internships are not considered, top-conference papers are not considered — only three items on your resume matter: GPA >= 3.8, GRE >= 328, TOEFL >= 105. (Note: Starting from Fall 2024 and Fall 2025 admission cycles, there have been data points of admits with GRE scores of 325 or 322. However, the fundamental nature of Yale MSCS admissions as a large-scale weighted metrics calculator has not changed.) There is no research experience requirement; the official website also explicitly states: "This is not a research degree, so research experience is not required."
+## How should you interpret past scores?
 
-Admitted students from mainland China mostly come from 985 universities (in 2022, Yale admitted nearly 20 students from Zhejiang University alone). International undergrads are more diverse, but the common theme is a prestigious university + high GPA.
+Three numbers often came up in early admissions posts: a 3.8 GPA, a GRE score of 328 and a TOEFL score of 105. By the fall 2024 and fall 2025 admissions cycles, applicants reported getting in with GRE scores of 325 and 322. [Yale’s Computer Science Department](https://engineering.yale.edu/academic-study/departments/computer-science/graduate-study/master-science-program) also says it has no absolute cutoffs for standardized tests.
 
-## Job Outcomes & Data Points
-2023 was quite rough (based on data points from people around me, out of over 30 students, only two landed jobs). Overall, outcomes depend heavily on the job market conditions in a given year — a better market means better results. However, compared to UC Berkeley EECS MEng, which is also a one-year program, Yale MSCS does not have a significant advantage. It is recommended for people who already have substantial internship experience or full-time SDE experience in China before coming to Yale MSCS.
+Among students who earned their bachelor’s degrees in mainland China, many came from Project 985 universities, especially Zhejiang University. One student recalled that nearly 20 students from Zhejiang University received offers in 2022. A separate account counted more than 20 students across Zhejiang University’s CS major and its joint program with UIUC. The two counts cover different groups and shouldn’t be added together.
 
-1. Wuhan University CS undergrad, GPA 3.89, one year of internship at ByteDance — landed at TikTok in the US after graduating from Yale
-2. UT CS undergrad — landed at Google after graduating from Yale MSCS
-3. UT CS undergrad, GPA 3.96, internship at Microsoft Suzhou — landed at Databricks after graduating from Yale MSCS
-4. UCSD CS undergrad, three-month internship at Nokia — landed at IXL after graduating from Yale MSCS
+Students who studied outside mainland China came from a wider range of universities, but high GPAs were common. If you’re interested in theory, take a look at Yale’s theoretical computer science courses and research groups.
+
+## Job searches across graduating classes
+
+In 2023, one student checked in on more than 30 people they knew. Only two had found jobs at that point. Another account estimated that about 10%–15% of the class of 2024 had found work. Neither account followed everyone through the end of their search, so these figures can’t tell us the final employment rate for either class or which year had an easier job market.
+
+Some former students mentioned getting plenty of interview opportunities at TikTok and Amazon. Others felt Yale offered no clear recruiting advantage over UC Berkeley’s one-year EECS MEng. If you’ve already done a long internship or worked full-time in software development in China, you’ll have concrete projects to discuss in interviews as soon as classes start.
+
+## Past student profiles
+
+Some of these examples may also appear on the main program page.
+
+1. CS at Wuhan University, GPA 3.89. Interned at ByteDance for a year and joined TikTok’s US team after graduation.
+2. CS at UT. Joined Google after graduation.
+3. CS at UT, GPA 3.96. Interned at Microsoft in Suzhou and joined Databricks after graduation.
+4. CS at UCSD. Interned at Nokia for three months and joined IXL after graduation.
