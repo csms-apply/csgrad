@@ -33,6 +33,11 @@ test('every language serves each document at the same English slug', () => {
   for (const slug of Object.values(expected)) assert.match(slug, /^(\/(SSS|SS|S|A\+|A|A-|B\+|B|B-|C\+))?\/[a-z0-9/-]+$/, slug);
 });
 
+test('耶鲁两年制项目改用中文标题后仍沿用原申请记录编号', () => {
+  const yale = programs.find(program => program.slug === '/SS/yale-mscs-2year');
+  assert.equal(yale.id, 'ss-yale-university-mscs-2-year');
+});
+
 test('UCLA follows the current tier while existing tracker IDs remain stable', () => {
   const ucla = programs.find(program => program.id === 'bplus-ucla-meng');
   assert.equal(ucla.tier, 'A+');
