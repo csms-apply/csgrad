@@ -1,11 +1,47 @@
 ---
 slug: yale-mscs
-description: "Yale MSCS 一年制和两年制怎么选？结合往届学生的课表、秋招经历和校园生活，比较课程、论文、助教、资助和暑期实习安排。"
-title: "Yale 一年制 MSCS 申请指南：选课、秋招与校园生活"
+description: "Yale 一年制 MSCS 的录取偏好与找工情况，附 GPA、语言成绩和毕业去向案例，并讨论推迟入学与实习安排需要考虑的问题。"
+title: "Yale MSCS 一年制 申请指南：课程与项目体验"
 sidebar_label: "Yale MSCS 1 year"
 ---
 
-# Yale 一年制 MSCS
+# Yale MSCS 1 year
+
+## 项目介绍
+Yale牌子顶中顶，MSCS 1year可以defer一个学期或者一年
+
+如果是美本的同学可以尝试
+defer一个学期然后spring入学拿cpt，因此解决了之前常见的一年制项目没法实习的弊端，详细操作请参照[Spring 入学如何拿CPT](../useful_docs/Spring%20入学如何拿CPT.md)，
+具体CPT批的细节需要和学校double check。
+
+
+## 录取bar和dp
+大号三维加权计算器，往年GRE严格卡328，最近几年有放缓迹象，有325录取的dp
+，浙大友好学校，往年cs+浙大uiuc合办能有20多个录取，不看实习不看科研，官方明确说了
+research is not required。只看gpa、本科学校、toefl、gre
+
+1. 美本top 100 cs gpa 3.92
+2. wisc cs+math 本科,gpa 3.9
+3. University of Hartford ce gpa 3.97
+4. uiuc math+cs, gpa 3.91
+5. ucsb cs本科gpa4.0, 有多段国内小厂实习
+6. nyu cs本科gpa3.95, gre332
+7. uw cs本科 gpa3.9
+
+## 找工情况
+一般，主要是因为没有美国实习，很难找ng，上岸主要靠tiktok和amazon捞人，24ng上岸率10%-15%，整体
+上来看不如同为一年制的UCB EECS MENG
+
+一些上岸的dp:
+1. 武汉大学cs本科，tiktok国内一年实习，毕业上岸tiktok ng
+2. 武汉大学软件工程本科，蚂蚁四个月实习，上岸2 sigma
+3. Tulane University math+cs本科无实习，上岸小厂
+4. nyu 本科有百度实习，上岸aws ng
+5. uw cs本科 有aws intern，上岸doordash ng
+6. waterloo本科，有加拿大小厂4个月实习，上岸google ng
+7. yale cs本科，有3年创业经历和小厂实习，上岸google ng
+
+## 一年制就读体验
 
 耶鲁的 MSCS 有 2023 年新开的 2 年制 Thesis Track，不过大家申请和讨论最多的还是传统的 **1 年制 General Track（9 月入学、次年 5 月毕业，偏就业导向）**。这一届大概 40 多人，至少 30 多个都是中国人，美本和陆本大概五五或六四开——美本来源很杂，Top 10 到 Top 60 都有（主力基本在 Top 30 左右，比如 UCB、UMich、NYU、UIUC 这类）；陆本多是浙大以及同档次的 985（比如上交、复旦、南大等），整体看都是高三维（GPA + GRE）选手，也有不少手握 CMU MCDS、哥大 MSCS、UIUC MCS 等 offer 最后选了耶鲁的。很多人选这儿图的就是藤校牌子硬、人少没 peer pressure、学费在当时申请的所有项目里最便宜，一年省时省力。
 
@@ -19,32 +55,6 @@ sidebar_label: "Yale MSCS 1 year"
 
 ## 一年制和两年制怎么选？
 
-| 关心的问题 | 一年制（授课方向） | 两年制（论文方向） |
-| --- | --- | --- |
-| 课怎么排？ | 通常两个学期修完 8 门课，持学生签证的同学每学期修 4 门 | 通常修 6 门课，第一年每学期 2 门，第二年每学期 1 门 |
-| 要做科研吗？ | 不要求写论文。找到愿意指导的教授并获批后，独立项目可以算一门课 | 第一年找论文导师，第二年主要做研究、写论文 |
-| 要当助教吗？ | 不是毕业要求。第一学期成绩好的全日制学生，第二学期有机会申请少量岗位 | 四个学期都要当助教，每周 20 小时，申请时要证明英语能力符合教学要求 |
-| 学费怎么解决？ | 通常自费。常规每周 10 小时的助教岗有津贴，不免学费 | 有学费奖学金和少量生活津贴 |
-| 中间有暑假吗？ | 秋季入学、次年春季毕业，两个学期之间只有寒假 | 两学年之间有暑假，但不能据此认定可以用 CPT 实习 |
+一年制 General Track 以修课为主，想做科研也可以联系教授，通常得自己掏学费。两年制 Thesis Track 要跟导师做科研、写论文，学校提供学费奖学金，另外还发一笔小额生活津贴。
 
 [两年制项目详情](../SS/Yale%20MSCS%202year.md) · [一年制往届申请与求职记录](../tutorial-basics/yale%20mscs%201%20year.md)
-
-## 往届录取案例
-
-1. 美国排名前 100 的大学，CS 本科，GPA 3.92。
-2. Wisc 计算机和数学本科，GPA 3.9。
-3. University of Hartford 计算机工程本科，GPA 3.97。
-4. UIUC 数学和计算机本科，GPA 3.91。
-5. UCSB CS 本科，GPA 4.0，有多段国内小厂实习经历。
-6. NYU CS 本科，GPA 3.95，GRE 332。
-7. UW CS 本科，GPA 3.9。
-
-## 往届求职案例
-
-1. 武汉大学 CS 本科，曾在 TikTok 国内团队实习一年，毕业后入职 TikTok。
-2. 武汉大学软件工程本科，在蚂蚁实习 4 个月，毕业后去了 Two Sigma。
-3. Tulane University 数学和计算机本科，没有实习经历，毕业后去了小厂。
-4. NYU 本科，有百度实习经历，毕业后去了 AWS。
-5. UW CS 本科，在 AWS 实习过，毕业后去了 DoorDash。
-6. Waterloo 本科，在加拿大小厂实习 4 个月，毕业后去了 Google。
-7. Yale CS 本科，有三年创业经历和小厂实习经历，毕业后去了 Google。

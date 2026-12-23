@@ -1,11 +1,43 @@
 ---
 slug: yale-mscs
-description: "Nên chọn MSCS Yale một năm hay hai năm? Từ thời khóa biểu, trải nghiệm tìm việc mùa thu và cuộc sống trong trường của các khóa trước, cùng so sánh môn học, luận văn, trợ giảng, hỗ trợ tài chính và thực tập hè."
-title: "Hướng dẫn ứng tuyển MSCS Yale một năm: chọn môn, tìm việc mùa thu và cuộc sống trong trường"
-sidebar_label: "Yale MSCS 1 năm"
+description: "Yale MSCS một năm ưu tiên hồ sơ thế nào và tìm việc ra sao, kèm các ví dụ về GPA, điểm ngoại ngữ và nơi làm việc sau tốt nghiệp, cùng những điều cần cân nhắc khi hoãn nhập học và sắp xếp thực tập."
+sidebar_label: "Yale MSCS 1 year"
+title: "Hướng dẫn ứng tuyển Yale MSCS một năm: môn học và trải nghiệm chương trình"
 ---
 
-# MSCS Yale một năm
+# Yale MSCS 1 year
+
+## Tổng quan chương trình
+Thương hiệu Yale thuộc hàng đỉnh. MSCS 1-year cho phép hoãn nhập học một học kỳ hoặc một năm.
+
+Nếu bạn tốt nghiệp đại học ở Mỹ, bạn có thể thử hoãn một học kỳ và nhập học vào kỳ Spring để lấy CPT, giải quyết vấn đề thường gặp là chương trình một năm không cho đi thực tập. Các bước chi tiết xem tại [Cách lấy CPT khi nhập học kỳ Spring](../useful_docs/Spring%20入学如何拿CPT.md). Chi tiết cụ thể về việc duyệt CPT nên hỏi lại trường cho chắc.
+
+
+## Ngưỡng trúng tuyển và Data Points
+Về cơ bản là một cỗ máy tính điểm có trọng số cho bộ ba chỉ số (GPA, ngoại ngữ, GRE). Những năm trước GRE bị cắt cứng ở mức 328. Gần đây có dấu hiệu nới lỏng, đã có data point 325 vẫn trúng tuyển.
+ZJU là trường "feeder" (nguồn tuyển quen thuộc): những năm trước riêng CS + chương trình liên kết ZJU-UIUC có thể có hơn 20 người trúng tuyển. Thực tập và nghiên cứu không được tính đến. Chương trình nói rõ là "không yêu cầu nghiên cứu". Họ chỉ xem GPA, trường đại học, TOEFL và GRE.
+
+1. Cử nhân ở Mỹ, top 100, CS, GPA 3.92
+2. Cử nhân UW-Madison CS+Math, GPA 3.9
+3. University of Hartford CE, GPA 3.97
+4. UIUC Math+CS, GPA 3.91
+5. Cử nhân UCSB CS, GPA 4.0, nhiều kỳ thực tập ở công ty nhỏ tại Trung Quốc
+6. Cử nhân NYU CS, GPA 3.95, GRE 332
+7. Cử nhân UW CS, GPA 3.9
+
+## Kết quả việc làm và Data Points
+Ở mức trung bình, chủ yếu vì không có kinh nghiệm thực tập tại Mỹ thì rất khó tìm vị trí new grad. Việc làm chủ yếu nhờ đợt tuyển của TikTok và Amazon. Tỷ lệ có việc new grad năm 2024 là 10%-15%. Nhìn chung không bằng UCB EECS MEng, cũng là chương trình một năm.
+
+Một số data point đã có việc:
+1. Cử nhân Wuhan University CS, thực tập TikTok ở Trung Quốc một năm, tốt nghiệp là nhận ngay new grad TikTok
+2. Cử nhân Wuhan University Software Engineering, thực tập bốn tháng ở Ant Group, vào 2 Sigma
+3. Cử nhân Tulane University Math+CS, không có thực tập, vào một công ty nhỏ
+4. Cử nhân NYU, từng thực tập ở Baidu, nhận new grad AWS
+5. Cử nhân UW CS, từng thực tập ở AWS, nhận new grad DoorDash
+6. Cử nhân Waterloo, thực tập bốn tháng ở công ty nhỏ tại Canada, nhận new grad Google
+7. Cử nhân Yale CS, ba năm kinh nghiệm startup và thực tập ở công ty nhỏ, nhận new grad Google
+
+## Trải nghiệm học chương trình một năm
 
 MSCS của Yale có thêm Thesis Track hai năm từ năm 2023, nhưng hướng được nhiều người ứng tuyển và bàn luận nhất vẫn là **General Track một năm truyền thống (nhập học tháng 9, tốt nghiệp tháng 5 năm sau, thiên về đi làm)**. Khóa này có hơn 40 người, trong đó hơn 30 người là người Trung Quốc. Tỷ lệ giữa nhóm học đại học ở Mỹ và nhóm học ở Trung Quốc đại lục vào khoảng 50/50 hoặc 60/40. Nhóm học ở Mỹ đến từ đủ loại trường, từ top 10 đến top 60 (chủ yếu quanh top 30, như UCB, UMich, NYU, UIUC). Nhóm học ở đại lục đa số đến từ Đại học Chiết Giang và các trường thuộc nhóm 985 cùng tầm (như Giao thông Thượng Hải, Phúc Đán, Nam Kinh). Nhìn chung, mọi người đều có điểm đầu vào cao (GPA và GRE). Cũng có khá nhiều người nhận được thư mời từ MCDS của CMU, MSCS của Columbia, MCS của UIUC mà cuối cùng vẫn chọn Yale. Nhiều người chọn trường vì danh tiếng Ivy League, khóa ít người nên không bị áp lực đồng trang lứa, học phí lại thấp nhất trong số các chương trình họ từng ứng tuyển lúc đó. Học một năm tiết kiệm cả thời gian lẫn công sức.
 
@@ -19,32 +51,6 @@ Nhìn chung, chương trình phù hợp nhất với ba nhóm: **người cần 
 
 ## Chọn chương trình một năm hay hai năm?
 
-| Câu hỏi | Một năm (hướng học môn) | Hai năm (hướng luận văn) |
-| --- | --- | --- |
-| Lịch học ra sao? | Thường học 8 môn trong hai học kỳ, sinh viên có thị thực du học học 4 môn mỗi kỳ | Thường học 6 môn, năm đầu mỗi kỳ 2 môn, năm hai mỗi kỳ 1 môn |
-| Có phải nghiên cứu không? | Không bắt buộc viết luận văn. Nếu tìm được giáo sư hướng dẫn và được phê duyệt, dự án độc lập có thể tính là một môn | Năm đầu tìm giáo sư hướng dẫn luận văn, năm hai chủ yếu nghiên cứu và viết luận văn |
-| Có phải làm trợ giảng không? | Không phải điều kiện tốt nghiệp. Sinh viên toàn thời gian có điểm tốt kỳ đầu có thể ứng tuyển vào một số ít vị trí ở kỳ hai | Phải làm trợ giảng cả bốn học kỳ, 20 giờ mỗi tuần. Khi ứng tuyển phải chứng minh trình độ tiếng Anh đáp ứng yêu cầu giảng dạy |
-| Học phí thế nào? | Thường tự túc. Vị trí trợ giảng thông thường 10 giờ mỗi tuần có phụ cấp, không miễn học phí | Có học bổng học phí và một khoản nhỏ hỗ trợ sinh hoạt |
-| Có kỳ nghỉ hè ở giữa không? | Nhập học mùa thu, tốt nghiệp mùa xuân năm sau, giữa hai học kỳ chỉ có kỳ nghỉ đông | Có nghỉ hè giữa hai năm học, nhưng không thể vì vậy mà mặc định được dùng CPT để thực tập |
+Hệ General Track một năm chủ yếu tập trung vào các môn học. Nếu muốn nghiên cứu, bạn có thể liên hệ với giáo sư. Học phí thường do bạn tự trả. Ở hệ Thesis Track hai năm, bạn làm nghiên cứu cùng giảng viên hướng dẫn và viết luận văn. Yale cấp học bổng học phí và một khoản trợ cấp sinh hoạt nhỏ.
 
 [Chi tiết chương trình hai năm](../SS/Yale%20MSCS%202year.md) · [Hồ sơ ứng tuyển và tìm việc của các khóa trước hệ một năm](../tutorial-basics/yale%20mscs%201%20year.md)
-
-## Hồ sơ trúng tuyển các khóa trước
-
-1. Cử nhân CS tại một trường thuộc top 100 ở Mỹ, GPA 3.92.
-2. Cử nhân CS và Toán tại Wisc, GPA 3.9.
-3. Cử nhân Kỹ thuật máy tính tại University of Hartford, GPA 3.97.
-4. Cử nhân Toán và CS tại UIUC, GPA 3.91.
-5. Cử nhân CS tại UCSB, GPA 4.0, từng thực tập nhiều đợt tại các công ty nhỏ ở Trung Quốc.
-6. Cử nhân CS tại NYU, GPA 3.95, GRE 332.
-7. Cử nhân CS tại UW, GPA 3.9.
-
-## Kết quả tìm việc của các khóa trước
-
-1. Cử nhân CS tại Đại học Vũ Hán, thực tập một năm ở nhóm TikTok tại Trung Quốc, tốt nghiệp vào TikTok.
-2. Cử nhân Kỹ thuật phần mềm tại Đại học Vũ Hán, thực tập 4 tháng tại Ant Group, tốt nghiệp vào Two Sigma.
-3. Cử nhân Toán và CS tại Tulane University, chưa từng thực tập, tốt nghiệp vào một công ty nhỏ.
-4. Tốt nghiệp đại học tại NYU, từng thực tập tại Baidu, tốt nghiệp thạc sĩ vào AWS.
-5. Cử nhân CS tại UW, từng thực tập tại AWS, tốt nghiệp vào DoorDash.
-6. Tốt nghiệp đại học tại Waterloo, thực tập 4 tháng tại một công ty nhỏ ở Canada, tốt nghiệp thạc sĩ vào Google.
-7. Cử nhân CS tại Yale, có ba năm kinh nghiệm khởi nghiệp và từng thực tập ở công ty nhỏ, tốt nghiệp vào Google.

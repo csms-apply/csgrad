@@ -1,11 +1,47 @@
 ---
 slug: yale-mscs
-description: "Yale MSCS 一年制和兩年制怎麼選？結合往屆學生的課表、秋招經歷和校園生活，比較課程、論文、助教、資助和暑期實習安排。"
-title: "Yale 一年制 MSCS 申請指南：選課、秋招與校園生活"
+description: "Yale 一年制 MSCS 的錄取偏好與找工情況，附 GPA、語言成績和畢業去向案例，並討論推遲入學與實習安排需要考慮的問題。"
+title: "Yale MSCS 一年制 申請指南：課程與項目體驗"
 sidebar_label: "Yale MSCS 1 year"
 ---
 
-# Yale 一年制 MSCS
+# Yale MSCS 1 year
+
+## 項目介紹 {#项目介绍}
+Yale牌子頂中頂，MSCS 1year可以defer一個學期或者一年
+
+如果是美本的同學可以嘗試
+defer一個學期然後spring入學拿cpt，因此解決了之前常見的一年制項目沒法實習的弊端，詳細操作請參照[Spring 入學如何拿CPT](../useful_docs/Spring%20入学如何拿CPT.md)，
+具體CPT批的細節需要和學校double check。
+
+
+## 錄取bar和dp {#录取bar和dp}
+大號三維加權計算器，往年GRE嚴格卡328，最近幾年有放緩跡象，有325錄取的dp
+，浙大友好學校，往年cs+浙大uiuc合辦能有20多個錄取，不看實習不看科研，官方明確說了
+research is not required。只看gpa、本科學校、toefl、gre
+
+1. 美本top 100 cs gpa 3.92
+2. wisc cs+math 本科,gpa 3.9
+3. University of Hartford ce gpa 3.97
+4. uiuc math+cs, gpa 3.91
+5. ucsb cs本科gpa4.0, 有多段國內小廠實習
+6. nyu cs本科gpa3.95, gre332
+7. uw cs本科 gpa3.9
+
+## 找工情況 {#找工情况}
+一般，主要是因為沒有美國實習，很難找ng，上岸主要靠tiktok和amazon撈人，24ng上岸率10%-15%，整體
+上來看不如同為一年制的UCB EECS MENG
+
+一些上岸的dp:
+1. 武漢大學cs本科，tiktok國內一年實習，畢業上岸tiktok ng
+2. 武漢大學軟件工程本科，螞蟻四個月實習，上岸2 sigma
+3. Tulane University math+cs本科無實習，上岸小廠
+4. nyu 本科有百度實習，上岸aws ng
+5. uw cs本科 有aws intern，上岸doordash ng
+6. waterloo本科，有加拿大小廠4個月實習，上岸google ng
+7. yale cs本科，有3年創業經歷和小廠實習，上岸google ng
+
+## 一年制就讀體驗 {#一年制就读体验}
 
 耶魯的 MSCS 有 2023 年新開的 2 年制 Thesis Track，不過大家申請和討論最多的還是傳統的 **1 年制 General Track（9 月入學、次年 5 月畢業，偏就業導向）**。這一屆大概 40 多人，至少 30 多個都是中國人，美本和陸本大概五五或六四開——美本來源很雜，Top 10 到 Top 60 都有（主力基本在 Top 30 左右，比如 UCB、UMich、NYU、UIUC 這類）；陸本多是浙大以及同檔次的 985（比如上交、復旦、南大等），整體看都是高三維（GPA + GRE）選手，也有不少手握 CMU MCDS、哥大 MSCS、UIUC MCS 等 offer 最後選了耶魯的。很多人選這兒圖的就是藤校牌子硬、人少沒 peer pressure、學費在當時申請的所有項目裡最便宜，一年省時省力。
 
@@ -19,32 +55,6 @@ sidebar_label: "Yale MSCS 1 year"
 
 ## 一年制和兩年制怎麼選？ {#一年制和两年制怎么选}
 
-| 關心的問題 | 一年制（授課方向） | 兩年制（論文方向） |
-| --- | --- | --- |
-| 課怎麼排？ | 通常兩個學期修完 8 門課，持學生簽證的同學每學期修 4 門 | 通常修 6 門課，第一年每學期 2 門，第二年每學期 1 門 |
-| 要做科研嗎？ | 不要求寫論文。找到願意指導的教授並獲批後，獨立項目可以算一門課 | 第一年找論文導師，第二年主要做研究、寫論文 |
-| 要當助教嗎？ | 不是畢業要求。第一學期成績好的全日制學生，第二學期有機會申請少量崗位 | 四個學期都要當助教，每週 20 小時，申請時要證明英語能力符合教學要求 |
-| 學費怎麼解決？ | 通常自費。常規每週 10 小時的助教崗有津貼，不免學費 | 有學費獎學金和少量生活津貼 |
-| 中間有暑假嗎？ | 秋季入學、次年春季畢業，兩個學期之間只有寒假 | 兩學年之間有暑假，但不能據此認定可以用 CPT 實習 |
+一年制 General Track 以修課為主，想做科研也可以聯繫教授，通常得自己掏學費。兩年制 Thesis Track 要跟導師做科研、寫論文，學校提供學費獎學金，另外還發一筆小額生活津貼。
 
 [兩年制項目詳情](../SS/Yale%20MSCS%202year.md) · [一年制往屆申請與求職記錄](../tutorial-basics/yale%20mscs%201%20year.md)
-
-## 往屆錄取案例 {#往届录取案例}
-
-1. 美國排名前 100 的大學，CS 本科，GPA 3.92。
-2. Wisc 計算機和數學本科，GPA 3.9。
-3. University of Hartford 計算機工程本科，GPA 3.97。
-4. UIUC 數學和計算機本科，GPA 3.91。
-5. UCSB CS 本科，GPA 4.0，有多段國內小廠實習經歷。
-6. NYU CS 本科，GPA 3.95，GRE 332。
-7. UW CS 本科，GPA 3.9。
-
-## 往屆求職案例 {#往届求职案例}
-
-1. 武漢大學 CS 本科，曾在 TikTok 國內團隊實習一年，畢業後入職 TikTok。
-2. 武漢大學軟件工程本科，在螞蟻實習 4 個月，畢業後去了 Two Sigma。
-3. Tulane University 數學和計算機本科，沒有實習經歷，畢業後去了小廠。
-4. NYU 本科，有百度實習經歷，畢業後去了 AWS。
-5. UW CS 本科，在 AWS 實習過，畢業後去了 DoorDash。
-6. Waterloo 本科，在加拿大小廠實習 4 個月，畢業後去了 Google。
-7. Yale CS 本科，有三年創業經歷和小廠實習經歷，畢業後去了 Google。

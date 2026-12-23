@@ -1,33 +1,26 @@
 ---
 slug: /A/yale-mscs-1-year
 title: "Yale MSCS 一年制（补充） 申请指南：课程与项目体验"
-description: "整理 Yale 一年制 MSCS 往届申请者的本科背景、成绩和求职案例，说明不同年份的样本能看出什么。"
-sidebar_label: "Yale 一年制 MSCS 补充"
+description: "Yale 一年制 MSCS 的补充介绍，记录校园与理论方向、往年录取成绩要求，以及不同就业年份的找工经历和案例。"
+sidebar_label: "Yale mscs 1 year"
 ---
 
-# Yale 一年制 MSCS 往届申请与求职记录
+# Yale mscs 1 year
+## 项目介绍
+top 名校开的cs硕士很多都是一年制的项目，比如yale、ucb等等，开两年制的要么太难stf mscs/stf msee/cmu mscs，要么不开比如mit eecs（想拿mit eecs master只有一种方法就是mit eecs phd drop out）。因此yale 算是很多国内cs小伙伴想圆梦top 10名校的选择，yale 校园很好看，像霍格沃茨，yale cs theory 很强
 
-如果你正在选项目，建议先看[一年制的课表、校园生活和秋招经历](../A/Yale%20MSCS.md)，或者直接了解[两年制的论文和助教要求](../SS/Yale%20MSCS%202year.md)。这一页保留往届同学整理的小样本，方便对照自己的背景。
 
-## 申请成绩怎么看？
+## 录取bar 和dp
+yale 非常非常卡三维，根据民间dp, 实习不看，顶会paper 不看，简历只看三项。gpa>=3.8 gre>=328 toefl>=105（注：从24 fall, 25 fall开始，有存在gre 325 322录取的dp，不过yale mscs是一个大型三维加权计算器的录取本质没有改变）,科研经历没有要求，官网上也明确说了：This is not a research degree, so research experience is not required.
 
-早年的经验帖里经常出现一组数字：GPA 3.8、GRE 328、托福 105。到了 2024 和 2025 年秋季申请季，已经能看到 GRE 325 分、322 分的录取案例。[耶鲁计算机系](https://engineering.yale.edu/academic-study/departments/computer-science/graduate-study/master-science-program)也说明，标准化考试没有硬性分数线。
 
-陆本案例里，985 高校的同学较多，浙大尤其常见。有同学回忆，2022 年有近 20 名浙大学生拿到录取。另有往届记录把浙大计算机专业和浙大与 UIUC 合办项目的学生合在一起统计，人数超过 20。两种统计范围不同，不能把人数相加。
+陆本bg主要是985（22年在浙大招了几乎20个人），海本比较diverse，不过共同点是名校+高gpa
 
-海本同学的学校分布更广，GPA 高是比较常见的特点。想做理论方向的同学也可以留意耶鲁的计算机理论课程和研究组。
+## 找工情况
+23年比较糟糕（当时根据身边统计的dp，30多个人只上岸了两个人），整体来看比较看年景，如果是找工情况好的年景可能好一点。不过和同样为一年制项目的ucb eecs meng比起来并没有显著的优势。推荐在国内有大段实习经历/sde全职经历的人来yale mscs一年制
 
-## 不同年份的找工经历
+1. 武汉大学cs本科3.89，字节跳动1年实习，yale 毕业后上岸🇺🇸tt
+2. ut cs本科，yale mscs毕业后上岸google
+3. ut cs本科，gpa 3.96, 微软苏州实习，yale mscs毕业后上岸databricks
+4. ucsd cs本科, 诺基亚三个月实习，yale mscs毕业后上岸IXL
 
-2023 年，一位同学统计了身边 30 多人的求职进展，当时只有两人找到了工作。另一份针对 2024 届应届生的记录估计，找到工作的比例在 10%–15% 左右。两份记录都缺少完整的跟踪信息，不能当作全班最终就业率，也没法据此判断哪一届找工更容易。
-
-往届分享中，有人提到 TikTok 和 Amazon 给了不少面试机会。也有同学觉得，单看找工，Yale 和同样只读一年的 UC Berkeley EECS MEng 相比没有明显优势。读一年制之前，如果已经在国内做过较长时间的实习，或全职做过软件开发，开学时就有具体的项目经历可以拿去面试。
-
-## 往届案例
-
-以下记录与主页面的案例可能有重合。
-
-1. 武汉大学 CS 本科，GPA 3.89，在字节跳动实习一年，毕业后去了 TikTok 美国团队。
-2. UT CS 本科，毕业后去了 Google。
-3. UT CS 本科，GPA 3.96，在微软苏州实习过，毕业后去了 Databricks。
-4. UCSD CS 本科，在诺基亚实习 3 个月，毕业后去了 IXL。

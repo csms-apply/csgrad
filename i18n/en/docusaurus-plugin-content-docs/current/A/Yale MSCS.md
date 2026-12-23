@@ -1,11 +1,43 @@
 ---
 slug: yale-mscs
-description: "Compare Yale’s one-year and two-year MSCS tracks through student accounts of coursework, fall recruiting and campus life, including thesis requirements, teaching, funding and summer internships."
-title: "Yale’s One-Year MSCS: Courses, Fall Recruiting and Campus Life"
+description: "Yale’s one-year MSCS guide covers admission profiles, deferral options and job-search experiences, with considerations for students planning a spring start."
 sidebar_label: "Yale MSCS 1 year"
+title: "Yale MSCS One-Year Admissions Guide: Courses and Program Experience"
 ---
 
-# Yale’s One-Year MSCS
+# Yale MSCS 1 year
+
+## Program Overview
+Yale's brand name is top-tier. MSCS 1-year allows deferral by one semester or one year.
+
+If you're a US undergrad, you can try deferring one semester and enrolling in Spring to obtain CPT, which solves the common problem of one-year programs not allowing internships. For detailed steps, please refer to [How to Get CPT with Spring Enrollment](../useful_docs/Spring%20入学如何拿CPT.md). The specific details of CPT approval should be double-checked with the school.
+
+
+## Admission Threshold & Data Points
+Essentially a weighted GPA calculator. In previous years, GRE was strictly cut off at 328. Recent years show signs of loosening, with data points of 325 being admitted.
+ZJU is a feeder school -- in previous years, the CS + ZJU-UIUC joint program could yield 20+ admissions. Internships and research are not considered. The program officially states that "research is not required." They only look at GPA, undergraduate institution, TOEFL, and GRE.
+
+1. US undergrad, top 100, CS, GPA 3.92
+2. UW-Madison CS+Math undergrad, GPA 3.9
+3. University of Hartford CE, GPA 3.97
+4. UIUC Math+CS, GPA 3.91
+5. UCSB CS undergrad, GPA 4.0, multiple small company internships in China
+6. NYU CS undergrad, GPA 3.95, GRE 332
+7. UW CS undergrad, GPA 3.9
+
+## Job Outcomes & Data Points
+Average -- mainly because without a US internship, it's very hard to find new grad positions. Job landings mainly rely on TikTok and Amazon recruiting. 24 Fall new grad landing rate was 10%-15%. Overall, not as good as UCB EECS MEng, which is also a one-year program.
+
+Some data points of successful landings:
+1. Wuhan University CS undergrad, one year of TikTok internship in China, landed TikTok new grad upon graduation
+2. Wuhan University Software Engineering undergrad, four-month internship at Ant Group, landed 2 Sigma
+3. Tulane University Math+CS undergrad, no internship, landed a small company
+4. NYU undergrad, had Baidu internship, landed AWS new grad
+5. UW CS undergrad, had AWS intern, landed DoorDash new grad
+6. Waterloo undergrad, four-month small company internship in Canada, landed Google new grad
+7. Yale CS undergrad, three years of startup experience and small company internship, landed Google new grad
+
+## Student experience in the one-year program
 
 Yale added a two-year Thesis Track to its MSCS in 2023, but the one most people apply to and talk about is still the traditional **one-year General Track (September to the following May, geared toward finding a job)**. There were just over 40 students in this cohort, more than 30 of them Chinese. The split between students with US and mainland Chinese bachelor’s degrees was roughly 50/50 or 60/40. The US schools ranged from the top 10 to the top 60, with most around the top 30, including UCB, UMich, NYU and UIUC. Many students from mainland China came from Zhejiang University or comparable Project 985 schools such as Shanghai Jiao Tong, Fudan and Nanjing University. GPAs and GRE scores were high across the board. Quite a few students chose Yale over offers from programs like CMU MCDS, Columbia MSCS and UIUC MCS. A lot of people liked the Ivy League name, the small cohort and the lack of peer pressure. For some, Yale also had the lowest tuition of any program they applied to. Finishing in a year saves time and effort.
 
@@ -19,32 +51,6 @@ Overall, I’d recommend the program most to **people looking to renew OPT who w
 
 ## Which track should you choose?
 
-| Question | One-year coursework track | Two-year thesis track |
-| --- | --- | --- |
-| Course load | Typically 8 courses over two semesters. Students on visas take 4 each semester. | Typically 6 courses, with 2 per semester in the first year and 1 per semester in the second. |
-| Research | No thesis required. An approved independent project with a faculty supervisor can count as one course. | Find an adviser in the first year, then focus on research and writing the thesis in the second. |
-| Teaching | Optional. Full-time students with strong first-semester grades can apply for a small number of second-semester positions. | Teach 20 hours a week for all four semesters. Applicants must document English proficiency for teaching. |
-| Funding | Generally self-funded. A standard 10-hour weekly teaching position comes with a stipend but no tuition waiver. | Tuition fellowship and a small living stipend. |
-| Summer break | Students starting in the fall graduate the following spring, with only winter break between semesters. | There’s a summer between the two years, but that alone doesn’t establish eligibility for a CPT internship. |
+The one-year General Track focuses on coursework. You can approach a professor about research, but you generally pay your own tuition. On the two-year Thesis Track, you do research with an adviser and write a thesis. Yale provides a tuition fellowship and a small living stipend.
 
 [Two-year program details](../SS/Yale%20MSCS%202year.md) · [Past applications and job searches in the one-year program](../tutorial-basics/yale%20mscs%201%20year.md)
-
-## Admitted student profiles
-
-1. CS at a top-100 US university, GPA 3.92.
-2. CS and math at Wisc, GPA 3.9.
-3. Computer engineering at the University of Hartford, GPA 3.97.
-4. Math and CS at UIUC, GPA 3.91.
-5. CS at UCSB, GPA 4.0, with several internships at small companies in China.
-6. CS at NYU, GPA 3.95, GRE 332.
-7. CS at UW, GPA 3.9.
-
-## Graduate job searches
-
-1. CS at Wuhan University. Interned with TikTok’s China team for a year and joined TikTok after graduation.
-2. Software engineering at Wuhan University. Interned at Ant Group for four months and joined Two Sigma after graduation.
-3. Math and CS at Tulane University. Joined a small company after graduation without prior internship experience.
-4. NYU graduate. Interned at Baidu and joined AWS after graduation.
-5. CS at UW. Interned at AWS and joined DoorDash after graduation.
-6. Waterloo graduate. Interned at a small Canadian company for four months and joined Google after graduation.
-7. CS at Yale. Spent three years running a startup, interned at a small company and joined Google after graduation.
