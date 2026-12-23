@@ -21,10 +21,6 @@ defer一個學期然後spring入學拿cpt，因此解決了之前常見的一年
 
 課程上 1 年要修 8 門課（每學期 4 門），規定至少有 1 門必須拿 A，如果哪門課拿了 C，雖然能算學分，但得靠另一個 A 來抵消影響。整個項目的選課自由度極大，沒有必修課，涵蓋 AI、機器學習、系統、網絡等各個方向，轉碼也算友好，很多課都是和高年級本科生混著上。想認真學技術有硬核大 workload 的課（比如經典的 **CPSC 422/522 Operating Systems** 或 **CPSC 423/523 Compilers**），想騰時間刷題也有水課，加上大多數課都有錄像，不想去教室也能在家回看。教授們普遍是大牛（不少在工業界和政府機構都有資源），風格都很 chill、好溝通（reachable），因為 community 很小，想搞科研直接聯繫教授進 lab 算學分很容易，第二學期也能申請當 TA。比較坑的是耶魯在 Rate My Professors 上幾乎沒啥 CS 課程評價，選課基本兩眼一抹黑，全靠前兩週試課（Shopping Period）自己排雷。如果你想控制 workload 留精力找工，可以重點看這兩門入門課：`CPSC 3700 01`（Artificial Intelligence）**作業和考試雖然繁瑣，但內容本身不難；**`CPSC 4270 01`（C++ Programming for Stability, Security, and Speed）是門很基礎的 C++ 課，老師年紀比較大了，上課體驗一般，但作業和內容都很簡單。
 
-找工層面，最大的硬傷就是隻有一年時間，而且不支持 CPT、不能做暑期實習。雖然項目可以申請延期半年（1.5 年），但國際生 1.5 年畢業按政策拿不到 OPT，相當於變相逼著你別延一學期；真想拉長戰線的話，得考慮一整年的 visiting student（變成兩年），這樣才有 OPT。好在耶魯的牌子在大多數 Tech 公司簡歷關都挺管用，比如算是 **Bloomberg** 的 target school，往年行情好時對 **Google、Meta、Amazon** 應該也算友好（只是碰上大廠 freeze 大家就都難），但在頂級大 Hedge Fund（比如 **Citadel、Two Sigma、Jane Street**）那兒不算核心 target，一些中小型 trading firm 還有機會。學校雖然有 Career Center 改簡歷，Career Fair 也很小，找工主要還是靠自己刷題、練 behavior、海投；不過小 community 的好處在這兒很明顯——同學之間不卷，校友也特別給力，系主任經常轉發校友的招聘郵件，往屆學長學姐都很樂意幫忙 refer，而且班裡有不少有工作經驗、因為沒抽中 H1B 回來重新讀 master 的同學，多和他們 connect 往往能挖到內推和實戰經驗。前幾年大環境不好時，有實習、全力衝秋招的朋友基本也都能拿到 OA 和麵試，不至於掛零，最後去向涵蓋 **Bloomberg、Oracle、TikTok**，以及 **Goldman Sachs、JPMorgan** 這類投行和一些中小廠，也有直接回國的。
-
-總體來說，這項目最適合三類人：**需要續 OPT 的（學費便宜、課輕鬆、省時省力）、自帶實習想拿藤校 title 留美衝 NG 的美本、以及打算回國吃藤校紅利的陸本**；如果你是陸本想直接留美，或者美本但沒有實習經歷，少一段 internship 直接去跟別人拼 NG 壓力會非常大——當然，在現在這個多變的大環境下，一年早點畢業上岸，有時說不定也是因禍得福。
-
 ## 一年制和兩年制怎麼選？ {#一年制和两年制怎么选}
 
 一年制 General Track 以修課為主，想做科研也可以聯繫教授，通常得自己掏學費。兩年制 Thesis Track 要跟導師做科研、寫論文。四個學期都要擔任助教（Teaching Fellow），每週 20 小時，學校免全額學費，另發生活津貼。
@@ -45,6 +41,8 @@ research is not required。只看gpa、本科學校、toefl、gre
 
 ## 找工情況 {#找工情况}
 
+找工層面，最大的硬傷就是隻有一年時間，而且不支持 CPT、不能做暑期實習。雖然項目可以申請延期半年（1.5 年），但國際生 1.5 年畢業按政策拿不到 OPT，相當於變相逼著你別延一學期；真想拉長戰線的話，得考慮一整年的 visiting student（變成兩年），這樣才有 OPT。好在耶魯的牌子在大多數 Tech 公司簡歷關都挺管用，比如算是 **Bloomberg** 的 target school，往年行情好時對 **Google、Meta、Amazon** 應該也算友好（只是碰上大廠 freeze 大家就都難），但在頂級大 Hedge Fund（比如 **Citadel、Two Sigma、Jane Street**）那兒不算核心 target，一些中小型 trading firm 還有機會。學校雖然有 Career Center 改簡歷，Career Fair 也很小，找工主要還是靠自己刷題、練 behavior、海投；不過小 community 的好處在這兒很明顯——同學之間不卷，校友也特別給力，系主任經常轉發校友的招聘郵件，往屆學長學姐都很樂意幫忙 refer，而且班裡有不少有工作經驗、因為沒抽中 H1B 回來重新讀 master 的同學，多和他們 connect 往往能挖到內推和實戰經驗。前幾年大環境不好時，有實習、全力衝秋招的朋友基本也都能拿到 OA 和麵試，不至於掛零，最後去向涵蓋 **Bloomberg、Oracle、TikTok**，以及 **Goldman Sachs、JPMorgan** 這類投行和一些中小廠，也有直接回國的。
+
 一般，主要是因為沒有美國實習，很難找ng，上岸主要靠tiktok和amazon撈人，24ng上岸率10%-15%，整體
 上來看不如同為一年制的UCB EECS MENG
 
@@ -58,4 +56,6 @@ research is not required。只看gpa、本科學校、toefl、gre
 6. waterloo本科，有加拿大小廠4個月實習，上岸google ng
 7. yale cs本科，有3年創業經歷和小廠實習，上岸google ng
 
-[兩年制項目詳情](../SS/Yale%20MSCS%202year.md) · [一年制往屆申請與求職記錄](../tutorial-basics/yale%20mscs%201%20year.md)
+## 適合哪些人？ {#适合哪些人}
+
+總體來說，這項目最適合三類人：**需要續 OPT 的（學費便宜、課輕鬆、省時省力）、自帶實習想拿藤校 title 留美衝 NG 的美本、以及打算回國吃藤校紅利的陸本**；如果你是陸本想直接留美，或者美本但沒有實習經歷，少一段 internship 直接去跟別人拼 NG 壓力會非常大——當然，在現在這個多變的大環境下，一年早點畢業上岸，有時說不定也是因禍得福。
