@@ -54,8 +54,6 @@ Some data points of successful landings:
 
 ## Who is this program for?
 
-Overall, I’d recommend the program most to the following three groups:
-
 1. **people looking to renew OPT who want affordable tuition, a light workload and a quick degree**
 2. **US college graduates with internship experience who want an Ivy League credential and a new-grad job in the US**
 3. **mainland Chinese university graduates planning to take that Ivy League name back to China**

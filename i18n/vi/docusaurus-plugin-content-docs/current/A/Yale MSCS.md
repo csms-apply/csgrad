@@ -54,8 +54,6 @@ Một số data point đã có việc:
 
 ## Chương trình phù hợp với ai?
 
-Nhìn chung, chương trình phù hợp nhất với ba nhóm:
-
 1. **người cần gia hạn OPT (học phí rẻ, học nhẹ, tiết kiệm thời gian và công sức)**
 2. **người học đại học ở Mỹ đã từng thực tập và muốn có bằng Ivy League để ở lại Mỹ ứng tuyển vị trí cho sinh viên mới tốt nghiệp (NG)**
 3. **người học đại học ở Trung Quốc đại lục muốn về nước tận dụng lợi thế danh tiếng Ivy League**
