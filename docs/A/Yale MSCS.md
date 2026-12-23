@@ -15,8 +15,6 @@ Yale牌子顶中顶，MSCS 1year可以defer一个学期或者一年
 defer一个学期然后spring入学拿cpt，因此解决了之前常见的一年制项目没法实习的弊端，详细操作请参照[Spring 入学如何拿CPT](../useful_docs/Spring%20入学如何拿CPT.md)，
 具体CPT批的细节需要和学校double check。
 
-耶鲁的 MSCS 有 2023 年新开的 2 年制 Thesis Track，不过大家申请和讨论最多的还是传统的 **1 年制 General Track（9 月入学、次年 5 月毕业，偏就业导向）**。这一届大概 40 多人，至少 30 多个都是中国人，美本和陆本大概五五或六四开——美本来源很杂，Top 10 到 Top 60 都有（主力基本在 Top 30 左右，比如 UCB、UMich、NYU、UIUC 这类）；陆本多是浙大以及同档次的 985（比如上交、复旦、南大等），整体看都是高三维（GPA + GRE）选手，也有不少手握 CMU MCDS、哥大 MSCS、UIUC MCS 等 offer 最后选了耶鲁的。很多人选这儿图的就是藤校牌子硬、人少没 peer pressure、学费在当时申请的所有项目里最便宜，一年省时省力。
-
 校园本身非常出片，建筑复古，**Sterling Memorial Library（斯特林纪念图书馆）**、Beinecke Rare Book Library（贝内克古籍善本图书馆）以及像 **Commons（Schwarzman Center）** 这样的食堂看着跟霍格沃茨似的，人还不多，完全不挤；周末或者平时想放松，除了各种俱乐部，还可以自己交钱选修舞蹈课、马术课。至于纽黑文（New Haven）大家最担心的治安，实际待下来只要在学校这一片区、尤其是 **New Haven Green（绿地）** 的北面（如 **Science Hill**、**Prospect St** 沿线）都挺安全的，但 Downtown 南边晚上尽量别单独去。生活上纽黑文确实比较村，好吃的餐厅少（不过还是有 **Frank Pepe Pizzeria** 这种老牌披萨店），食堂菜品单调，也没什么逛街的地方；不过住宿挺方便也便宜（想住学校宿舍如 **Hall of Graduate Studies / Graduate Housing** 能保证有房，校外在 **East Rock** 一带租房也不难找），实在馋了或者想玩，从 **Union Station** 坐 **Metro-North** 火车整两小时直达纽约中央车站（**Grand Central**），去波士顿坐 **Amtrak** 也很方便。
 
 课程上 1 年要修 8 门课（每学期 4 门），规定至少有 1 门必须拿 A，如果哪门课拿了 C，虽然能算学分，但得靠另一个 A 来抵消影响。整个项目的选课自由度极大，没有必修课，涵盖 AI、机器学习、系统、网络等各个方向，转码也算友好，很多课都是和高年级本科生混着上。想认真学技术有硬核大 workload 的课（比如经典的 **CPSC 422/522 Operating Systems** 或 **CPSC 423/523 Compilers**），想腾时间刷题也有水课，加上大多数课都有录像，不想去教室也能在家回看。教授们普遍是大牛（不少在工业界和政府机构都有资源），风格都很 chill、好沟通（reachable），因为 community 很小，想搞科研直接联系教授进 lab 算学分很容易，第二学期也能申请当 TA。比较坑的是耶鲁在 Rate My Professors 上几乎没啥 CS 课程评价，选课基本两眼一抹黑，全靠前两周试课（Shopping Period）自己排雷。如果你想控制 workload 留精力找工，可以重点看这两门入门课：`CPSC 3700 01`（Artificial Intelligence）**作业和考试虽然繁琐，但内容本身不难；**`CPSC 4270 01`（C++ Programming for Stability, Security, and Speed）是门很基础的 C++ 课，老师年纪比较大了，上课体验一般，但作业和内容都很简单。
@@ -26,6 +24,8 @@ defer一个学期然后spring入学拿cpt，因此解决了之前常见的一年
 一年制 General Track 以修课为主，想做科研也可以联系教授，通常得自己掏学费。两年制 Thesis Track 要跟导师做科研、写论文。四个学期都要担任助教（Teaching Fellow），每周 20 小时，学校免全额学费，另发生活津贴。
 
 ## 录取bar和dp
+
+这一届大概 40 多人，至少 30 多个都是中国人，美本和陆本大概五五或六四开——美本来源很杂，Top 10 到 Top 60 都有（主力基本在 Top 30 左右，比如 UCB、UMich、NYU、UIUC 这类）；陆本多是浙大以及同档次的 985（比如上交、复旦、南大等），整体看都是高三维（GPA + GRE）选手，也有不少手握 CMU MCDS、哥大 MSCS、UIUC MCS 等 offer 最后选了耶鲁的。很多人选这儿图的就是藤校牌子硬、人少没 peer pressure、学费在当时申请的所有项目里最便宜，一年省时省力。
 
 大号三维加权计算器，往年GRE严格卡328，最近几年有放缓迹象，有325录取的dp
 ，浙大友好学校，往年cs+浙大uiuc合办能有20多个录取，不看实习不看科研，官方明确说了
