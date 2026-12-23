@@ -54,4 +54,10 @@ Algunos casos de colocación exitosa:
 
 ## ¿A quién le conviene este programa?
 
-En conjunto, el programa encaja especialmente bien con tres perfiles: **quienes necesitan renovar el OPT (matrícula barata, cursos ligeros y ahorro de tiempo y esfuerzo), quienes hicieron el grado en EE. UU., ya tienen prácticas y buscan el prestigio de la Ivy League para optar a puestos de recién graduado (NG) en EE. UU., y quienes estudiaron en China continental y quieren aprovechar ese prestigio al volver a China**. Si estudiaste en China continental y quieres quedarte directamente en EE. UU., o si estudiaste en EE. UU. pero no tienes prácticas, competir por puestos NG con una experiencia de prácticas menos supone mucha presión. Aunque, con lo rápido que cambia el panorama, quizá graduarte en un año y conseguir trabajo antes acabe siendo una suerte.
+En conjunto, el programa encaja especialmente bien con tres perfiles:
+
+1. **quienes necesitan renovar el OPT (matrícula barata, cursos ligeros y ahorro de tiempo y esfuerzo)**
+2. **quienes hicieron el grado en EE. UU., ya tienen prácticas y buscan el prestigio de la Ivy League para optar a puestos de recién graduado (NG) en EE. UU.**
+3. **quienes estudiaron en China continental y quieren aprovechar ese prestigio al volver a China**
+
+Si estudiaste en China continental y quieres quedarte directamente en EE. UU., o si estudiaste en EE. UU. pero no tienes prácticas, competir por puestos NG con una experiencia de prácticas menos supone mucha presión.
