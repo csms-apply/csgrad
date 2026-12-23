@@ -54,4 +54,10 @@ Một số data point đã có việc:
 
 ## Chương trình phù hợp với ai?
 
-Nhìn chung, chương trình phù hợp nhất với ba nhóm: **người cần gia hạn OPT (học phí rẻ, học nhẹ, tiết kiệm thời gian và công sức), người học đại học ở Mỹ đã từng thực tập và muốn có bằng Ivy League để ở lại Mỹ ứng tuyển vị trí cho sinh viên mới tốt nghiệp (NG), và người học đại học ở Trung Quốc đại lục muốn về nước tận dụng lợi thế danh tiếng Ivy League**. Nếu bạn học đại học ở đại lục và muốn ở lại Mỹ làm việc ngay, hoặc học ở Mỹ nhưng chưa từng thực tập, việc thiếu một kỳ thực tập mà phải cạnh tranh trực tiếp với người khác cho các vị trí NG sẽ rất áp lực. Dĩ nhiên, với tình hình thay đổi liên tục hiện nay, tốt nghiệp sau một năm và sớm tìm được việc đôi khi lại là trong cái rủi có cái may.
+Nhìn chung, chương trình phù hợp nhất với ba nhóm:
+
+1. **người cần gia hạn OPT (học phí rẻ, học nhẹ, tiết kiệm thời gian và công sức)**
+2. **người học đại học ở Mỹ đã từng thực tập và muốn có bằng Ivy League để ở lại Mỹ ứng tuyển vị trí cho sinh viên mới tốt nghiệp (NG)**
+3. **người học đại học ở Trung Quốc đại lục muốn về nước tận dụng lợi thế danh tiếng Ivy League**
+
+Nếu bạn học đại học ở đại lục và muốn ở lại Mỹ làm việc ngay, hoặc học ở Mỹ nhưng chưa từng thực tập, việc thiếu một kỳ thực tập mà phải cạnh tranh trực tiếp với người khác cho các vị trí NG sẽ rất áp lực.
