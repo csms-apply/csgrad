@@ -8,14 +8,19 @@ sidebar_label: "Yale MSCS 1 year"
 # Yale MSCS 1 year
 
 ## 项目介绍
+
 Yale牌子顶中顶，MSCS 1year可以defer一个学期或者一年
 
 如果是美本的同学可以尝试
 defer一个学期然后spring入学拿cpt，因此解决了之前常见的一年制项目没法实习的弊端，详细操作请参照[Spring 入学如何拿CPT](../useful_docs/Spring%20入学如何拿CPT.md)，
 具体CPT批的细节需要和学校double check。
 
+## 一年制和两年制怎么选？
+
+一年制 General Track 以修课为主，想做科研也可以联系教授，通常得自己掏学费。两年制 Thesis Track 要跟导师做科研、写论文。四个学期都要担任助教（Teaching Fellow），每周 20 小时，学校免全额学费，另发生活津贴。
 
 ## 录取bar和dp
+
 大号三维加权计算器，往年GRE严格卡328，最近几年有放缓迹象，有325录取的dp
 ，浙大友好学校，往年cs+浙大uiuc合办能有20多个录取，不看实习不看科研，官方明确说了
 research is not required。只看gpa、本科学校、toefl、gre
@@ -27,19 +32,6 @@ research is not required。只看gpa、本科学校、toefl、gre
 5. ucsb cs本科gpa4.0, 有多段国内小厂实习
 6. nyu cs本科gpa3.95, gre332
 7. uw cs本科 gpa3.9
-
-## 找工情况
-一般，主要是因为没有美国实习，很难找ng，上岸主要靠tiktok和amazon捞人，24ng上岸率10%-15%，整体
-上来看不如同为一年制的UCB EECS MENG
-
-一些上岸的dp:
-1. 武汉大学cs本科，tiktok国内一年实习，毕业上岸tiktok ng
-2. 武汉大学软件工程本科，蚂蚁四个月实习，上岸2 sigma
-3. Tulane University math+cs本科无实习，上岸小厂
-4. nyu 本科有百度实习，上岸aws ng
-5. uw cs本科 有aws intern，上岸doordash ng
-6. waterloo本科，有加拿大小厂4个月实习，上岸google ng
-7. yale cs本科，有3年创业经历和小厂实习，上岸google ng
 
 ## 一年制就读体验
 
@@ -53,8 +45,19 @@ research is not required。只看gpa、本科学校、toefl、gre
 
 总体来说，这项目最适合三类人：**需要续 OPT 的（学费便宜、课轻松、省时省力）、自带实习想拿藤校 title 留美冲 NG 的美本、以及打算回国吃藤校红利的陆本**；如果你是陆本想直接留美，或者美本但没有实习经历，少一段 internship 直接去跟别人拼 NG 压力会非常大——当然，在现在这个多变的大环境下，一年早点毕业上岸，有时说不定也是因祸得福。
 
-## 一年制和两年制怎么选？
+## 找工情况
 
-一年制 General Track 以修课为主，想做科研也可以联系教授，通常得自己掏学费。两年制 Thesis Track 要跟导师做科研、写论文。四个学期都要担任助教（Teaching Fellow），每周 20 小时，学校免全额学费，另发生活津贴。
+一般，主要是因为没有美国实习，很难找ng，上岸主要靠tiktok和amazon捞人，24ng上岸率10%-15%，整体
+上来看不如同为一年制的UCB EECS MENG
+
+一些上岸的dp:
+
+1. 武汉大学cs本科，tiktok国内一年实习，毕业上岸tiktok ng
+2. 武汉大学软件工程本科，蚂蚁四个月实习，上岸2 sigma
+3. Tulane University math+cs本科无实习，上岸小厂
+4. nyu 本科有百度实习，上岸aws ng
+5. uw cs本科 有aws intern，上岸doordash ng
+6. waterloo本科，有加拿大小厂4个月实习，上岸google ng
+7. yale cs本科，有3年创业经历和小厂实习，上岸google ng
 
 [两年制项目详情](../SS/Yale%20MSCS%202year.md) · [一年制往届申请与求职记录](../tutorial-basics/yale%20mscs%201%20year.md)

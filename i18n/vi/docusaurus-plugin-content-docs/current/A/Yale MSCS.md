@@ -8,12 +8,17 @@ title: "Hướng dẫn ứng tuyển Yale MSCS một năm: môn học và trải
 # Yale MSCS 1 year
 
 ## Tổng quan chương trình
+
 Thương hiệu Yale thuộc hàng đỉnh. MSCS 1-year cho phép hoãn nhập học một học kỳ hoặc một năm.
 
 Nếu bạn tốt nghiệp đại học ở Mỹ, bạn có thể thử hoãn một học kỳ và nhập học vào kỳ Spring để lấy CPT, giải quyết vấn đề thường gặp là chương trình một năm không cho đi thực tập. Các bước chi tiết xem tại [Cách lấy CPT khi nhập học kỳ Spring](../useful_docs/Spring%20入学如何拿CPT.md). Chi tiết cụ thể về việc duyệt CPT nên hỏi lại trường cho chắc.
 
+## Chọn chương trình một năm hay hai năm?
+
+Hệ General Track một năm chủ yếu tập trung vào các môn học. Nếu muốn nghiên cứu, bạn có thể liên hệ với giáo sư. Học phí thường do bạn tự trả. Ở hệ Thesis Track hai năm, bạn làm nghiên cứu cùng giảng viên hướng dẫn và viết luận văn. Bạn làm trợ giảng 20 giờ mỗi tuần trong cả bốn học kỳ và được nhận học bổng toàn phần học phí cùng một khoản sinh hoạt phí.
 
 ## Ngưỡng trúng tuyển và Data Points
+
 Về cơ bản là một cỗ máy tính điểm có trọng số cho bộ ba chỉ số (GPA, ngoại ngữ, GRE). Những năm trước GRE bị cắt cứng ở mức 328. Gần đây có dấu hiệu nới lỏng, đã có data point 325 vẫn trúng tuyển.
 ZJU là trường "feeder" (nguồn tuyển quen thuộc): những năm trước riêng CS + chương trình liên kết ZJU-UIUC có thể có hơn 20 người trúng tuyển. Thực tập và nghiên cứu không được tính đến. Chương trình nói rõ là "không yêu cầu nghiên cứu". Họ chỉ xem GPA, trường đại học, TOEFL và GRE.
 
@@ -24,18 +29,6 @@ ZJU là trường "feeder" (nguồn tuyển quen thuộc): những năm trước
 5. Cử nhân UCSB CS, GPA 4.0, nhiều kỳ thực tập ở công ty nhỏ tại Trung Quốc
 6. Cử nhân NYU CS, GPA 3.95, GRE 332
 7. Cử nhân UW CS, GPA 3.9
-
-## Kết quả việc làm và Data Points
-Ở mức trung bình, chủ yếu vì không có kinh nghiệm thực tập tại Mỹ thì rất khó tìm vị trí new grad. Việc làm chủ yếu nhờ đợt tuyển của TikTok và Amazon. Tỷ lệ có việc new grad năm 2024 là 10%-15%. Nhìn chung không bằng UCB EECS MEng, cũng là chương trình một năm.
-
-Một số data point đã có việc:
-1. Cử nhân Wuhan University CS, thực tập TikTok ở Trung Quốc một năm, tốt nghiệp là nhận ngay new grad TikTok
-2. Cử nhân Wuhan University Software Engineering, thực tập bốn tháng ở Ant Group, vào 2 Sigma
-3. Cử nhân Tulane University Math+CS, không có thực tập, vào một công ty nhỏ
-4. Cử nhân NYU, từng thực tập ở Baidu, nhận new grad AWS
-5. Cử nhân UW CS, từng thực tập ở AWS, nhận new grad DoorDash
-6. Cử nhân Waterloo, thực tập bốn tháng ở công ty nhỏ tại Canada, nhận new grad Google
-7. Cử nhân Yale CS, ba năm kinh nghiệm startup và thực tập ở công ty nhỏ, nhận new grad Google
 
 ## Trải nghiệm học chương trình một năm
 
@@ -49,8 +42,18 @@ Về tìm việc, bất lợi lớn nhất là chỉ có một năm, lại khôn
 
 Nhìn chung, chương trình phù hợp nhất với ba nhóm: **người cần gia hạn OPT (học phí rẻ, học nhẹ, tiết kiệm thời gian và công sức), người học đại học ở Mỹ đã từng thực tập và muốn có bằng Ivy League để ở lại Mỹ ứng tuyển vị trí cho sinh viên mới tốt nghiệp (NG), và người học đại học ở Trung Quốc đại lục muốn về nước tận dụng lợi thế danh tiếng Ivy League**. Nếu bạn học đại học ở đại lục và muốn ở lại Mỹ làm việc ngay, hoặc học ở Mỹ nhưng chưa từng thực tập, việc thiếu một kỳ thực tập mà phải cạnh tranh trực tiếp với người khác cho các vị trí NG sẽ rất áp lực. Dĩ nhiên, với tình hình thay đổi liên tục hiện nay, tốt nghiệp sau một năm và sớm tìm được việc đôi khi lại là trong cái rủi có cái may.
 
-## Chọn chương trình một năm hay hai năm?
+## Kết quả việc làm và Data Points
 
-Hệ General Track một năm chủ yếu tập trung vào các môn học. Nếu muốn nghiên cứu, bạn có thể liên hệ với giáo sư. Học phí thường do bạn tự trả. Ở hệ Thesis Track hai năm, bạn làm nghiên cứu cùng giảng viên hướng dẫn và viết luận văn. Bạn làm trợ giảng 20 giờ mỗi tuần trong cả bốn học kỳ và được nhận học bổng toàn phần học phí cùng một khoản sinh hoạt phí.
+Ở mức trung bình, chủ yếu vì không có kinh nghiệm thực tập tại Mỹ thì rất khó tìm vị trí new grad. Việc làm chủ yếu nhờ đợt tuyển của TikTok và Amazon. Tỷ lệ có việc new grad năm 2024 là 10%-15%. Nhìn chung không bằng UCB EECS MEng, cũng là chương trình một năm.
+
+Một số data point đã có việc:
+
+1. Cử nhân Wuhan University CS, thực tập TikTok ở Trung Quốc một năm, tốt nghiệp là nhận ngay new grad TikTok
+2. Cử nhân Wuhan University Software Engineering, thực tập bốn tháng ở Ant Group, vào 2 Sigma
+3. Cử nhân Tulane University Math+CS, không có thực tập, vào một công ty nhỏ
+4. Cử nhân NYU, từng thực tập ở Baidu, nhận new grad AWS
+5. Cử nhân UW CS, từng thực tập ở AWS, nhận new grad DoorDash
+6. Cử nhân Waterloo, thực tập bốn tháng ở công ty nhỏ tại Canada, nhận new grad Google
+7. Cử nhân Yale CS, ba năm kinh nghiệm startup và thực tập ở công ty nhỏ, nhận new grad Google
 
 [Chi tiết chương trình hai năm](../SS/Yale%20MSCS%202year.md) · [Hồ sơ ứng tuyển và tìm việc của các khóa trước hệ một năm](../tutorial-basics/yale%20mscs%201%20year.md)

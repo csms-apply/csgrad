@@ -8,14 +8,19 @@ sidebar_label: "Yale MSCS 1 year"
 # Yale MSCS 1 year
 
 ## 項目介紹 {#项目介绍}
+
 Yale牌子頂中頂，MSCS 1year可以defer一個學期或者一年
 
 如果是美本的同學可以嘗試
 defer一個學期然後spring入學拿cpt，因此解決了之前常見的一年制項目沒法實習的弊端，詳細操作請參照[Spring 入學如何拿CPT](../useful_docs/Spring%20入学如何拿CPT.md)，
 具體CPT批的細節需要和學校double check。
 
+## 一年制和兩年制怎麼選？ {#一年制和两年制怎么选}
+
+一年制 General Track 以修課為主，想做科研也可以聯繫教授，通常得自己掏學費。兩年制 Thesis Track 要跟導師做科研、寫論文。四個學期都要擔任助教（Teaching Fellow），每週 20 小時，學校免全額學費，另發生活津貼。
 
 ## 錄取bar和dp {#录取bar和dp}
+
 大號三維加權計算器，往年GRE嚴格卡328，最近幾年有放緩跡象，有325錄取的dp
 ，浙大友好學校，往年cs+浙大uiuc合辦能有20多個錄取，不看實習不看科研，官方明確說了
 research is not required。只看gpa、本科學校、toefl、gre
@@ -27,19 +32,6 @@ research is not required。只看gpa、本科學校、toefl、gre
 5. ucsb cs本科gpa4.0, 有多段國內小廠實習
 6. nyu cs本科gpa3.95, gre332
 7. uw cs本科 gpa3.9
-
-## 找工情況 {#找工情况}
-一般，主要是因為沒有美國實習，很難找ng，上岸主要靠tiktok和amazon撈人，24ng上岸率10%-15%，整體
-上來看不如同為一年制的UCB EECS MENG
-
-一些上岸的dp:
-1. 武漢大學cs本科，tiktok國內一年實習，畢業上岸tiktok ng
-2. 武漢大學軟件工程本科，螞蟻四個月實習，上岸2 sigma
-3. Tulane University math+cs本科無實習，上岸小廠
-4. nyu 本科有百度實習，上岸aws ng
-5. uw cs本科 有aws intern，上岸doordash ng
-6. waterloo本科，有加拿大小廠4個月實習，上岸google ng
-7. yale cs本科，有3年創業經歷和小廠實習，上岸google ng
 
 ## 一年制就讀體驗 {#一年制就读体验}
 
@@ -53,8 +45,19 @@ research is not required。只看gpa、本科學校、toefl、gre
 
 總體來說，這項目最適合三類人：**需要續 OPT 的（學費便宜、課輕鬆、省時省力）、自帶實習想拿藤校 title 留美衝 NG 的美本、以及打算回國吃藤校紅利的陸本**；如果你是陸本想直接留美，或者美本但沒有實習經歷，少一段 internship 直接去跟別人拼 NG 壓力會非常大——當然，在現在這個多變的大環境下，一年早點畢業上岸，有時說不定也是因禍得福。
 
-## 一年制和兩年制怎麼選？ {#一年制和两年制怎么选}
+## 找工情況 {#找工情况}
 
-一年制 General Track 以修課為主，想做科研也可以聯繫教授，通常得自己掏學費。兩年制 Thesis Track 要跟導師做科研、寫論文。四個學期都要擔任助教（Teaching Fellow），每週 20 小時，學校免全額學費，另發生活津貼。
+一般，主要是因為沒有美國實習，很難找ng，上岸主要靠tiktok和amazon撈人，24ng上岸率10%-15%，整體
+上來看不如同為一年制的UCB EECS MENG
+
+一些上岸的dp:
+
+1. 武漢大學cs本科，tiktok國內一年實習，畢業上岸tiktok ng
+2. 武漢大學軟件工程本科，螞蟻四個月實習，上岸2 sigma
+3. Tulane University math+cs本科無實習，上岸小廠
+4. nyu 本科有百度實習，上岸aws ng
+5. uw cs本科 有aws intern，上岸doordash ng
+6. waterloo本科，有加拿大小廠4個月實習，上岸google ng
+7. yale cs本科，有3年創業經歷和小廠實習，上岸google ng
 
 [兩年制項目詳情](../SS/Yale%20MSCS%202year.md) · [一年制往屆申請與求職記錄](../tutorial-basics/yale%20mscs%201%20year.md)

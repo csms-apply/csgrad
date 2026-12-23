@@ -8,12 +8,17 @@ title: "Yale MSCS One-Year Admissions Guide: Courses and Program Experience"
 # Yale MSCS 1 year
 
 ## Program Overview
+
 Yale's brand name is top-tier. MSCS 1-year allows deferral by one semester or one year.
 
 If you're a US undergrad, you can try deferring one semester and enrolling in Spring to obtain CPT, which solves the common problem of one-year programs not allowing internships. For detailed steps, please refer to [How to Get CPT with Spring Enrollment](../useful_docs/Spring%20入学如何拿CPT.md). The specific details of CPT approval should be double-checked with the school.
 
+## Which track should you choose?
+
+The one-year General Track focuses on coursework. You can approach a professor about research, but you generally pay your own tuition. On the two-year Thesis Track, you do research with an adviser and write a thesis. Students work as Teaching Fellows for 20 hours a week in all four semesters and receive a full tuition fellowship and a stipend.
 
 ## Admission Threshold & Data Points
+
 Essentially a weighted GPA calculator. In previous years, GRE was strictly cut off at 328. Recent years show signs of loosening, with data points of 325 being admitted.
 ZJU is a feeder school -- in previous years, the CS + ZJU-UIUC joint program could yield 20+ admissions. Internships and research are not considered. The program officially states that "research is not required." They only look at GPA, undergraduate institution, TOEFL, and GRE.
 
@@ -24,18 +29,6 @@ ZJU is a feeder school -- in previous years, the CS + ZJU-UIUC joint program cou
 5. UCSB CS undergrad, GPA 4.0, multiple small company internships in China
 6. NYU CS undergrad, GPA 3.95, GRE 332
 7. UW CS undergrad, GPA 3.9
-
-## Job Outcomes & Data Points
-Average -- mainly because without a US internship, it's very hard to find new grad positions. Job landings mainly rely on TikTok and Amazon recruiting. 24 Fall new grad landing rate was 10%-15%. Overall, not as good as UCB EECS MEng, which is also a one-year program.
-
-Some data points of successful landings:
-1. Wuhan University CS undergrad, one year of TikTok internship in China, landed TikTok new grad upon graduation
-2. Wuhan University Software Engineering undergrad, four-month internship at Ant Group, landed 2 Sigma
-3. Tulane University Math+CS undergrad, no internship, landed a small company
-4. NYU undergrad, had Baidu internship, landed AWS new grad
-5. UW CS undergrad, had AWS intern, landed DoorDash new grad
-6. Waterloo undergrad, four-month small company internship in Canada, landed Google new grad
-7. Yale CS undergrad, three years of startup experience and small company internship, landed Google new grad
 
 ## Student experience in the one-year program
 
@@ -49,8 +42,18 @@ The biggest drawback for job seekers is having only one year. The program doesn�
 
 Overall, I’d recommend the program most to **people looking to renew OPT who want affordable tuition, a light workload and a quick degree, US college graduates with internship experience who want an Ivy League credential and a new-grad job in the US, and mainland Chinese university graduates planning to take that Ivy League name back to China**. If you’re coming straight from a university in mainland China to look for work in the US, or you went to college in the US but haven’t interned, competing for new-grad roles with one fewer internship can be stressful. Then again, with the job market changing so quickly, graduating and landing a job a year earlier could turn out to be a blessing in disguise.
 
-## Which track should you choose?
+## Job Outcomes & Data Points
 
-The one-year General Track focuses on coursework. You can approach a professor about research, but you generally pay your own tuition. On the two-year Thesis Track, you do research with an adviser and write a thesis. Students work as Teaching Fellows for 20 hours a week in all four semesters and receive a full tuition fellowship and a stipend.
+Average -- mainly because without a US internship, it's very hard to find new grad positions. Job landings mainly rely on TikTok and Amazon recruiting. 24 Fall new grad landing rate was 10%-15%. Overall, not as good as UCB EECS MEng, which is also a one-year program.
+
+Some data points of successful landings:
+
+1. Wuhan University CS undergrad, one year of TikTok internship in China, landed TikTok new grad upon graduation
+2. Wuhan University Software Engineering undergrad, four-month internship at Ant Group, landed 2 Sigma
+3. Tulane University Math+CS undergrad, no internship, landed a small company
+4. NYU undergrad, had Baidu internship, landed AWS new grad
+5. UW CS undergrad, had AWS intern, landed DoorDash new grad
+6. Waterloo undergrad, four-month small company internship in Canada, landed Google new grad
+7. Yale CS undergrad, three years of startup experience and small company internship, landed Google new grad
 
 [Two-year program details](../SS/Yale%20MSCS%202year.md) · [Past applications and job searches in the one-year program](../tutorial-basics/yale%20mscs%201%20year.md)
