@@ -1,24 +1,33 @@
 ---
 slug: /A/yale-mscs-1-year
 title: "Hướng dẫn ứng tuyển Yale MSCS một năm (bổ sung): môn học và trải nghiệm chương trình"
-description: "Phần giới thiệu bổ sung về Yale MSCS một năm: khuôn viên và hướng lý thuyết, yêu cầu điểm số trúng tuyển các năm trước, cùng trải nghiệm và trường hợp tìm việc qua các năm thị trường khác nhau."
-sidebar_label: "Yale MSCS 1 năm"
+description: "Tổng hợp trường đại học, điểm số và quá trình tìm việc của các khóa Yale MSCS hệ một năm, cùng những điều có thể rút ra từ số liệu từng năm."
+sidebar_label: "Yale MSCS một năm (bổ sung)"
 ---
 
-# Yale MSCS 1 năm
+# Hồ sơ ứng tuyển và kết quả tìm việc của các khóa Yale MSCS hệ một năm
 
-## Giới thiệu chương trình
-Nhiều chương trình thạc sĩ CS ở các trường danh tiếng là chương trình một năm, như Yale và UC Berkeley. Những nơi có chương trình hai năm thì hoặc cực kỳ khó vào (Stanford MSCS / Stanford MSEE / CMU MSCS), hoặc đơn giản là không có, ví dụ MIT EECS (cách duy nhất để có bằng thạc sĩ MIT EECS là bỏ dở chương trình PhD MIT EECS). Vì vậy, Yale là lựa chọn được nhiều sinh viên CS ở Trung Quốc ưa chuộng để thực hiện giấc mơ học ở một trường top 10. Khuôn viên Yale rất đẹp, giống Hogwarts, và nhóm lý thuyết CS của Yale rất mạnh.
+Nếu bạn đang chọn chương trình, hãy xem trước [lịch học, cuộc sống trong trường và mùa tuyển dụng thu của hệ một năm](../A/Yale%20MSCS.md) hoặc đọc thẳng [yêu cầu về luận văn và trợ giảng của hệ hai năm](../SS/Yale%20MSCS%202year.md). Trang này giữ lại một số mẫu nhỏ do các khóa trước tổng hợp để bạn đối chiếu với hồ sơ của mình.
 
-## Xu hướng tuyển sinh và dữ liệu tiêu biểu
-Yale cực kỳ coi trọng các chỉ số cứng. Theo dữ liệu cộng đồng chia sẻ, thực tập không được tính, bài báo ở hội nghị hàng đầu cũng không được tính, chỉ có ba thứ trong hồ sơ là quan trọng: GPA >= 3.8, GRE >= 328, TOEFL >= 105. (Lưu ý: Từ mùa tuyển sinh Fall 2024 và Fall 2025, đã có trường hợp trúng tuyển với điểm GRE 325 hoặc 322. Tuy nhiên, bản chất tuyển sinh của Yale MSCS như một cỗ máy tính điểm có trọng số quy mô lớn thì không thay đổi.) Không yêu cầu kinh nghiệm nghiên cứu; trang web chính thức cũng ghi rõ: "Đây không phải là bằng nghiên cứu, nên không yêu cầu kinh nghiệm nghiên cứu."
+## Nên hiểu thế nào về điểm số khi ứng tuyển?
 
-Người trúng tuyển từ Trung Quốc đại lục phần lớn đến từ các trường 985 (năm 2022, riêng Zhejiang University đã có gần 20 người được Yale nhận). Sinh viên đại học quốc tế đa dạng hơn, nhưng điểm chung là trường danh tiếng + GPA cao.
+Các bài chia sẻ trước đây thường nhắc đến bộ ba GPA 3.8, GRE 328 và TOEFL 105. Đến các kỳ nhập học mùa thu năm 2024 và 2025, đã có trường hợp trúng tuyển với GRE 325 và 322. [Khoa Khoa học máy tính Yale](https://engineering.yale.edu/academic-study/departments/computer-science/graduate-study/master-science-program) cũng cho biết không có ngưỡng điểm cứng cho các kỳ thi chuẩn hóa.
 
-## Kết quả việc làm và dữ liệu thực tế
-Năm 2023 khá khó khăn (theo dữ liệu từ những người xung quanh, trong hơn 30 sinh viên chỉ có hai người tìm được việc). Nhìn chung, kết quả phụ thuộc nhiều vào tình hình thị trường lao động năm đó, thị trường tốt thì kết quả tốt hơn. Tuy nhiên, so với UC Berkeley EECS MEng cũng là chương trình một năm, Yale MSCS không có lợi thế rõ rệt. Chương trình phù hợp với người đã có nhiều kinh nghiệm thực tập hoặc kinh nghiệm SDE chính thức ở Trung Quốc trước khi đến Yale MSCS.
+Trong số những người học đại học ở Trung Quốc đại lục, nhiều bạn đến từ các trường thuộc Dự án 985, đặc biệt là Đại học Chiết Giang. Một bạn nhớ rằng năm 2022 có gần 20 sinh viên Đại học Chiết Giang trúng tuyển. Một thống kê khác của các khóa trước gộp sinh viên ngành CS của Đại học Chiết Giang với sinh viên chương trình liên kết giữa trường này và UIUC, tổng cộng hơn 20 người. Phạm vi thống kê khác nhau nên không thể cộng hai con số này.
 
-1. Cử nhân CS tại Wuhan University, GPA 3.89, một năm thực tập tại ByteDance, tốt nghiệp Yale thì vào TikTok ở Mỹ
-2. Cử nhân CS tại UT, tốt nghiệp Yale MSCS thì vào Google
-3. Cử nhân CS tại UT, GPA 3.96, thực tập tại Microsoft Suzhou, tốt nghiệp Yale MSCS thì vào Databricks
-4. Cử nhân CS tại UCSD, ba tháng thực tập tại Nokia, tốt nghiệp Yale MSCS thì vào IXL
+Những bạn học đại học ngoài Trung Quốc đại lục đến từ nhiều trường hơn, nhưng thường có điểm chung là GPA cao. Nếu thích lý thuyết, bạn có thể tìm hiểu thêm các môn học và nhóm nghiên cứu về khoa học máy tính lý thuyết tại Yale.
+
+## Trải nghiệm tìm việc qua từng năm
+
+Năm 2023, một bạn hỏi thăm tình hình tìm việc của hơn 30 người xung quanh. Tại thời điểm đó chỉ có hai người tìm được việc. Một thống kê khác về khóa tốt nghiệp năm 2024 ước tính khoảng 10%–15% đã có việc. Cả hai đều thiếu dữ liệu theo dõi đến cùng nên không thể coi đây là tỷ lệ có việc làm cuối cùng của cả khóa hay dựa vào đó để kết luận khóa nào dễ tìm việc hơn.
+
+Một số bạn khóa trước cho biết TikTok và Amazon có khá nhiều cơ hội phỏng vấn. Cũng có người thấy nếu chỉ xét chuyện tìm việc, Yale không có lợi thế rõ rệt so với MEng EECS tại UC Berkeley, cũng kéo dài một năm. Nếu trước khi nhập học bạn từng thực tập dài hạn ở Trung Quốc hoặc làm phát triển phần mềm toàn thời gian, bạn sẽ có sẵn dự án cụ thể để kể khi phỏng vấn ngay từ đầu năm học.
+
+## Một số trường hợp của các khóa trước
+
+Các trường hợp dưới đây có thể trùng với ví dụ ở trang chính.
+
+1. Cử nhân CS tại Đại học Vũ Hán, GPA 3.89, thực tập một năm tại ByteDance, tốt nghiệp xong vào đội ngũ TikTok tại Mỹ.
+2. Cử nhân CS tại UT, tốt nghiệp xong vào Google.
+3. Cử nhân CS tại UT, GPA 3.96, từng thực tập tại Microsoft ở Tô Châu, tốt nghiệp xong vào Databricks.
+4. Cử nhân CS tại UCSD, thực tập 3 tháng tại Nokia, tốt nghiệp xong vào IXL.
