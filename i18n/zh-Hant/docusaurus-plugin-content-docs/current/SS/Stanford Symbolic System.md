@@ -1,6 +1,6 @@
 ---
 slug: stanford-symbolic-system
-description: "Stanford Symbolic Systems 是需要完成 thesis 的交叉研究項目。這裡介紹計算機、人文與認知方向的背景要求和往屆錄取案例。"
+description: "Stanford Symbolic Systems 是需要撰寫碩士論文的跨學科研究項目。這裡介紹計算機、人文與認知方向的背景要求和往屆錄取案例。"
 title: "Stanford Symbolic Systems 申請指南：課程與項目體驗"
 sidebar_label: "Stanford Symbolic Systems"
 ---
@@ -8,22 +8,25 @@ sidebar_label: "Stanford Symbolic Systems"
 # Stanford Symbolic Systems
 
 ## 項目介紹 {#项目介绍}
-research based program，項目定位參考MIT CSE，SS為交叉項目，系裡面希望
-同學懂以下方面中的至少兩個：
-computer science, linguistics, philosophy, psychology, neuroscience, mathematics, statistics, communication, and education
 
-需要完成thesis，需要有research 經歷，推薦信最好是科研推
+Stanford Symbolic Systems 是一個研究型項目，定位可以參考 MIT CSE。這個項目很強調學科交叉，系裡希望申請者對以下學科中的至少兩門有所瞭解。
 
-項目非常看重diversity，需要體現自己在“Humanities and Social Sciences”上的貢獻
+計算機科學、語言學、哲學、心理學、神經科學、數學、統計學、傳播學和教育學。
 
-## 錄取bar和dp {#录取bar和dp}
-external admission rate為5%
+申請時需要有科研經歷，推薦信最好也請科研導師來寫。入學後還要完成碩士論文。
 
-1. Stanford Symbolic System 本科 gpa 3.9，3* 微軟實習
-2. rice physics+english+ds本科，gpa 3.93，有一篇pub
-3. duke 崑山本科 ds本科 gpa3.91，做了兩年半的RA,有兩篇二作
-4. 印度同學，gpa 9.25，申請時候有三篇中了的cv會議
-5. Vassar College 認知科學本科 申請時候中了一篇iccv
+項目非常看重背景的多樣性，申請時要寫清楚自己在人文和社會科學領域做過哪些貢獻。
 
-## 找工情況 {#找工情况}
-1. 有Rice物理+英語本科、輔修ds的同學，2024–2026讀這個碩士，2025年小廠 Customer Success Engineer實習，2026年apple Battery Analytics & Machine Learning團隊實習。
+## 錄取偏好和往年案例 {#录取偏好和往年案例}
+
+校外申請者的錄取率為 5%。
+
+1. Stanford Symbolic Systems 本科，GPA 3.9，有 3 段微軟實習經歷。
+2. Rice 本科，專業背景涵蓋物理、英語和數據科學，GPA 3.93，發表過一篇論文。
+3. 崑山杜克大學數據科學本科，GPA 3.91，做過兩年半的 RA，有兩篇二作論文。
+4. 一位印度同學，GPA 9.25，申請時已有三篇論文被計算機視覺領域的會議錄用。
+5. Vassar College 認知科學本科，申請時已有一篇論文被 ICCV 錄用。
+
+## 求職情況 {#求职情况}
+
+1. 一位同學本科在 Rice 主修物理和英語，輔修數據科學，2024–2026 年就讀於這個碩士項目。2025 年在小廠做 Customer Success Engineer 實習，2026 年在 Apple 的 Battery Analytics & Machine Learning 團隊實習。

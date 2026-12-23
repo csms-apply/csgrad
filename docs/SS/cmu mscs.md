@@ -3,33 +3,51 @@ slug: cmu-mscs
 sidebar_position: 1
 title: "CMU MSCS 申请指南：课程与项目体验"
 sidebar_label: "CMU MSCS"
-description: "CMU MSCS 的 AI、Theory、System 课程要求与选课体验，介绍 CSAPP、数据库、深度学习系统等课程，并附往届录取和求职案例。"
+description: "介绍 CMU MSCS 的课程要求和选课体验，涵盖计算机系统基础、数据库、深度学习系统等课程，并附往届录取和求职案例。"
 ---
 
 # CMU MSCS
 
 ## 项目介绍
-scs王牌项目，选课非常灵活，基本可以选到所有想上的cs课，整个scs所有计算机相关的课程，mscs项目随意选且有优先权，录取后需要上15213 csapp这门课，不过也可以不上，来美国之后再上。同学基本要么是中国人，要么是印度人。允许defer（23 fall offer上明确说了可以defer）。一般三个学期上八门课左右（96–108 qualifying units），其中 AI / Theory / System 三个方向各至少一门，课程还是比较很有意思，比如Deep Learning System，课程内容主要是GPU programming ，proj 是造一个简易版本的pytorch，这种课至少我本科所在的陆本是开不出来的。这门课的评测系统也对校外的同学开放，还有一些比较出名的课比如cmu 15445(db)等，如果来的早可能碰到某github 3k star+ 大佬当你ta，当然15445也是对校外同学开放评测的， 每年的proj 都有一些变化，可以做做
+
+CMU MSCS 是计算机学院（SCS）的王牌项目。选课非常自由，SCS 里和计算机相关的课基本都能选，MSCS 的同学还有选课优先权，想上的课一般都能选到。
+
+录取后要修 15-213（CSAPP），不急着提前上，到了美国再修也可以。项目里的同学大多来自中国和印度。2023 年秋季的录取通知里还明确写了可以延期入学。
+
+大家一般用三个学期修完 8 门左右的课，共需修满 96–108 个符合毕业要求的学分。人工智能（AI）、理论（Theory）和系统（System）三个方向各至少修一门课。
+
+我觉得有两门课特别有意思：
+
+- **深度学习系统（Deep Learning Systems）**：主要讲 GPU 编程，课程项目是自己写一个简易版的 PyTorch。至少在我读本科时，国内的母校还开不出这样的课。
+- **数据库（15-445）**：这门课在 CMU 很有名。来得早的话，说不定还能碰到那位 GitHub 项目拿了 3,000 多颗星的大佬给你当助教。每年的课程项目都会有些变化，值得动手做一做。
+
+这两门课的评测系统都对校外学生开放。
 
 ![CMU 选课时间表：Infra / Backend、MLE / Research 和 AI Agent 三个方向](/img/cmu-courses.svg)
 
 ## 录取偏好
-对 GPA 要求极为严格，且明显偏好美本。对于陆本申请，基本仅招收 Target School（清北 + 华五），在这范围外就别捐申请费了，并且三维成绩（GPA、GRE、TOEFL）都需极为顶。往年(24 fall)录取率仅 5%，25 fall由于需要扩招以为 PhD 提供fund，录取率提升至 10%, 但是依然很难。
 
-2023年收到了2073份申请，录取了107个，来了67个
-## 录取dp
-1. 某华5 22届cs本科rk1
-2. ucsd cs本科,gpa 3.94, bay area 4 month 后端实习
-3. 清华22届cs本科gpa top 5%
-4. Smith College本科 gpa3.8，Goldman Sachs+bytedance全职经历（合计三年）
-5. iit cs本科 gpa 9.7/10
-6. iit cs本科,gpa 9.2/10, de shaw 一年全职
-7. iit cs本科，gpa 9.58/10，微软三年全职
-8. University of Maryland cs本科，辅修统计，2026–2027读CMU MSCS；硕士前有2025、2026年TikTok后端实习。
+项目对 GPA 的要求非常高，明显偏好美本。陆本录取基本集中在清北和华五，而且 GPA、GRE 和托福成绩都得很突出。如果本科院校不在这个范围内，我的建议是省下这笔申请费。
 
-## ng找工情况
-无敌，各种量化(citadel、pointer72、jane street、jump trading)，剩下的也能保底大厂（但是这并不是因为cmu mscs的title有多大加持，主要是因为在读生的经历特别强，动辄github 3k+ star/pointer72 qr intern/微软三年全职经历）
+2023 年，项目共收到 2,073 份申请，录取 107 人，最终有 67 人入学。2024 年秋季的录取率只有 5%。2025 年秋季，为了给博士生提供资助，项目扩大了招生规模，录取率升到 10%，但依然很难进。
 
-![](/img/cmumscscarrer.png)
+## 录取案例
 
-1. cmu cs本科，2023年硕士毕业，本科有两段amazon sde intern，2023年上岸amazon sde全职。
+1. 华五某校 2022 届 CS 本科，排名第一。
+2. UCSD CS 本科，GPA 3.94，在湾区做过 4 个月的后端实习。
+3. 清华 2022 届 CS 本科，GPA 排名前 5%。
+4. Smith College 本科，GPA 3.8，在 Goldman Sachs 和字节跳动累计全职工作了三年。
+5. IIT CS 本科，GPA 9.7/10。
+6. IIT CS 本科，GPA 9.2/10，在 D. E. Shaw 全职工作了一年。
+7. IIT CS 本科，GPA 9.58/10，在微软全职工作了三年。
+8. University of Maryland CS 本科，辅修统计，2026–2027 年就读于 CMU MSCS。读研前，分别在 2025 年和 2026 年做过 TikTok 后端实习。
+
+## 应届生求职情况
+
+找工表现很强。有人去了 Citadel、Point72、Jane Street、Jump Trading 等量化公司，其他同学基本也能进大厂。
+
+我觉得这主要跟同学们入学前的经历有关，不能全算在 CMU MSCS 这块招牌上。有人做的 GitHub 项目拿了 3,000 多颗星，有人在 Point72 做过量化研究实习，还有人在微软全职工作了三年。
+
+![CMU MSCS 毕业生就业情况](/img/cmumscscarrer.png)
+
+1. CMU CS 本科，2023 年硕士毕业。本科期间在 Amazon 做过两段软件开发工程师（SDE）实习，2023 年拿到了 Amazon 的 SDE 全职岗位。

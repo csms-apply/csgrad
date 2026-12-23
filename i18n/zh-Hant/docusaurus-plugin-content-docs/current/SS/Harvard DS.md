@@ -1,6 +1,6 @@
 ---
 slug: harvard-ds
-description: "Harvard DS 的跨校選課體驗與往屆錄取背景，附 CS、數學、統計等申請者案例，以及科技公司和金融行業的就業去向。"
+description: "Harvard DS 的跨校選課體驗與往屆錄取背景，附 CS、數學、統計等專業的申請案例，以及科技公司和金融行業的就業去向。"
 title: "Harvard DS 申請指南：課程與項目體驗"
 sidebar_label: "Harvard DS"
 ---
@@ -8,27 +8,32 @@ sidebar_label: "Harvard DS"
 # Harvard DS
 
 ## 項目介紹 {#项目介绍}
-一門ds項目，可以選harvard、mit的課程，拿兩張校園卡，很爽
 
-## 錄取bar 和dp {#录取bar-和dp}
-錄取競爭激烈，錄取率大約 8%，每年大約有 1300+ 申請者，最終錄取 70 人左右。往年錄取的學生背景非常強，國內基本都是清北復交或者其他 985 名校，美本則主要來自 UCB、UCLA、UIUC、UMich、UPenn 等 CS、統計、數學強校。
+讀哈佛的數據科學碩士，既能選哈佛的課，也能去 MIT 上課。手裡拿著兩張校園卡，確實很爽。
 
-申請者的 GPA 普遍在 3.9+，CS 和統計背景的申請人較多，少部分申請者來自計算生物
+## 錄取門檻與案例 {#录取门槛与案例}
 
-1. OSU math+cs本科gpa 3.96,多段TA經歷，兩年RA經歷
-2. top 10 文理學院cs+economics本科， gpa4.0, 一年TA經歷，meta university intern+Morgan Stanley intern
-3. 西交利物浦本科，gpa 3.89，伯克利交換，兩年RA經歷無實習
-4. UNCC economics本科，minor math, gpa4.0, 有ibm+lenovo  intern
-5. ut 本科，major economics， gpa3.95，多段加拿大本地實習
-6. Vanderbilt University math+cs本科，gpa 3.9, meta ds intern, 多段RA經歷
-## 就業情況 {#就业情况}
-很多hedge fund，主要做trader，tech 主要是Google、Facebook、Amazon、Microsoft
+Harvard DS 的競爭很激烈。往年資料中提到的錄取率約為 8%，申請和錄取人數分別為每年 1,300 多人和約 70 人。按人數推算的錄取率低於 8%，這兩組數據是否對應同一年、採用同一統計口徑，還有待核實。
 
-1. nyu economics本科，intuitive intern, 上岸ai 獨角獸
-2. 西交利物浦本科 上岸美國運通
+往年錄取的同學背景都很強。陸本同學基本來自清北復交或其他 985 名校。美本同學則主要來自 UCB、UCLA、UIUC、UMich、UPenn 等 CS、統計或數學實力很強的學校。
 
-3. 多大統計+經濟本科，2026年碩士畢業，2025年google ds intern，2026年上岸google ds全職。
+申請人的 GPA 普遍在 3.9 以上，本科讀 CS 和統計的比較多，也有少數人學的是計算生物學。
+
+1. OSU 本科，學的是數學和 CS，GPA 3.96，有多段 TA 經歷，做過兩年 RA。
+2. 排名前 10 的文理學院本科，學的是 CS 和經濟學，GPA 4.0，做過一年 TA，參加過 Meta University 實習項目，也在 Morgan Stanley 實習過。
+3. 西交利物浦大學本科，GPA 3.89，去伯克利交換過，做過兩年 RA，沒有實習經歷。
+4. UNCC 本科，主修經濟學，輔修數學，GPA 4.0，在 IBM 和聯想實習過。
+5. UT 本科，主修經濟學，GPA 3.95，在加拿大有多段本地實習經歷。
+6. Vanderbilt University 本科，學的是數學和 CS，GPA 3.9，在 Meta 做過數據科學實習，有多段 RA 經歷。
+
+## 求職情況 {#求职情况}
+
+不少同學去了對沖基金，主要做交易員。科技公司方面，主要去向有 Google、Facebook、Amazon 和 Microsoft。
+
+1. NYU 經濟學本科，在 Intuitive 實習過，畢業後進了一家 AI 獨角獸公司。
+2. 西交利物浦大學本科，畢業後去了美國運通。
+3. 多倫多大學本科，學的是統計和經濟學。2025 年在 Google 做數據科學實習，2026 年碩士畢業，同年拿到 Google 的數據科學全職崗位。
 
 ## 轉博情況 {#转博情况}
 
-CS 領域的年輕教授較少，部分教授帶 PhD 的意願不強，申請博士的話需要主動找導師
+CS 方向的年輕教授比較少，有些教授帶博士生的意願也不強。想讀博的話，得主動聯繫導師。

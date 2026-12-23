@@ -2,32 +2,38 @@
 slug: harvard-hds
 title: "Harvard HDS 申请指南：课程与项目体验"
 sidebar_label: "Harvard HDS"
-description: "Harvard HDS 的必修课开在生物统计方向，capstone 与医院合作。本文介绍跨校选课、科研资源，以及不同本科背景的申请案例。"
+description: "Harvard HDS 的必修课由生物统计系开设，毕业项目通常与医院合作。本文介绍跨校选课、科研资源，以及不同本科背景的申请案例。"
 ---
+
 # Harvard HDS
 
+Harvard HDS 本质上就是个数据科学（DS）项目，只是必修课由生物统计系开设。没学过生物也能读。
 
-完完全全就是一个DS program, 只是必修课是在Biostatistics下开的，不会生物也能学，Capstone一般是和Harvard附属的几家医院，比如Dana Farber Cancer Institute等等做一个semester long DS program
+毕业项目（Capstone）一般和哈佛的附属医院合作，历时一个学期。同学们会和 Dana-Farber Cancer Institute 等机构一起做数据科学项目。
 
-选课超级自由，MIT Harvard 其他学院的课随便选
+选课很自由，哈佛其他学院和 MIT 的课都可以选。
 
-## 录取bar和标准
-每年15-20人，陆本清北华5，美本则主要来自 UCB、UCLA、UIUC、UMich、UPenn、UChicago, UCSD这种名校和 U Toronto
-1. University of Colorado Denver， economics+math本科，gpa3.99，多段证券公司实习，北大一年RA
-2. Mount Holyoke College 统计本科，gpa 3.9，本校半年RA
-3. uiuc统计+经济本科，gpa4.0
-4. usc本科gpa3.95, 多段ds intern
-5. 多大ai本科，gpa3.9, 多段RA经历
-6. Wake Forest University本科，cs+统计本科，多段ds intern
-7. 香港城市大学应用数学本科， gpa 4.01, 多段ds intern
-8. uncc economics+统计本科，gpa4.0
+## 录取门槛与案例
 
-## 找工情况
-一直是100%（Intern+FT), 前几届去向不完全统计包括Goldman Sachs, Facebook, Verily, Wayfair, Aetna, Microsoft AI, Google, BCG 等等
+每年招 15–20 人。陆本同学主要来自清北和华五，美本同学主要来自 UCB、UCLA、UIUC、UMich、UPenn、UChicago、UCSD 等名校，还有同学来自加拿大的多伦多大学。
 
-1. 北外工商管理本科，2020年HDS硕士毕业，MilliporeSigma ds intern，2020年上岸Aetna ds全职，2026年转google ds全职。
+1. University of Colorado Denver 本科，学的是经济学和数学，GPA 3.99，有多段券商实习经历，在北大做过一年 RA。
+2. Mount Holyoke College 统计学本科，GPA 3.9，在本校做过半年 RA。
+3. UIUC 本科，学的是统计和经济学，GPA 4.0。
+4. USC 本科，GPA 3.95，有多段数据科学实习经历。
+5. 多伦多大学 AI 本科，GPA 3.9，有多段 RA 经历。
+6. Wake Forest University 本科，学的是 CS 和统计，有多段数据科学实习经历。
+7. 香港城市大学应用数学本科，GPA 4.01，有多段数据科学实习经历。
+8. UNCC 本科，学的是经济学和统计，GPA 4.0。
+
+## 求职情况
+
+把实习和全职都算上，求职成功率一直是 100%。据不完全统计，前几届同学的去向包括 Goldman Sachs、Facebook、Verily、Wayfair、Aetna、Microsoft AI、Google 和 BCG 等。
+
+1. 北外工商管理本科，在 MilliporeSigma 做过数据科学实习。2020 年从 HDS 硕士项目毕业，同年入职 Aetna，2026 年跳槽到 Google，两份工作都是数据科学方向的全职岗位。
 
 ## 转博情况
-身边读博几乎没有，全是找工，但是科研资源很丰富，可以联系上哈佛附属医院相关教授做科研
 
-科研实习机会很多，学院和波士顿的各大医院，研究机构都有合作
+我身边的同学几乎都去找工作了，很少有人读博。不过，项目的科研资源很丰富，想做研究的话，可以联系哈佛附属医院的教授。
+
+学院和波士顿的各大医院、研究机构都有合作，科研实习的机会也很多。

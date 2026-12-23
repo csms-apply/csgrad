@@ -1,6 +1,6 @@
 ---
 slug: harvard-ds
-description: "Harvard DS 的跨校选课体验与往届录取背景，附 CS、数学、统计等申请者案例，以及科技公司和金融行业的就业去向。"
+description: "Harvard DS 的跨校选课体验与往届录取背景，附 CS、数学、统计等专业的申请案例，以及科技公司和金融行业的就业去向。"
 title: "Harvard DS 申请指南：课程与项目体验"
 sidebar_label: "Harvard DS"
 ---
@@ -8,27 +8,32 @@ sidebar_label: "Harvard DS"
 # Harvard DS
 
 ## 项目介绍
-一门ds项目，可以选harvard、mit的课程，拿两张校园卡，很爽
 
-## 录取bar 和dp
-录取竞争激烈，录取率大约 8%，每年大约有 1300+ 申请者，最终录取 70 人左右。往年录取的学生背景非常强，国内基本都是清北复交或者其他 985 名校，美本则主要来自 UCB、UCLA、UIUC、UMich、UPenn 等 CS、统计、数学强校。
+读哈佛的数据科学硕士，既能选哈佛的课，也能去 MIT 上课。手里拿着两张校园卡，确实很爽。
 
-申请者的 GPA 普遍在 3.9+，CS 和统计背景的申请人较多，少部分申请者来自计算生物
+## 录取门槛与案例
 
-1. OSU math+cs本科gpa 3.96,多段TA经历，两年RA经历
-2. top 10 文理学院cs+economics本科， gpa4.0, 一年TA经历，meta university intern+Morgan Stanley intern
-3. 西交利物浦本科，gpa 3.89，伯克利交换，两年RA经历无实习
-4. UNCC economics本科，minor math, gpa4.0, 有ibm+lenovo  intern
-5. ut 本科，major economics， gpa3.95，多段加拿大本地实习
-6. Vanderbilt University math+cs本科，gpa 3.9, meta ds intern, 多段RA经历
-## 就业情况
-很多hedge fund，主要做trader，tech 主要是Google、Facebook、Amazon、Microsoft
+Harvard DS 的竞争很激烈。往年资料中提到的录取率约为 8%，申请和录取人数分别为每年 1,300 多人和约 70 人。按人数推算的录取率低于 8%，这两组数据是否对应同一年、采用同一统计口径，还有待核实。
 
-1. nyu economics本科，intuitive intern, 上岸ai 独角兽
-2. 西交利物浦本科 上岸美国运通
+往年录取的同学背景都很强。陆本同学基本来自清北复交或其他 985 名校。美本同学则主要来自 UCB、UCLA、UIUC、UMich、UPenn 等 CS、统计或数学实力很强的学校。
 
-3. 多大统计+经济本科，2026年硕士毕业，2025年google ds intern，2026年上岸google ds全职。
+申请人的 GPA 普遍在 3.9 以上，本科读 CS 和统计的比较多，也有少数人学的是计算生物学。
+
+1. OSU 本科，学的是数学和 CS，GPA 3.96，有多段 TA 经历，做过两年 RA。
+2. 排名前 10 的文理学院本科，学的是 CS 和经济学，GPA 4.0，做过一年 TA，参加过 Meta University 实习项目，也在 Morgan Stanley 实习过。
+3. 西交利物浦大学本科，GPA 3.89，去伯克利交换过，做过两年 RA，没有实习经历。
+4. UNCC 本科，主修经济学，辅修数学，GPA 4.0，在 IBM 和联想实习过。
+5. UT 本科，主修经济学，GPA 3.95，在加拿大有多段本地实习经历。
+6. Vanderbilt University 本科，学的是数学和 CS，GPA 3.9，在 Meta 做过数据科学实习，有多段 RA 经历。
+
+## 求职情况
+
+不少同学去了对冲基金，主要做交易员。科技公司方面，主要去向有 Google、Facebook、Amazon 和 Microsoft。
+
+1. NYU 经济学本科，在 Intuitive 实习过，毕业后进了一家 AI 独角兽公司。
+2. 西交利物浦大学本科，毕业后去了美国运通。
+3. 多伦多大学本科，学的是统计和经济学。2025 年在 Google 做数据科学实习，2026 年硕士毕业，同年拿到 Google 的数据科学全职岗位。
 
 ## 转博情况
 
-CS 领域的年轻教授较少，部分教授带 PhD 的意愿不强，申请博士的话需要主动找导师
+CS 方向的年轻教授比较少，有些教授带博士生的意愿也不强。想读博的话，得主动联系导师。

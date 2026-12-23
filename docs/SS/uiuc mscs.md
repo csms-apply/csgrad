@@ -1,6 +1,6 @@
 ---
 slug: uiuc-mscs
-description: "UIUC MSCS 是研究导向的 CS 硕士，与授课型 MCS 不同。这里整理导师联系、录取偏好和案例，并记录资助保证方面的更新。"
+description: "UIUC MSCS 是研究型硕士项目，与授课型 MCS 不同。这里介绍申请前联系导师的建议、项目的资助安排，以及往届同学的录取和求职情况。"
 title: "UIUC MSCS 申请指南：课程与项目体验"
 sidebar_label: "UIUC MSCS"
 ---
@@ -9,39 +9,34 @@ sidebar_label: "UIUC MSCS"
 
 ## 项目介绍
 
-UIUC 下面的王牌旗舰项目，可以当成phd申请，最好申请前陶瓷。官方不保证 fully funded（Grainger 只对 PhD 保证资助）, target phd。本校生有5year bs-ms项目，读的就是MSCS（review 注：一些25 fall朋友反馈， UIUC MSCS已经不再保证fully funded，这样看来性价比有所降低）
+UIUC MSCS 是学校的王牌项目之一，偏重科研，适合打算继续读博的同学。UIUC 本校生还可以走五年制本硕连读（BS-MS）这条路，硕士阶段读的就是 MSCS。
 
-
-
-
+资助方面，Grainger 工程学院只对 PhD 学生保证提供资助。几位 2025 年秋季入学的同学反馈，MSCS 已经不再保证提供全额资助。这样一来，项目的性价比就打了点折扣。
 
 ## 录取偏好
 
-难度极高，申请前最好陶瓷，UIUC CS教授说，2023录取率2427人申请，103 offer。录取率为4.2%，详情参照下图
+这个项目很难进，建议按申请 PhD 的标准准备，递交申请前最好先联系导师。
 
+据 UIUC CS 教授介绍，2023 年共有 2,427 人申请，项目发出了 103 份录取通知，录取率约为 4.2%。具体数据见下图。
 
+![UIUC MSCS 2023 年申请和录取数据](/img/uiucmscs.png)
 
-![](/img/uiucmscs.png)
+## 录取案例
 
+1. UIUC CS 和数学本科，GPA 4.0。
+2. IIT CS 本科，女生，排名第一。
+3. 多伦多大学计算机工程（CE）本科，辅修 AI，在中信和一家加拿大小厂实习过。
+4. Monash University CS 本科，GPA 4.0。
+5. UIUC CS 本科，GPA 3.91。
+6. UBC CS 和数学本科，女生，有三年研究助理（RA）经历。
+7. McMaster University 机电工程本科，GPA 11/12。
 
-## 录取dp
+## 求职案例
 
-1. uiuc cs+math本科gpa4.0
-2. iit cs本科女生rk1
-3. university of toronto ce本科+ai minor，中信实习+加拿大小厂实习
-4. monash 大学本科cs gpa 4.0
-5. uiuc cs本科gpa 3.91
-6. ubc cs+math本科女生，三年RA经验
-7. McMaster University Mechatronics Engineering本科 gpa 11/12
-
-
-## 找工dp
-
-1. iit cs本科女生有印度小厂累计十个月实习，上岸amazon sde intern
-2. UIUC CS本科，上岸苹果实习，最后去了open ai 当sde
-3. uiuc cs本科，有小厂实习，上岸databricks 实习
-4. uiuc cs本科，上岸dbx ds intern
-5. uiuc cs本科上岸芝加哥小厂Intern
-6. iit cs本科女生有多段research intern上岸jp morgan quant ai
-
-7. ut cs本科，微软swe intern，2022年起在apple做swe全职，同时读UIUC thesis-track MSCS。
+1. IIT CS 本科，女生，在印度小厂累计实习了 10 个月，拿到了 Amazon 的软件开发工程师（SDE）实习。
+2. UIUC CS 本科，拿到了 Apple 的实习，最后去了 OpenAI 做 SDE。
+3. UIUC CS 本科，有小厂实习经历，拿到了 Databricks 的实习。
+4. UIUC CS 本科，拿到了 DBX 的数据科学（DS）实习。
+5. UIUC CS 本科，拿到了芝加哥一家小厂的实习。
+6. IIT CS 本科，女生，有多段科研实习经历，拿到了 J.P. Morgan 的 Quant AI 岗位。
+7. UT CS 本科，曾在微软做软件工程师（SWE）实习。2022 年起在 Apple 全职做 SWE，同时就读于 UIUC MSCS 论文方向。

@@ -8,52 +8,54 @@ sidebar_label: "Stanford ICME"
 # Stanford ICME
 
 ## 項目介紹 {#项目介绍}
-對數學背景要求很高，如果本科修了很多ds方面的課，或者你就是ds專業本科
-，那麼到時候可以考慮申請一下ICME ds track，進可當quant 退可當sde，非常靈活。 ICME 分為四個 track：
-General 、Data Science
-、Imaging Science
-、MCF，其中錄取難度： MCF > general > data science > imaging science
 
-## 錄取bar和dp {#录取bar和dp}
-幾乎一定得是target school，國內是清北華5(陸本往年招生人數幾乎只招1人，對於陸本申請icme的難度可能堪比申請SSS的項目)，美國得至少是ucsd 這個級別的學校以上，一般錄的人比較多的都來自HYPSM+Caltech，再加上UC系學校，CMU，UIUC等。歐洲大陸是牛劍+巴黎綜合理工，加拿大是UWaterloo 和UofT。零星有一些別的學校的，但是需要別的方面很出彩（推薦信強度很大或者有很好的connection）
+Stanford ICME 對數學背景的要求很高。如果你本科就讀數據科學專業，或者修過很多相關課程，可以考慮申請 ICME 的 Data Science 方向。這個方向很靈活，畢業後可以做量化，也可以做 SDE。
 
+ICME 有四個方向。按我的判斷，錄取難度從高到低依次是 MCF、General、Data Science 和 Imaging Science。
 
-不同的track 的class size都是不同的：
-大概就是MCF 10人、general 20人、data science 20人、imaging science 0-5人，但是總體都偏好有不錯數學背景的學生
+## 錄取偏好 {#录取偏好}
 
-。ds方向適合轉碼和ml/ai背景的同學
+錄取的同學幾乎都來自目標院校。陸本主要是清北和華五，往年通常一年只錄 1 人。對陸本同學來說，申請 ICME 的難度可能跟申請 SSS 檔的項目差不多。
 
-2024 fall錄取情況： PhD 錄取人數：10 人
+美本一般至少要到 UCSD 這個級別。錄取人數較多的學校有 HYPSM、Caltech、加州大學系統的幾所學校、CMU 和 UIUC 等。歐洲主要是牛津、劍橋和巴黎綜合理工，加拿大主要是滑鐵盧大學和多倫多大學。
 
-Master 錄取人數：50 人左右(每年都比較穩定)
+偶爾也有其他學校的同學被錄取，但往往要在別的方面很出彩，比如有分量很重的推薦信，或者有很強的人脈。
 
-往年dp: 
+各方向每屆人數差別很大。MCF 約 10 人，General 和 Data Science 各約 20 人，Imaging Science 只有 0–5 人。四個方向都偏好數學基礎紮實的同學。想轉碼，或者有 ML、AI 背景的同學，可以重點考慮 Data Science 方向。
 
-1. columbia ds本科(gpa 3.9)，google  intern
-2. princeton math本科
-3. 巴黎理工22屆數學系第一名
-4. ucb ds+math 本科
-5. University of Stuttgart 本科gpa1.3/1.0(相當於美本gpa 3.9+)
-6. uci math + quantitative economics本科，gpa 3.9
-7. uwaterloo pure math + stat + mathfin 3major + cs minor 本科， gpa 3.95+
-8. uwaterloo stat + farm 本科，gpa 3.95+
-9. thu 本科 優秀畢業生
-10. uiuc math + stat + cs 本科
-11. uiuc cs 本科
-12. cmu math 本科，gpa 3.8+
-13. cmu computational finance 本科，紐約投行/小hf 4yoe trader
-14. ruc 本科，gpa 3.9+
+2024 年秋季，博士項目錄取了 10 人，碩士項目錄取了約 50 人。碩士項目每年的錄取人數比較穩定。
 
+### 往年錄取案例 {#往年录取案例}
 
-## 找工情況 {#找工情况}
-認識的找的都很好，一小部分去Quant Finance Industry 的有（一般都是PhD） Citadel、Jane Street，Jump Trading, ArrowStreet, Vanguard, Squarepoint等，還有各個賣方
-剩下的大部分去Tech Industry做sde/ds/mle/as/rs，比如 Google、Facebook、NVIDIA、Snowflake, Netflix，Amazon，Tiktok 等，還有一些unicorn startup。也有一小部分的人去灣區附近的Research Lab，不過現在川普上臺後中國人得要有綠卡才能去了
+1. Columbia 數據科學本科，GPA 3.9，有 Google 實習經歷。
+2. Princeton 數學本科。
+3. 巴黎理工 2022 屆數學系第一名。
+4. UC Berkeley 數據科學和數學本科。
+5. University of Stuttgart 本科，GPA 1.3/1.0，約相當於美本 GPA 3.9+。
+6. UCI 數學和計量經濟學本科，GPA 3.9。
+7. 滑鐵盧大學本科，主修純數學、統計學和金融數學三個專業，輔修 CS，GPA 3.95+。
+8. 滑鐵盧大學統計學和 FARM 本科，GPA 3.95+。
+9. 清華大學本科，優秀畢業生。
+10. UIUC 數學、統計學和 CS 本科。
+11. UIUC CS 本科。
+12. CMU 數學本科，GPA 3.8+。
+13. CMU 計算金融本科，有 4 年交易員經驗，就職於紐約投行或小型對沖基金。
+14. 中國人民大學本科，GPA 3.9+。
 
-1. ucb ds本科，2026年ICME DS碩士畢業，meta ds intern，2026年上岸Databricks ds全職。
+## 求職情況 {#求职情况}
 
-## RA和轉phd情況 {#ra和转phd情况}
+我認識的同學工作都找得不錯。少數人去了量化金融行業，一般都是博士畢業。去向包括 Citadel、Jane Street、Jump Trading、Arrowstreet、Vanguard、Squarepoint 等，也有人去了賣方機構。
 
- 22年之前stf icme轉 PhD 友好並且stf也有專門的RA 科研項目，會由學校牽頭給你匹配導師，feifei Li、diyi Yang這種的老師都會在裡面，不過能不能match到就看能力和運氣了。當時不少人轉了phd。但是22年後轉phd需要重新申請，不過icme 同學確實
-有優勢
+其餘同學大多去了科技公司，做 SDE、DS、MLE、AS 或 RS。除了 Google、Facebook、NVIDIA、Snowflake、Netflix、Amazon、TikTok 等大廠，也有人去了獨角獸公司。
 
-哦當（50%）的TA/RA S是免學費的，然後一個quarter給1.2-1.4w的工資，很爽。TA需要那門課考個高分。RA的話如果bg好或者有connection也不是很難找，但是可能得先白打工幾個月
+還有一小部分同學去了灣區附近的研究實驗室。據我瞭解，特朗普上臺後，中國籍申請者要有綠卡才能進這些實驗室。
+
+1. UC Berkeley 數據科學本科，2026 年獲得 ICME 碩士學位（Data Science 方向），曾在 Meta 做 DS 實習，畢業當年拿到 Databricks 的 DS 全職 offer。
+
+## 助研、助教和轉博 {#助研助教和转博}
+
+2022 年以前，ICME 的同學在本校轉博相對容易，當時有不少人轉了博士。Stanford 還有專門的 RA 項目，由學校牽頭給學生匹配導師。李飛飛、Diyi Yang 這樣的老師也參與其中，至於能不能匹配上，就看個人能力和運氣了。
+
+2022 年以後，想讀博就得重新申請，不過 ICME 的同學確實有優勢。
+
+拿到 50% 工時的 TA 或 RA 崗位可以免學費，每個季度還有 1.2 萬到 1.4 萬美元的工資，待遇很不錯。想當 TA，得先在那門課上拿高分。如果背景好，或者跟老師有聯繫，找 RA 也不算太難，不過可能得先無薪做幾個月研究。
