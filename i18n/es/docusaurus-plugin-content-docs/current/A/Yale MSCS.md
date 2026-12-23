@@ -54,8 +54,6 @@ Algunos casos de colocación exitosa:
 
 ## ¿A quién le conviene este programa?
 
-En conjunto, el programa encaja especialmente bien con tres perfiles:
-
 1. **quienes necesitan renovar el OPT (matrícula barata, cursos ligeros y ahorro de tiempo y esfuerzo)**
 2. **quienes hicieron el grado en EE. UU., ya tienen prácticas y buscan el prestigio de la Ivy League para optar a puestos de recién graduado (NG) en EE. UU.**
 3. **quienes estudiaron en China continental y quieren aprovechar ese prestigio al volver a China**
