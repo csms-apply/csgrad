@@ -34,5 +34,13 @@
   "copyright": {
     "message": "Copyright © 2026 CS Grad",
     "description": "The footer copyright"
+  },
+  "link.item.label.如何提交 DP": {
+    "message": "Cómo enviar un DP",
+    "description": "The label of the footer link to the DP submission tutorial"
+  },
+  "link.item.label.如何提 PR": {
+    "message": "Cómo enviar un PR",
+    "description": "The label of the footer link to the pull request guide"
   }
 }
