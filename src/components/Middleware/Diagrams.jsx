@@ -431,11 +431,101 @@ function BloomFilter({t}) {
   );
 }
 
+function Label({x, y, width, children, muted = false}) {
+  return (
+    <text x={x} y={y} data-width={width} textAnchor="middle" fontSize="17"
+      fill={muted ? '#bcb6ae' : '#e3c48e'}>{children}</text>
+  );
+}
+
+function Block({x, y, width, children}) {
+  return (
+    <g>
+      <rect x={x} y={y} width={width} height="56" rx="8"
+        fill="url(#middleware-gradient)" stroke="#957d59"/>
+      <Label x={x + width / 2} y={y + 34} width={width - 16}>{children}</Label>
+    </g>
+  );
+}
+
+function Arrow({d, dashed}) {
+  return <path d={d} stroke="#c9a672" strokeWidth="1.5" fill="none"
+    markerEnd="url(#middleware-arrow)" strokeDasharray={dashed ? '5 5' : undefined}/>;
+}
+
+function Storage({t}) {
+  return (
+    <g>
+      <Label x={435} y={268} width={146}>{t("顺序写")}</Label>
+      <Arrow d="M367 315H506"/>
+      {[0, 1, 2, 3, 4].map(i => (
+        <g key={i} transform={`translate(${516 + 80 * i} 0)`}>
+          <rect y="282" width="72" height="66" rx="8" fill="url(#middleware-gradient)"
+            stroke={i === 2 ? '#e3c48e' : '#70665b'}/>
+          <use href="#middleware-letter" x="36" y="315"/>
+          <Label x={36} y={269} width={72} muted={i !== 2}>{i * 128}</Label>
+        </g>
+      ))}
+      <Label x={712} y={238} width={300}>{t("偏移量")}</Label>
+      <Arrow d="M911 315H1094"/>
+      <Label x={1002} y={268} width={180}>{t("零拷贝")}</Label>
+      <Label x={1002} y={349} width={184} muted>sendfile</Label>
+      <Block x={379} y={395} width={184}>{t("消息索引")}</Block>
+      <Arrow d="M565 423H617"/>
+      <Block x={620} y={395} width={184}>#02 → 256</Block>
+      <Arrow d="M712 393V351" dashed/>
+    </g>
+  );
+}
+
+function Transaction({t}) {
+  return (
+    <g>
+      <Block x={361} y={245} width={174}>{t("生产者")}</Block>
+      <Arrow d="M537 273H607"/>
+      <Block x={610} y={245} width={188}>{t("半消息")}</Block>
+      <Arrow d="M704 303V334H448V378" dashed/>
+      <Block x={361} y={381} width={174}>{t("本地事务")}</Block>
+      <Arrow d="M537 409H571V383H633"/>
+      <Arrow d="M571 409V453H633" dashed/>
+      <Block x={636} y={355} width={136}>{t("提交")}</Block>
+      <Block x={636} y={425} width={136}>{t("回滚")}</Block>
+      <Arrow d="M774 383H1008V304"/>
+      <Label x={883} y={370} width={190}>{t("投递")}</Label>
+      <Block x={920} y={245} width={176}>{t("消费者")}</Block>
+      <Arrow d="M774 453H920" dashed/>
+      <Label x={1008} y={459} width={168} muted>{t("丢弃")}</Label>
+    </g>
+  );
+}
+
+function Protocol({t}) {
+  return (
+    <g>
+      <Block x={361} y={256} width={166}>{t("生产者")}</Block>
+      <Arrow d="M529 284H607"/>
+      <rect x="610" y="246" width="244" height="76" rx="8" stroke="#957d59" fill="url(#middleware-gradient)"/>
+      {[642,702,762,822].map(x => <use key={x} href="#middleware-letter" x={x} y="284"/>)}
+      <Arrow d="M856 284H935" dashed/>
+      <Block x={938} y={256} width={166}>{t("消费者")}</Block>
+      <Label x={1021} y={343} width={190} muted>{t("异步处理")}</Label>
+      <path d="M682 324L372 389M722 324L1092 389" stroke="#88755d" strokeDasharray="4 5"/>
+      <Block x={372} y={393} width={176}>{t("消息长度")}</Block>
+      <Block x={552} y={393} width={176}>{t("消息类型")}</Block>
+      <Block x={732} y={393} width={360}>{t("消息体")}</Block>
+    </g>
+  );
+}
+
 function Queue({t}) {
   return (
     <g>
-      <text x="732" y="465" fontSize="16" fontWeight="500" textAnchor="middle" fill="#e3c48e" data-width="210">{t("消息队列（MQ）")}</text>
+      <Label x={432} y={265} width={164}>{t("生产者")}</Label>
+      <Label x={1020} y={265} width={164}>{t("消费者")}</Label>
+      <Label x={732} y={251} width={320}>{t("滑动窗口")}</Label>
+      <Label x={607} y={425} width={224} muted>{t("重试耗尽")}</Label>
       <rect x="569" y="271" width="326" height="112" rx="8" fill="url(#middleware-gradient)" stroke="#8e7c60"/>
+      <rect x="644" y="292" width="176" height="70" rx="8" fill="#e3c48e12" stroke="#e3c48e" strokeDasharray="5 4"/>
       <use href="#middleware-letter" x="608" y="327"/>
       <use href="#middleware-letter" x="670" y="327"/>
       <use href="#middleware-letter" x="732" y="327"/>
@@ -454,7 +544,7 @@ function Queue({t}) {
   );
 }
 
-export const diagrams = [[InnoDB, PageSplit, Locks, Replication], [Rehash, EventLoop, Failover, BloomFilter], [Queue]];
+export const diagrams = [[InnoDB, PageSplit, Locks, Replication], [Rehash, EventLoop, Failover, BloomFilter], [Storage, Transaction, Queue, Protocol]];
 
 export function DiagramBackground() {
   return (

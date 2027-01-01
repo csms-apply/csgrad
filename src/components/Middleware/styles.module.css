@@ -100,7 +100,7 @@
   line-height: 1.6;
 }
 .topic:nth-child(odd) { border-right: 1px solid var(--rule); }
-.topic button, .topic strong {
+.topic button {
   color: #f2ede3;
   font-weight: 600;
   font-size: 1rem;
@@ -111,7 +111,7 @@
   inset: -1px 0 0;
   border-top: 2px solid transparent;
 }
-.topic button[aria-pressed="true"], .topic button:hover, .topic strong { color: var(--gold); }
+.topic button[aria-pressed="true"], .topic button:hover { color: var(--gold); }
 .topic button[aria-pressed="true"]::after { border-color: var(--gold); }
 .topic button:hover::after { background: #ffe2a908; }
 @container (max-width: 790px) {
