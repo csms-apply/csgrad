@@ -4,7 +4,6 @@ import styles from './styles.module.css';
 const images = {
   'tiktok-shop.png': ['TikTok-Shop', 3000, 2000],
   'unigo-dex.png': ['UniGo-DEX', 3000, 2000],
-  'apple.png': ['Apple', 1188, 1324],
   'tiktok-middleware.png': ['TikTok USDS', 1024, 1536],
   'tiktok-research.png': ['Amazon SDE Intern', 901, 1745],
   'amazon-intern.jpg': ['Amazon SDE Intern', 991, 1614],
