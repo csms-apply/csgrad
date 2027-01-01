@@ -29,6 +29,7 @@
     "postinstall": "node scripts/domutils-compat.mjs"
   },
   "dependencies": {
+    "html-minifier-terser": "file:./scripts/html-minifier-compat",
     "@dnd-kit/core": "^6.3.1",
     "@dnd-kit/sortable": "^10.0.0",
     "@dnd-kit/utilities": "^3.2.2",
@@ -49,6 +50,7 @@
     "@docusaurus/types": "3.10.2"
   },
   "overrides": {
+    "html-minifier-terser": "$html-minifier-terser",
     "proxy-addr": "2.0.8",
     "shell-quote": "1.11.0",
     "@docusaurus/core": {
@@ -79,7 +81,7 @@
     ]
   },
   "engines": {
-    "node": "^20.0.0 || >=22.0.0"
+    "node": ">=22.13.0"
   },
   "allowScripts": {
     "core-js": false,
