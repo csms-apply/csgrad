@@ -218,6 +218,14 @@ const config = {
                 label: 'GitHub',
                 href: 'https://github.com/csms-apply/csgrad',
               },
+              {
+                label: '如何提交 DP',
+                to: '/datapoints-submission-guide',
+              },
+              {
+                label: '如何提 PR',
+                to: '/contribute',
+              },
             ],
           },
         ],

@@ -157,6 +157,13 @@ const sidebars = {
       ],
     },
     {
+      type: 'category',
+      label: '参与贡献',
+      collapsible: true,
+      collapsed: true,
+      items: ['datapoints submit', 'addpr'],
+    },
+    {
       type: 'doc',
       id: '转码项目',
       label: '转码项目合集',
