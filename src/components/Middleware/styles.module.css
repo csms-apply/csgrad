@@ -13,7 +13,6 @@
   container-type: inline-size;
 }
 
-.root :global(.hash-link) { display: none; }
 .root button {
   cursor: pointer;
   background: transparent;
@@ -65,14 +64,14 @@
   padding: .75rem;
   border-bottom: 1px solid var(--rule);
 }
-.root .bar h4 {
+.root .bar > div {
   margin: 0;
   color: var(--gold);
   font-size: .93rem;
   font-weight: 500;
   line-height: 1.45;
 }
-.bar h4::before {
+.bar > div::before {
   display: inline-block;
   content: '';
   margin: 0 .5rem .12rem 0;
@@ -94,7 +93,7 @@
 }
 .topic {
   position: relative;
-  padding: 1rem;
+  padding: .65rem 1rem;
   font-size: .93rem;
   color: #d0c9bf;
   border-top: 1px solid var(--rule);
