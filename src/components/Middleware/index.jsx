@@ -74,25 +74,22 @@ export default function Middleware({children}) {
         </div>
         {modules.map(({name, heading, items}, i) => {
           const step = steps[i];
-          const interactive = diagrams[i].length > 1;
           return (
             <div key={name} hidden={i !== active} className={styles.panel}>
               <div className={styles.frame} ref={i === active ? frame : null}>
                 <div className={styles.bar}>
                   <div>{heading}</div>
-                  {interactive && <span aria-live="polite">0{step + 1} / 04</span>}
+                  <span aria-live="polite">0{step + 1} / 0{items.length}</span>
                 </div>
-                {active === i && <Diagram key={step} scene={diagrams[i][step]} label={interactive ? items[step] : name} t={t} />}
+                {active === i && <Diagram key={step} scene={diagrams[i][step]} label={items[step]} t={t} />}
               </div>
               <div className={styles.topics}>
                 {items.map((term, j) => (
                   <div key={j} className={styles.topic}>
-                    {interactive ? (
-                      <button type="button" aria-pressed={step === j}
-                        onClick={() => chooseTopic(i, j)}>
-                        {term}
-                      </button>
-                    ) : <strong>{term}</strong>}
+                    <button type="button" aria-pressed={step === j}
+                      onClick={() => chooseTopic(i, j)}>
+                      {term}
+                    </button>
                   </div>
                 ))}
               </div>
