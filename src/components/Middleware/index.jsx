@@ -50,11 +50,8 @@ export default function Middleware({children}) {
   const sections = elements(children);
   const modules = names.map((name, i) => ({
     name,
-    heading: sections[i * 2],
-    items: elements(sections[i * 2 + 1].props.children).map(item => {
-      const [term, ...description] = Children.toArray(item.props.children);
-      return {term: term.props.children, description};
-    }),
+    heading: sections[i * 2].props.children,
+    items: elements(sections[i * 2 + 1].props.children).map(item => Children.toArray(item.props.children)[0].props.children),
   }));
   const frame = useRef(null);
   function chooseTopic(moduleIndex, topicIndex) {
@@ -64,58 +61,45 @@ export default function Middleware({children}) {
     }
   }
 
-  const hashKey = modules.map(m => m.heading.props.id).join('|');
-  useEffect(() => {
-    function followHash() {
-      const anchors = hashKey.split('|');
-      const index = anchors.findIndex(id => id && encodeURIComponent(id) === location.hash.slice(1));
-      if (index >= 0) {
-        select(index);
-        requestAnimationFrame(() => document.getElementById(anchors[index])?.scrollIntoView());
-      }
-    }
-    followHash();
-    window.addEventListener('hashchange', followHash);
-    return () => window.removeEventListener('hashchange', followHash);
-  }, [hashKey]);
-
   return (
-    <section className={styles.root}>
-      <div className={styles.menu}>
-        {names.map((name, i) => (
-          <button key={name} type="button" aria-pressed={active === i} onClick={() => select(i)}>
-            <span>0{i + 1}</span>{name}
-          </button>
-        ))}
-      </div>
-      {modules.map(({name, heading, items}, i) => {
-        const step = steps[i];
-        const interactive = diagrams[i].length > 1;
-        return (
-          <div key={name} hidden={i !== active} className={styles.panel}>
-            <div className={styles.frame} ref={i === active ? frame : null}>
-              <div className={styles.bar}>
-                {heading}
-                {interactive && <span aria-live="polite">0{step + 1} / 04</span>}
-              </div>
-              {active === i && <Diagram key={step} scene={diagrams[i][step]} label={interactive ? items[step].term : name} t={t} />}
-            </div>
-            <div className={styles.topics}>
-              {items.map(({term, description}, j) => (
-                <div key={j} className={styles.topic}>
-                  {interactive ? (
-                    <button type="button" aria-pressed={step === j}
-                      onClick={() => chooseTopic(i, j)}>
-                      {term}
-                    </button>
-                  ) : <strong>{term}</strong>}
-                  {description}
+    <>
+      {children}
+      <section className={styles.root}>
+        <div className={styles.menu}>
+          {names.map((name, i) => (
+            <button key={name} type="button" aria-pressed={active === i} onClick={() => select(i)}>
+              <span>0{i + 1}</span>{name}
+            </button>
+          ))}
+        </div>
+        {modules.map(({name, heading, items}, i) => {
+          const step = steps[i];
+          const interactive = diagrams[i].length > 1;
+          return (
+            <div key={name} hidden={i !== active} className={styles.panel}>
+              <div className={styles.frame} ref={i === active ? frame : null}>
+                <div className={styles.bar}>
+                  <div>{heading}</div>
+                  {interactive && <span aria-live="polite">0{step + 1} / 04</span>}
                 </div>
-              ))}
+                {active === i && <Diagram key={step} scene={diagrams[i][step]} label={interactive ? items[step] : name} t={t} />}
+              </div>
+              <div className={styles.topics}>
+                {items.map((term, j) => (
+                  <div key={j} className={styles.topic}>
+                    {interactive ? (
+                      <button type="button" aria-pressed={step === j}
+                        onClick={() => chooseTopic(i, j)}>
+                        {term}
+                      </button>
+                    ) : <strong>{term}</strong>}
+                  </div>
+                ))}
+              </div>
             </div>
-          </div>
-        );
-      })}
-    </section>
+          );
+        })}
+      </section>
+    </>
   );
 }
