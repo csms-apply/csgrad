@@ -56,3 +56,19 @@ test('文档中的原始 HTML 可转换为节点', async () => {
   assert.equal(tree.children[0].tagName, 'p');
   assert.equal(tree.children[0].children[0].value, '耶鲁');
 });
+
+test('两条 HTML 压缩路径均保留搜索元数据及 React 文本分隔符', async () => {
+  for (const consumer of ['@docusaurus/bundler', 'html-webpack-plugin']) {
+    const load = createRequire(require.resolve(consumer));
+    const {minify} = load('html-minifier-terser');
+    const html = await minify('<meta name="robots" content="index"><p>甲<!-- -->乙</p><script type="text/javascript">const word = "测试";</script>', {
+      removeComments: false,
+      minifyJS: true,
+      removeScriptTypeAttributes: true,
+      removeStyleLinkTypeAttributes: true,
+    });
+    assert.match(html, /name="robots"/);
+    assert.match(html, /甲<!-- -->乙/);
+    assert.match(html, /<script>const word=/);
+  }
+});
